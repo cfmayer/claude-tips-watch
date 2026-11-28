@@ -63,6 +63,14 @@
   {
    "name": "PR review & shipping",
    "keywords": []
+  },
+  {
+   "name": "Remote & mobile access",
+   "keywords": [
+    "rex",
+    "tailscale",
+    "remote"
+   ]
   }
  ],
  "Subagents, skills & plugins": [

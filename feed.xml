@@ -5,8 +5,43 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-11-27T04:57:35-07:00</updated>
+  <updated>2026-11-28T04:53:33-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude API &amp; platform › Managed Agents: Managed Agents: domain allow-list for web tools</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126526006039040084"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2126526006039040084"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126526006039040084</id>
+    <published>2026-11-28T03:58:03Z</published>
+    <updated>2026-11-28T04:53:33-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-11-28"/>
+    <summary>• Restrict a Managed Agent&#x27;s web tools to specific domains: Set allowed_domains on the web_fetch or web_search tool config when updating a Claude Managed Agent (for example allowed_domains: [&quot;wikipedia.org&quot;], which also covers its subdomains). Fetches to other sites fail with a url_not_allowed tool error, and the agent reports that it couldn&#x27;t reach them. dani_avila7 added this as a module in his Claude Managed Agents Cookbook. (Source: https://x.com/dani_avila7/status/2126526006039040084)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Commands &amp; settings: claude-lean-slim setting: fewer background requests</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126353385121034518"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2126353385121034518"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126353385121034518</id>
+    <published>2026-11-27T16:32:07Z</published>
+    <updated>2026-11-28T04:53:33-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-11-28"/>
+    <summary>• Turn off Claude Code&#x27;s background requests to save tokens: The claude-lean-slim setting in Claude Code Templates (aitmpl.com) sets five environment switches that turn off Claude Code&#x27;s background requests: next-prompt suggestions, session titles, away recaps, agent progress summaries and idle check-ins. Each of those re-sends the conversation; what Claude is told doesn&#x27;t change. Install it with npx claude-code-templates@latest --setting environment/claude-lean-slim. The contributor&#x27;s logging-proxy test of the same 3-prompt chat went from 7 requests (~85K tokens) to 4 (~40K) with the same answers. (Source: https://x.com/dani_avila7/status/2126353385121034518)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Remote &amp; mobile access: Claude Code on your iPhone with Rex and Tailscale</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126336728826798315"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2126336728826798315"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126336728826798315</id>
+    <published>2026-11-27T15:25:56Z</published>
+    <updated>2026-11-28T04:53:33-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-11-28"/>
+    <summary>• Run your Mac&#x27;s Claude Code sessions on an iPhone with Rex and Tailscale: Run Claude Code inside Rex on the Mac: Rex keeps every terminal session in a server process that any Rex client can attach to, including the Rex iOS app. Rex Server has Tailscale built in, so the iPhone reaches those same sessions with no open ports, SSH or port forwarding. Keep Rex off the public internet; Tailscale is its security layer.
+• Set up Rex&#x27;s Tailscale server: hostname, HTTPS, then pair by QR code: In Rex settings (⌘,) &gt; Server, click Sign In under Tailscale and choose the hostname now; it becomes your address (name.tailnet.ts.net) and is published in public certificate logs once HTTPS is on. New tailnets start with HTTPS certificates off: in the Tailscale admin console go to DNS, rename the tailnet first if you want (you can&#x27;t after the first certificate), then Enable HTTPS and turn Tailscale on again in Rex. On the iPhone install Tailscale with the same account, install Rex, tap Get Started &gt; Pair via QR Code, and show the code on the Mac with rex server tailscale pair.
+• Avoid the Rex setup gotchas that close sessions or rename the node: Don&#x27;t click Update Server or Stop Server on Rex&#x27;s Server settings page while you work: both restart the server and close every session, Claude Code included. From the terminal, always pass the hostname (rex server tailscale on --hostname your-name), or Rex renames the node to &quot;rex&quot;. rex server status shows your HTTPS address. (Source: https://x.com/dani_avila7/status/2126336728826798315)</summary>
+  </entry>
   <entry>
     <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: MCP vs WebMCP comparison</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126124694877216986"/>
@@ -718,38 +753,5 @@
     <author><name>@dani_avila7</name></author>
     <category term="edition-2026-11-19"/>
     <summary>• Opus as the main model, Fable 5.2 as advisor: Use Opus as your main model and Fable 5.2 as its advisor in Claude Code. Opus handles every turn; Fable steps in at critical moments: choosing an approach, debugging recurring errors and reviewing work before completion. You get Fable&#x27;s judgment without paying for Fable on every turn. (Source: https://x.com/dani_avila7/status/2121076519296450582)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: Run /doctor prompt-audit</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2121011733699633613"/>
-    <link rel="related" href="https://x.com/lydiahallie/status/2121011733699633613"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2121011733699633613</id>
-    <published>2026-11-12T22:46:18Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@lydiahallie</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Run /doctor prompt-audit: Run `/doctor prompt-audit` in each of your Claude Code repos if you haven&#x27;t yet. (Source: https://x.com/lydiahallie/status/2121011733699633613)</summary>
-  </entry>
-  <entry>
-    <title>Prompting &amp; context › Closing context gaps: Find the context Claude is missing</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2120983722182988206"/>
-    <link rel="related" href="https://x.com/alexalbert__/status/2120983722182988206"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2120983722182988206</id>
-    <published>2026-11-12T20:54:59Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@alexalbert__</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Find the context Claude is missing: A lot of getting good work out of Claude now is finding the context it&#x27;s missing and closing that gap. Claude Meetings is one way to bring in the remaining pieces and has proved useful inside Anthropic. (Source: https://x.com/alexalbert__/status/2120983722182988206)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Meetings: Add Claude to your video calls</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2120973994191094179"/>
-    <link rel="related" href="https://x.com/claudeai/status/2120973994191094179"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2120973994191094179</id>
-    <published>2026-11-12T20:16:20Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@claudeai</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Add Claude to your video calls: Claude Meetings adds Claude to your team&#x27;s video call, where it builds docs, whiteboards and other artifacts with you while you are still talking. Rolling out in beta on Team and Enterprise plans. (Source: https://x.com/claudeai/status/2120973994191094179)</summary>
   </entry>
 </feed>

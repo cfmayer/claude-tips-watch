@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-11-27T04:57:35-07:00",
+ "last_run": "2026-11-28T04:53:33-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -109,6 +109,14 @@
    "edition": "2026-11-27",
    "window": "2026-11-26/2026-11-27",
    "tips_added": 3,
+   "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-11-28T04:53:33-07:00",
+   "edition": "2026-11-28",
+   "window": "2026-11-27/2026-11-28",
+   "tips_added": 5,
    "sources_added": 3,
    "source_summaries_updated": 0
   }
@@ -2853,6 +2861,124 @@
    "added_at": "2026-11-27T04:57:35-07:00",
    "edition": "2026-11-27",
    "source_id": "x-2126124694877216986"
+  },
+  {
+   "id": "x-2126526006039040084",
+   "posted_at": "2026-11-28T03:58:03Z",
+   "author": "dani_avila7",
+   "date": "2026-11-27",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Restrict a Managed Agent's web tools to specific domains",
+   "tip": "Set allowed_domains on the web_fetch or web_search tool config when updating a Claude Managed Agent (for example allowed_domains: [\"wikipedia.org\"], which also covers its subdomains). Fetches to other sites fail with a url_not_allowed tool error, and the agent reports that it couldn't reach them. dani_avila7 added this as a module in his Claude Managed Agents Cookbook.",
+   "source_type": "post",
+   "tags": [
+    "Managed Agents",
+    "web_fetch",
+    "web_search",
+    "allowed_domains",
+    "permissions"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2126526006039040084",
+   "added_at": "2026-11-28T04:53:33-07:00",
+   "edition": "2026-11-28",
+   "source_id": "x-2126526006039040084"
+  },
+  {
+   "id": "x-2126353385121034518",
+   "posted_at": "2026-11-27T16:32:07Z",
+   "author": "dani_avila7",
+   "date": "2026-11-27",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Turn off Claude Code's background requests to save tokens",
+   "tip": "The claude-lean-slim setting in Claude Code Templates (aitmpl.com) sets five environment switches that turn off Claude Code's background requests: next-prompt suggestions, session titles, away recaps, agent progress summaries and idle check-ins. Each of those re-sends the conversation; what Claude is told doesn't change. Install it with npx claude-code-templates@latest --setting environment/claude-lean-slim. The contributor's logging-proxy test of the same 3-prompt chat went from 7 requests (~85K tokens) to 4 (~40K) with the same answers.",
+   "source_type": "post",
+   "tags": [
+    "settings",
+    "tokens",
+    "environment variables",
+    "claude-code-templates"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2126353385121034518",
+   "related_urls": [
+    "https://aitmpl.com",
+    "https://github.com/JacobTheJacobs/claude-lean"
+   ],
+   "added_at": "2026-11-28T04:53:33-07:00",
+   "edition": "2026-11-28",
+   "source_id": "x-2126353385121034518"
+  },
+  {
+   "id": "x-2126336728826798315",
+   "posted_at": "2026-11-27T15:25:56Z",
+   "author": "dani_avila7",
+   "date": "2026-11-27",
+   "topic": "Claude Code",
+   "subcategory": "Remote & mobile access",
+   "title": "Run your Mac's Claude Code sessions on an iPhone with Rex and Tailscale",
+   "tip": "Run Claude Code inside Rex on the Mac: Rex keeps every terminal session in a server process that any Rex client can attach to, including the Rex iOS app. Rex Server has Tailscale built in, so the iPhone reaches those same sessions with no open ports, SSH or port forwarding. Keep Rex off the public internet; Tailscale is its security layer.",
+   "source_type": "post",
+   "tags": [
+    "Rex",
+    "Tailscale",
+    "iPhone",
+    "remote access"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2126336728826798315",
+   "related_urls": [
+    "https://x.com/dani_avila7/status/2119533029483749719"
+   ],
+   "source_id": "x-2126336728826798315",
+   "added_at": "2026-11-28T04:53:33-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126336728826798315-2",
+   "posted_at": "2026-11-27T15:25:56Z",
+   "author": "dani_avila7",
+   "date": "2026-11-27",
+   "topic": "Claude Code",
+   "subcategory": "Remote & mobile access",
+   "title": "Set up Rex's Tailscale server: hostname, HTTPS, then pair by QR code",
+   "tip": "In Rex settings (⌘,) > Server, click Sign In under Tailscale and choose the hostname now; it becomes your address (name.tailnet.ts.net) and is published in public certificate logs once HTTPS is on. New tailnets start with HTTPS certificates off: in the Tailscale admin console go to DNS, rename the tailnet first if you want (you can't after the first certificate), then Enable HTTPS and turn Tailscale on again in Rex. On the iPhone install Tailscale with the same account, install Rex, tap Get Started > Pair via QR Code, and show the code on the Mac with rex server tailscale pair.",
+   "source_type": "post",
+   "tags": [
+    "Rex",
+    "Tailscale",
+    "HTTPS",
+    "pairing"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2126336728826798315",
+   "related_urls": [
+    "https://x.com/dani_avila7/status/2119533029483749719"
+   ],
+   "source_id": "x-2126336728826798315",
+   "added_at": "2026-11-28T04:53:33-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126336728826798315-3",
+   "posted_at": "2026-11-27T15:25:56Z",
+   "author": "dani_avila7",
+   "date": "2026-11-27",
+   "topic": "Claude Code",
+   "subcategory": "Remote & mobile access",
+   "title": "Avoid the Rex setup gotchas that close sessions or rename the node",
+   "tip": "Don't click Update Server or Stop Server on Rex's Server settings page while you work: both restart the server and close every session, Claude Code included. From the terminal, always pass the hostname (rex server tailscale on --hostname your-name), or Rex renames the node to \"rex\". rex server status shows your HTTPS address.",
+   "source_type": "post",
+   "tags": [
+    "Rex",
+    "Tailscale",
+    "troubleshooting"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2126336728826798315",
+   "related_urls": [
+    "https://x.com/dani_avila7/status/2119533029483749719"
+   ],
+   "source_id": "x-2126336728826798315",
+   "added_at": "2026-11-28T04:53:33-07:00",
+   "edition": "2026-11-28"
   }
  ],
  "sources": [
@@ -3524,6 +3650,36 @@
    "date": "2026-11-26",
    "added_at": "2026-11-27T04:57:35-07:00",
    "edition": "2026-11-27"
+  },
+  {
+   "type": "post",
+   "title": "Managed Agents: domain allow-list for web tools",
+   "id": "x-2126526006039040084",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2126526006039040084",
+   "date": "2026-11-27",
+   "added_at": "2026-11-28T04:53:33-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "type": "post",
+   "title": "claude-lean-slim setting: fewer background requests",
+   "id": "x-2126353385121034518",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2126353385121034518",
+   "date": "2026-11-27",
+   "added_at": "2026-11-28T04:53:33-07:00",
+   "edition": "2026-11-28"
+  },
+  {
+   "type": "post",
+   "title": "Claude Code on your iPhone with Rex and Tailscale",
+   "id": "x-2126336728826798315",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2126336728826798315",
+   "date": "2026-11-27",
+   "added_at": "2026-11-28T04:53:33-07:00",
+   "edition": "2026-11-28"
   }
  ],
  "schema_version": 2
