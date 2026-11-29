@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-11-28T04:53:33-07:00",
+ "last_run": "2026-11-29T04:56:43-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -117,6 +117,14 @@
    "edition": "2026-11-28",
    "window": "2026-11-27/2026-11-28",
    "tips_added": 5,
+   "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-11-29T04:56:43-07:00",
+   "edition": "2026-11-29",
+   "window": "2026-11-28/2026-11-29",
+   "tips_added": 3,
    "sources_added": 3,
    "source_summaries_updated": 0
   }
@@ -2979,6 +2987,77 @@
    "source_id": "x-2126336728826798315",
    "added_at": "2026-11-28T04:53:33-07:00",
    "edition": "2026-11-28"
+  },
+  {
+   "id": "x-2126905059816415474",
+   "posted_at": "2026-11-29T05:04:16Z",
+   "author": "dani_avila7",
+   "date": "2026-11-28",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "End the workday with the dream-queue skill to get tomorrow's top 3 priorities",
+   "tip": "Run /dream-queue (or say \"wrap up\") at the end of the day. The skill checks your repo and leaves up to 3 priorities for tomorrow, each with evidence, a first step and a definition of done. It flags uncommitted work, unpushed branches, worktrees and new TODOs; if gh is available it also checks your PRs, pending reviews, issues and CI, and warns about anything at risk overnight without acting on it. Next morning ask \"Good morning, where should I start?\" and it updates the queue based on what changed. It's read-only: no commits, pushes or CLAUDE.md changes. Install with npx claude-code-templates@latest --skill productivity/dream-queue.",
+   "source_type": "post",
+   "tags": [
+    "skills",
+    "dream-queue",
+    "claude-code-templates",
+    "workflow"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2126905059816415474",
+   "related_urls": [
+    "https://aitmpl.com"
+   ],
+   "added_at": "2026-11-29T04:56:43-07:00",
+   "edition": "2026-11-29",
+   "source_id": "x-2126905059816415474"
+  },
+  {
+   "id": "x-2126692776930689161",
+   "posted_at": "2026-11-28T15:00:44Z",
+   "author": "dani_avila7",
+   "date": "2026-11-28",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Try one task in one session with the Explanatory output style",
+   "tip": "To cut the fatigue of switching between many parallel sessions, work a single task in a single Claude Code session from start to finish: avoid background subagents and switch the output style to Explanatory so you follow what Claude is doing. dani_avila7 says he felt more relaxed and got things right on the first attempt more often because he was paying attention.",
+   "source_type": "post",
+   "tags": [
+    "output style",
+    "Explanatory",
+    "focus",
+    "workflow"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2126692776930689161",
+   "added_at": "2026-11-29T04:56:43-07:00",
+   "edition": "2026-11-29",
+   "source_id": "x-2126692776930689161"
+  },
+  {
+   "id": "x-2126827093799440702",
+   "posted_at": "2026-11-28T23:54:28Z",
+   "author": "dani_avila7",
+   "date": "2026-11-28",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Publish an MCP Server Card so clients can discover your server before connecting",
+   "tip": "MCP Server Cards (SEP-2127) are now Final: a server publishes a static metadata document describing its transports, protocol versions and connection guidance, so clients and registries can discover and configure it without opening a connection. /server-card is the reserved recommended location, and the schema lives in the experimental-ext-server-card repo linked from the SEP. On AI Templates (aitmpl.com), MCPs that publish a Server Card get a \"Server Card verified\" badge; Hugging Face's MCP already supports it.",
+   "source_type": "post",
+   "tags": [
+    "MCP",
+    "Server Cards",
+    "SEP-2127",
+    "discovery"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2126827093799440702",
+   "related_urls": [
+    "https://modelcontextprotocol.io/seps/2127-mcp-server-cards",
+    "https://x.com/dani_avila7/status/2126798961205711269",
+    "https://aitmpl.com"
+   ],
+   "added_at": "2026-11-29T04:56:43-07:00",
+   "edition": "2026-11-29",
+   "source_id": "x-2126827093799440702"
   }
  ],
  "sources": [
@@ -3680,6 +3759,36 @@
    "date": "2026-11-27",
    "added_at": "2026-11-28T04:53:33-07:00",
    "edition": "2026-11-28"
+  },
+  {
+   "type": "post",
+   "title": "dream-queue: an end-of-day Claude Code skill",
+   "id": "x-2126905059816415474",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2126905059816415474",
+   "date": "2026-11-28",
+   "added_at": "2026-11-29T04:56:43-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "type": "post",
+   "title": "One task, one Claude Code session",
+   "id": "x-2126692776930689161",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2126692776930689161",
+   "date": "2026-11-28",
+   "added_at": "2026-11-29T04:56:43-07:00",
+   "edition": "2026-11-29"
+  },
+  {
+   "type": "post",
+   "title": "MCP Server Cards reach Final status",
+   "id": "x-2126827093799440702",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2126827093799440702",
+   "date": "2026-11-28",
+   "added_at": "2026-11-29T04:56:43-07:00",
+   "edition": "2026-11-29"
   }
  ],
  "schema_version": 2

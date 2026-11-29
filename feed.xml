@@ -5,8 +5,41 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-11-28T04:53:33-07:00</updated>
+  <updated>2026-11-29T04:56:43-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Skills: dream-queue: an end-of-day Claude Code skill</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126905059816415474"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2126905059816415474"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126905059816415474</id>
+    <published>2026-11-29T05:04:16Z</published>
+    <updated>2026-11-29T04:56:43-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-11-29"/>
+    <summary>• End the workday with the dream-queue skill to get tomorrow&#x27;s top 3 priorities: Run /dream-queue (or say &quot;wrap up&quot;) at the end of the day. The skill checks your repo and leaves up to 3 priorities for tomorrow, each with evidence, a first step and a definition of done. It flags uncommitted work, unpushed branches, worktrees and new TODOs; if gh is available it also checks your PRs, pending reviews, issues and CI, and warns about anything at risk overnight without acting on it. Next morning ask &quot;Good morning, where should I start?&quot; and it updates the queue based on what changed. It&#x27;s read-only: no commits, pushes or CLAUDE.md changes. Install with npx claude-code-templates@latest --skill productivity/dream-queue. (Source: https://x.com/dani_avila7/status/2126905059816415474)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: MCP Server Cards reach Final status</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126827093799440702"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2126827093799440702"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126827093799440702</id>
+    <published>2026-11-28T23:54:28Z</published>
+    <updated>2026-11-29T04:56:43-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-11-29"/>
+    <summary>• Publish an MCP Server Card so clients can discover your server before connecting: MCP Server Cards (SEP-2127) are now Final: a server publishes a static metadata document describing its transports, protocol versions and connection guidance, so clients and registries can discover and configure it without opening a connection. /server-card is the reserved recommended location, and the schema lives in the experimental-ext-server-card repo linked from the SEP. On AI Templates (aitmpl.com), MCPs that publish a Server Card get a &quot;Server Card verified&quot; badge; Hugging Face&#x27;s MCP already supports it. (Source: https://x.com/dani_avila7/status/2126827093799440702)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Commands &amp; settings: One task, one Claude Code session</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126692776930689161"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2126692776930689161"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126692776930689161</id>
+    <published>2026-11-28T15:00:44Z</published>
+    <updated>2026-11-29T04:56:43-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-11-29"/>
+    <summary>• Try one task in one session with the Explanatory output style: To cut the fatigue of switching between many parallel sessions, work a single task in a single Claude Code session from start to finish: avoid background subagents and switch the output style to Explanatory so you follow what Claude is doing. dani_avila7 says he felt more relaxed and got things right on the first attempt more often because he was paying attention. (Source: https://x.com/dani_avila7/status/2126692776930689161)</summary>
+  </entry>
   <entry>
     <title>Claude API &amp; platform › Managed Agents: Managed Agents: domain allow-list for web tools</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126526006039040084"/>
@@ -720,38 +753,5 @@
     <author><name>@dani_avila7</name></author>
     <category term="edition-2026-11-19"/>
     <summary>• database-architect subagent for migrations: The rewritten database-architect agent reads your existing schema and migrations, catches locking risks and breaking changes, handles rolling deployments (using lock_timeout and CREATE INDEX CONCURRENTLY) and tests migrations on a temporary database before finishing. In his test (an 80M-row table, a migration needed 10 minutes before deployment), the same prompt scored 6/10 without the agent and 10/10 with it, and Claude picked the agent automatically in all 8 tests. Install: `npx claude-code-templates@latest --agent database/database-architect`. (Source: https://x.com/dani_avila7/status/2121470943314788696)</summary>
-  </entry>
-  <entry>
-    <title>Projects &amp; cloud sessions › Projects: Let the project coordinator run parallel threads</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2121375309287301360"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2121375309287301360"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2121375309287301360</id>
-    <published>2026-11-13T22:51:01Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Let the project coordinator run parallel threads: In a Claude Code project, Claude coordinates your tasks across parallel threads. The coordinator is now more proactive: it answers your questions in the project chat and gives you status updates on ongoing threads. (Source: https://x.com/ClaudeDevs/status/2121375309287301360)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Hooks &amp; guardrails: Make a Stop hook retry with exit code 2</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2121313048820617645"/>
-    <link rel="related" href="https://x.com/lydiahallie/status/2121313048820617645"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2121313048820617645</id>
-    <published>2026-11-13T18:43:37Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@lydiahallie</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Make a Stop hook retry with exit code 2: A Stop hook can send Claude back to try again when a check fails, but only if the hook exits with code 2. Exit 2 returns Claude to retry with the hook&#x27;s stderr; exit 1 is non-blocking, so Claude just finishes even though the check failed. (Source: https://x.com/lydiahallie/status/2121313048820617645)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Model choice &amp; cost: Opus as the main model, Fable 5.2 as advisor</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2121076519296450582"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2121076519296450582"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2121076519296450582</id>
-    <published>2026-11-13T03:03:44Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Opus as the main model, Fable 5.2 as advisor: Use Opus as your main model and Fable 5.2 as its advisor in Claude Code. Opus handles every turn; Fable steps in at critical moments: choosing an approach, debugging recurring errors and reviewing work before completion. You get Fable&#x27;s judgment without paying for Fable on every turn. (Source: https://x.com/dani_avila7/status/2121076519296450582)</summary>
   </entry>
 </feed>
