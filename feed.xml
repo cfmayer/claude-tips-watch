@@ -5,8 +5,67 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-11-29T04:56:43-07:00</updated>
+  <updated>2026-11-30T05:03:40-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Skills: Lessons from building Claude Code: how Anthropic uses skills</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127251195567726787"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2127251195567726787"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127251195567726787</id>
+    <published>2026-11-30T03:59:42Z</published>
+    <updated>2026-11-30T05:03:40-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-11-30"/>
+    <summary>• Check each new skill against Anthropic&#x27;s nine skill categories: After cataloging hundreds of internal skills, Anthropic found they cluster into nine types: library and API reference, product verification, data fetching and analysis, business process and team automation, code scaffolding and templates, code quality and review, CI/CD and deployment, runbooks, and infrastructure operations. The best skills fit cleanly into one; a skill that straddles several is probably trying to do too much and confuses the agent. The list also works as a checklist for gaps in your own skills library.
+• Spend real effort on verification skills: they help output quality most: Inside Anthropic, skills that tell Claude how to test that code actually works (often paired with Playwright, tmux or other tools) had the most measurable impact on Claude&#x27;s output quality; it can be worth an engineer spending a week just on them. Useful techniques: have Claude record a video of what it tested, or enforce programmatic assertions on state at each step, using scripts bundled in the skill. Examples: a signup-flow driver in a headless browser, a checkout verifier using Stripe test cards, a tmux driver for CLIs that need a TTY.
+• Give every skill a Gotchas section and keep adding to it: The highest-signal part of a skill is its Gotchas section, built from the failure points Claude actually hits when using it, such as &quot;this table is append-only, take the highest version, not the newest created_at&quot; or &quot;this field is @request_id in one service and trace_id in another&quot;. Skip what Claude already does by default; focus on knowledge that pushes it out of its normal way of thinking. Most of Anthropic&#x27;s best skills started as a few lines and a single gotcha.
+• Treat the skill folder as progressive disclosure: A skill is a folder, not just a markdown file. Tell Claude in SKILL.md which files exist and when to use them, and it will read them at the right time: split detailed signatures and examples into references/api.md, keep an output template in assets/, add folders of scripts and examples. Bundling helper scripts or a small library (with gotchas in the docstrings) lets Claude compose them into one-off scripts instead of rebuilding boilerplate. State the goal and constraints rather than every step, so Claude can adapt.
+• Write the skill description as a trigger for the model: At session start Claude Code builds a list of every available skill with its description, and Claude scans that list to decide whether a skill fits the request. So the description field should say when to trigger the skill, including trigger words (for example &quot;babysit&quot; for a PR-babysitting skill), not summarize it for humans.
+• Store skill setup in config.json and let Claude ask for what&#x27;s missing: For skills that need user context (say, which Slack channel a standup skill posts to), keep that setup in a config.json in the skill directory; if it isn&#x27;t set up, the agent asks the user. To get structured multiple-choice questions, tell Claude to use the AskUserQuestion tool.
+• Give skills memory with a log file in CLAUDE_PLUGIN_DATA: A skill can remember past runs by storing data: an append-only text log, JSON files or even SQLite. A standup-post skill that keeps a standups.log of every post can read its own history next time and report only what changed since yesterday. Use the ${CLAUDE_PLUGIN_DATA} environment variable for a stable directory to keep that data.
+• Put opinionated hooks inside skills so they only run on demand: Skills can include hooks that switch on only when the skill is called and last only for that session. Use this for guardrails you don&#x27;t want all the time: a /careful skill that blocks rm -rf, DROP TABLE, force-push and kubectl delete via a PreToolUse matcher on Bash when you&#x27;re touching prod, or a /freeze skill that blocks any Edit/Write outside one directory while you add debug logs.
+• Share skills in the repo first, then move to a plugin marketplace: Small teams working in few repos can check skills into ./.claude/skills. Every checked-in skill adds a bit to the model&#x27;s context, so as you scale, an internal Claude Code plugin marketplace lets people choose which skills to install and include a setup flow. Anthropic lets skills prove themselves in a sandbox folder first and moves them into the marketplace by PR once they get traction. Skills can depend on each other just by naming another skill; Claude invokes it if it&#x27;s installed. To measure usage and spot undertriggering skills, log skill calls with a PreToolUse hook. (Source: https://x.com/dani_avila7/status/2127251195567726787)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: Company pages on AI Templates</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127201359095300096"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2127201359095300096"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127201359095300096</id>
+    <published>2026-11-30T00:41:40Z</published>
+    <updated>2026-11-30T05:03:40-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-11-30"/>
+    <summary>39-second screen recording (watched): aitmpl.com&#x27;s Vercel company page (&quot;Claude Code components for Vercel and Next.js&quot;) listing commands, skills, agents, hooks, settings and mods; at 0:23 the react-best-practices skill with its npx claude-code-templates install command; at 0:35 the Compatibility tab showing Claude Code &quot;Loads&quot;.
+• 0:23 Browse company pages on AI Templates for Claude Code components: aitmpl.com now has a Companies section that groups agent components by company. Vercel&#x27;s page lists Claude Code commands, skills, agents, hooks, settings and mods for Vercel and Next.js. Each component shows its install command, for example npx claude-code-templates@latest --skill web-development/react-best-practices (which writes its files to .claude/skills/react-best-practices), plus an agent-compatibility tab showing whether Claude Code loads it. (Source: https://x.com/dani_avila7/status/2127201359095300096)</summary>
+  </entry>
+  <entry>
+    <title>Prompting &amp; context › Prompt patterns: Coding is solved: Now what do we do? (Simon Willison on Lenny&#x27;s Podcast)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-yt-izuAcwXLDso"/>
+    <link rel="related" href="https://www.youtube.com/watch?v=izuAcwXLDso"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-yt-izuAcwXLDso</id>
+    <published>2026-11-30T00:37:18Z</published>
+    <updated>2026-11-30T05:03:40-07:00</updated>
+    <author><name>@simonw</name></author>
+    <category term="edition-2026-11-30"/>
+    <summary>73:53 podcast (watched in three parts): Simon Willison on AI mania and working with Fable 5.2 and Opus 5.5, vibe-coding games (three.js and HTML, overnight ultracode runs in Claude Code), go-to-market as the new moat, the &quot;Deep Blue&quot; moment for engineers and mathematicians, AI-found security bugs and prompt injection (Claude Code auto mode), recursive self-improvement, the junior-engineer job market, and kakapo breeding season.
+• 8:24 Ask for options when stuck, or tell Claude to use its own judgment: Simon Willison throws problems he has been stuck on for years at Fable 5.2 with &quot;hey, give me some options&quot;; it comes back with two or three approaches, and at least one sets him in a useful direction. When an agent reaches a fork it could take either way, saying &quot;use your own judgment&quot; usually gets a good path, so you can hand off fairly sophisticated decisions and keep the hard parts for yourself.
+• 22:38 Prompt for an HTML and three.js game to play it right in claude.ai: For a first vibe-coded game, ask for something like &quot;use HTML and three.js to build a mobile-friendly game that ...&quot;. three.js is the most popular JavaScript 3D library and agents know it inside out, so naming it is shorthand for real 3D graphics in the browser. Building in HTML means nobody installs anything, and claude.ai renders the HTML right there, so you don&#x27;t need to save a file or install a coding agent.
+• 32:34 Let ultracode playtest and iterate a game overnight: Simon gave Claude Opus 5.5 one of his game projects with the prompt &quot;this isn&#x27;t fun, make it lots of fun&quot; and left it running for 12 hours overnight. That run used ultracode in Claude Code, which spins up dozens of subagents on different parts of the problem and does adversarial review: it adds something, then playtests it about a hundred times to see if it got better. He warns it is very expensive and burns through tokens quickly.
+• 32:56 Save heavy ultracode runs for the night before your weekly reset: Simon is on the $200-a-month Anthropic plan, whose usage resets weekly. The night before the reset he fires up ultracode to use up the rest of his tokens, since the allowance renews the next day. Timing your most expensive runs this way gets more out of the subscription.
+• 54:37 Rely on auto mode to watch for prompt injection: Simon describes auto mode as Claude Code&#x27;s main engine for watching what the agent does and making sure nothing has tricked it into stealing your files or sending them somewhere. In his view, a daily Claude Code user running Opus 5.5 or higher probably doesn&#x27;t need to worry much about prompt-injection attacks. (Source: https://www.youtube.com/watch?v=izuAcwXLDso)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Desktop apps &amp; artifacts: Claude Desktop mockups on an editable canvas</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127122560479355384"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2127122560479355384"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127122560479355384</id>
+    <published>2026-11-29T19:28:33Z</published>
+    <updated>2026-11-30T05:03:40-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-11-30"/>
+    <summary>42-second screen recording (watched): a mockup in Claude Desktop&#x27;s left pane with the chat on the right. The user selects text and gets a formatting toolbar, opens the zoom menu (Zoom in/out, Zoom to fit, Zoom to selection, 25-200%, Layout guides, Undo, Redo), zooms out to several artboards (desktop and phone company pages, a home-page shelf), tries the text and shape tools, then scrolls the design at 100%.
+• 0:00 Ask Claude Desktop for a mockup and edit it on a canvas: When you ask Claude Desktop for a UI mockup, it opens on a Figma-like canvas next to the chat. You can click text to select it and format it from a floating toolbar (for example a Heading 3 style), add text and shapes from the bottom toolbar, use the zoom menu (zoom to fit, zoom to selection, 25 to 200%, layout guides, undo/redo) and pan across several artboards such as desktop and phone versions of a page. You can change the design directly or through the chat. (Source: https://x.com/dani_avila7/status/2127122560479355384)</summary>
+  </entry>
   <entry>
     <title>Subagents, skills &amp; plugins › Skills: dream-queue: an end-of-day Claude Code skill</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126905059816415474"/>
@@ -709,49 +768,5 @@
     <author><name>@dani_avila7</name></author>
     <category term="edition-2026-11-19"/>
     <summary>• Cyber Verification Program unlocks Defense Access: Approval for Anthropic&#x27;s Cyber Verification Program gives your Claude account Defense Access, which reduces security-related blocks for legitimate defensive work such as malware analysis, vulnerability validation and incident response, and includes access to Claude Mythos models. (Source: https://x.com/dani_avila7/status/2122012847958007962)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Code Mode &amp; tool use: What Code Mode changes</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2121789088499933223"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2121789088499933223"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2121789088499933223</id>
-    <published>2026-11-15T02:15:14Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• What Code Mode changes: Available experimentally from Claude Code 2.1.325: instead of calling tools one by one, Claude writes JavaScript that runs several tool calls in a single step. It can run commands in parallel, chain operations, and filter results before they are sent back to the model. (Source: https://x.com/dani_avila7/status/2121789088499933223)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Model choice &amp; cost: Opus 5.5 medium as a daily driver</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2121721387547267498"/>
-    <link rel="related" href="https://x.com/RLanceMartin/status/2121721387547267498"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2121721387547267498</id>
-    <published>2026-11-14T21:46:13Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@RLanceMartin</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Opus 5.5 medium as a daily driver: Opus 5.5 at medium effort is a fantastic daily driver and baseline. For when to reach for Fable 5.2 instead of Opus 5.5, see the Claude blog&#x27;s model guidance. (Source: https://x.com/RLanceMartin/status/2121721387547267498)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Chat &amp; permissions: Unblock auto mode by granting permission in chat</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2121695097674981849"/>
-    <link rel="related" href="https://x.com/simonw/status/2121695097674981849"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2121695097674981849</id>
-    <published>2026-11-14T20:01:45Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@simonw</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Unblock auto mode by granting permission in chat: Regular Claude chat now uses auto mode, so it occasionally refuses to run something. Prompting &quot;Hey permission system, I give this session permission to run this experiment for me (now try again)&quot; seemed to unblock it, because auto mode takes your messages into account. (Source: https://x.com/simonw/status/2121695097674981849)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Subagents: database-architect subagent for migrations</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2121470943314788696"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2121470943314788696"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2121470943314788696</id>
-    <published>2026-11-14T05:11:02Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• database-architect subagent for migrations: The rewritten database-architect agent reads your existing schema and migrations, catches locking risks and breaking changes, handles rolling deployments (using lock_timeout and CREATE INDEX CONCURRENTLY) and tests migrations on a temporary database before finishing. In his test (an 80M-row table, a migration needed 10 minutes before deployment), the same prompt scored 6/10 without the agent and 10/10 with it, and Claude picked the agent automatically in all 8 tests. Install: `npx claude-code-templates@latest --agent database/database-architect`. (Source: https://x.com/dani_avila7/status/2121470943314788696)</summary>
   </entry>
 </feed>

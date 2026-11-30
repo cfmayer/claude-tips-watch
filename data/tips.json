@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-11-29T04:56:43-07:00",
+ "last_run": "2026-11-30T05:03:40-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -126,6 +126,14 @@
    "window": "2026-11-28/2026-11-29",
    "tips_added": 3,
    "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30",
+   "window": "2026-11-29/2026-11-30",
+   "tips_added": 16,
+   "sources_added": 4,
    "source_summaries_updated": 0
   }
  ],
@@ -3058,6 +3066,386 @@
    "added_at": "2026-11-29T04:56:43-07:00",
    "edition": "2026-11-29",
    "source_id": "x-2126827093799440702"
+  },
+  {
+   "id": "x-2127251195567726787",
+   "posted_at": "2026-11-30T03:59:42Z",
+   "author": "dani_avila7",
+   "date": "2026-11-29",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Check each new skill against Anthropic's nine skill categories",
+   "tip": "After cataloging hundreds of internal skills, Anthropic found they cluster into nine types: library and API reference, product verification, data fetching and analysis, business process and team automation, code scaffolding and templates, code quality and review, CI/CD and deployment, runbooks, and infrastructure operations. The best skills fit cleanly into one; a skill that straddles several is probably trying to do too much and confuses the agent. The list also works as a checklist for gaps in your own skills library.",
+   "source_type": "post",
+   "tags": [
+    "skills",
+    "skill design",
+    "categories"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127251195567726787",
+   "related_urls": [
+    "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/"
+   ],
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30",
+   "source_id": "x-2127251195567726787"
+  },
+  {
+   "id": "x-2127251195567726787-2",
+   "posted_at": "2026-11-30T03:59:42Z",
+   "author": "dani_avila7",
+   "date": "2026-11-29",
+   "topic": "Verification & security",
+   "subcategory": "Verification",
+   "title": "Spend real effort on verification skills: they help output quality most",
+   "tip": "Inside Anthropic, skills that tell Claude how to test that code actually works (often paired with Playwright, tmux or other tools) had the most measurable impact on Claude's output quality; it can be worth an engineer spending a week just on them. Useful techniques: have Claude record a video of what it tested, or enforce programmatic assertions on state at each step, using scripts bundled in the skill. Examples: a signup-flow driver in a headless browser, a checkout verifier using Stripe test cards, a tmux driver for CLIs that need a TTY.",
+   "source_type": "post",
+   "tags": [
+    "skills",
+    "verification",
+    "playwright",
+    "tmux"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127251195567726787",
+   "related_urls": [
+    "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/"
+   ],
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30",
+   "source_id": "x-2127251195567726787"
+  },
+  {
+   "id": "x-2127251195567726787-3",
+   "posted_at": "2026-11-30T03:59:42Z",
+   "author": "dani_avila7",
+   "date": "2026-11-29",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Give every skill a Gotchas section and keep adding to it",
+   "tip": "The highest-signal part of a skill is its Gotchas section, built from the failure points Claude actually hits when using it, such as \"this table is append-only, take the highest version, not the newest created_at\" or \"this field is @request_id in one service and trace_id in another\". Skip what Claude already does by default; focus on knowledge that pushes it out of its normal way of thinking. Most of Anthropic's best skills started as a few lines and a single gotcha.",
+   "source_type": "post",
+   "tags": [
+    "skills",
+    "gotchas",
+    "skill design"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127251195567726787",
+   "related_urls": [
+    "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/"
+   ],
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30",
+   "source_id": "x-2127251195567726787"
+  },
+  {
+   "id": "x-2127251195567726787-4",
+   "posted_at": "2026-11-30T03:59:42Z",
+   "author": "dani_avila7",
+   "date": "2026-11-29",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Treat the skill folder as progressive disclosure",
+   "tip": "A skill is a folder, not just a markdown file. Tell Claude in SKILL.md which files exist and when to use them, and it will read them at the right time: split detailed signatures and examples into references/api.md, keep an output template in assets/, add folders of scripts and examples. Bundling helper scripts or a small library (with gotchas in the docstrings) lets Claude compose them into one-off scripts instead of rebuilding boilerplate. State the goal and constraints rather than every step, so Claude can adapt.",
+   "source_type": "post",
+   "tags": [
+    "skills",
+    "progressive disclosure",
+    "scripts",
+    "references"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127251195567726787",
+   "related_urls": [
+    "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/"
+   ],
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30",
+   "source_id": "x-2127251195567726787"
+  },
+  {
+   "id": "x-2127251195567726787-5",
+   "posted_at": "2026-11-30T03:59:42Z",
+   "author": "dani_avila7",
+   "date": "2026-11-29",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Write the skill description as a trigger for the model",
+   "tip": "At session start Claude Code builds a list of every available skill with its description, and Claude scans that list to decide whether a skill fits the request. So the description field should say when to trigger the skill, including trigger words (for example \"babysit\" for a PR-babysitting skill), not summarize it for humans.",
+   "source_type": "post",
+   "tags": [
+    "skills",
+    "description",
+    "triggering"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127251195567726787",
+   "related_urls": [
+    "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/"
+   ],
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30",
+   "source_id": "x-2127251195567726787"
+  },
+  {
+   "id": "x-2127251195567726787-6",
+   "posted_at": "2026-11-30T03:59:42Z",
+   "author": "dani_avila7",
+   "date": "2026-11-29",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Store skill setup in config.json and let Claude ask for what's missing",
+   "tip": "For skills that need user context (say, which Slack channel a standup skill posts to), keep that setup in a config.json in the skill directory; if it isn't set up, the agent asks the user. To get structured multiple-choice questions, tell Claude to use the AskUserQuestion tool.",
+   "source_type": "post",
+   "tags": [
+    "skills",
+    "config.json",
+    "AskUserQuestion"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127251195567726787",
+   "related_urls": [
+    "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/"
+   ],
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30",
+   "source_id": "x-2127251195567726787"
+  },
+  {
+   "id": "x-2127251195567726787-7",
+   "posted_at": "2026-11-30T03:59:42Z",
+   "author": "dani_avila7",
+   "date": "2026-11-29",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Give skills memory with a log file in CLAUDE_PLUGIN_DATA",
+   "tip": "A skill can remember past runs by storing data: an append-only text log, JSON files or even SQLite. A standup-post skill that keeps a standups.log of every post can read its own history next time and report only what changed since yesterday. Use the ${CLAUDE_PLUGIN_DATA} environment variable for a stable directory to keep that data.",
+   "source_type": "post",
+   "tags": [
+    "skills",
+    "memory",
+    "CLAUDE_PLUGIN_DATA",
+    "plugins"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127251195567726787",
+   "related_urls": [
+    "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/",
+    "https://code.claude.com/docs/en/plugins-reference#persistent-data-directory"
+   ],
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30",
+   "source_id": "x-2127251195567726787"
+  },
+  {
+   "id": "x-2127251195567726787-8",
+   "posted_at": "2026-11-30T03:59:42Z",
+   "author": "dani_avila7",
+   "date": "2026-11-29",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Put opinionated hooks inside skills so they only run on demand",
+   "tip": "Skills can include hooks that switch on only when the skill is called and last only for that session. Use this for guardrails you don't want all the time: a /careful skill that blocks rm -rf, DROP TABLE, force-push and kubectl delete via a PreToolUse matcher on Bash when you're touching prod, or a /freeze skill that blocks any Edit/Write outside one directory while you add debug logs.",
+   "source_type": "post",
+   "tags": [
+    "skills",
+    "hooks",
+    "PreToolUse",
+    "guardrails"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127251195567726787",
+   "related_urls": [
+    "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/"
+   ],
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30",
+   "source_id": "x-2127251195567726787"
+  },
+  {
+   "id": "x-2127251195567726787-9",
+   "posted_at": "2026-11-30T03:59:42Z",
+   "author": "dani_avila7",
+   "date": "2026-11-29",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Share skills in the repo first, then move to a plugin marketplace",
+   "tip": "Small teams working in few repos can check skills into ./.claude/skills. Every checked-in skill adds a bit to the model's context, so as you scale, an internal Claude Code plugin marketplace lets people choose which skills to install and include a setup flow. Anthropic lets skills prove themselves in a sandbox folder first and moves them into the marketplace by PR once they get traction. Skills can depend on each other just by naming another skill; Claude invokes it if it's installed. To measure usage and spot undertriggering skills, log skill calls with a PreToolUse hook.",
+   "source_type": "post",
+   "tags": [
+    "skills",
+    "plugins",
+    "marketplace",
+    "measuring"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127251195567726787",
+   "related_urls": [
+    "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/"
+   ],
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30",
+   "source_id": "x-2127251195567726787"
+  },
+  {
+   "id": "x-2127122560479355384",
+   "posted_at": "2026-11-29T19:28:33Z",
+   "author": "dani_avila7",
+   "date": "2026-11-29",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Ask Claude Desktop for a mockup and edit it on a canvas",
+   "tip": "When you ask Claude Desktop for a UI mockup, it opens on a Figma-like canvas next to the chat. You can click text to select it and format it from a floating toolbar (for example a Heading 3 style), add text and shapes from the bottom toolbar, use the zoom menu (zoom to fit, zoom to selection, 25 to 200%, layout guides, undo/redo) and pan across several artboards such as desktop and phone versions of a page. You can change the design directly or through the chat.",
+   "source_type": "video",
+   "tags": [
+    "Claude Desktop",
+    "mockups",
+    "canvas",
+    "design",
+    "video"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127122560479355384",
+   "video_timestamp": "0:00",
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30",
+   "source_id": "x-2127122560479355384"
+  },
+  {
+   "id": "x-2127201359095300096",
+   "posted_at": "2026-11-30T00:41:40Z",
+   "author": "dani_avila7",
+   "date": "2026-11-29",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Browse company pages on AI Templates for Claude Code components",
+   "tip": "aitmpl.com now has a Companies section that groups agent components by company. Vercel's page lists Claude Code commands, skills, agents, hooks, settings and mods for Vercel and Next.js. Each component shows its install command, for example npx claude-code-templates@latest --skill web-development/react-best-practices (which writes its files to .claude/skills/react-best-practices), plus an agent-compatibility tab showing whether Claude Code loads it.",
+   "source_type": "video",
+   "tags": [
+    "aitmpl",
+    "claude-code-templates",
+    "skills",
+    "Vercel",
+    "video"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127201359095300096",
+   "video_timestamp": "0:23",
+   "related_urls": [
+    "https://www.aitmpl.com/companies/vercel/"
+   ],
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30",
+   "source_id": "x-2127201359095300096"
+  },
+  {
+   "id": "yt-izuAcwXLDso-1",
+   "posted_at": "2026-11-30T00:37:18Z",
+   "author": "simonw",
+   "date": "2026-11-29",
+   "topic": "Prompting & context",
+   "subcategory": "Prompt patterns",
+   "title": "Ask for options when stuck, or tell Claude to use its own judgment",
+   "tip": "Simon Willison throws problems he has been stuck on for years at Fable 5.2 with \"hey, give me some options\"; it comes back with two or three approaches, and at least one sets him in a useful direction. When an agent reaches a fork it could take either way, saying \"use your own judgment\" usually gets a good path, so you can hand off fairly sophisticated decisions and keep the hard parts for yourself.",
+   "source_type": "video",
+   "tags": [
+    "prompting",
+    "Fable 5.2",
+    "decision making",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=504s",
+   "video_timestamp": "8:24",
+   "source_id": "yt-izuAcwXLDso",
+   "credit": "Podcast with @simonw",
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30"
+  },
+  {
+   "id": "yt-izuAcwXLDso-2",
+   "posted_at": "2026-11-30T00:37:18Z",
+   "author": "simonw",
+   "date": "2026-11-29",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Prompt for an HTML and three.js game to play it right in claude.ai",
+   "tip": "For a first vibe-coded game, ask for something like \"use HTML and three.js to build a mobile-friendly game that ...\". three.js is the most popular JavaScript 3D library and agents know it inside out, so naming it is shorthand for real 3D graphics in the browser. Building in HTML means nobody installs anything, and claude.ai renders the HTML right there, so you don't need to save a file or install a coding agent.",
+   "source_type": "video",
+   "tags": [
+    "games",
+    "three.js",
+    "HTML",
+    "claude.ai",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=1358s",
+   "video_timestamp": "22:38",
+   "source_id": "yt-izuAcwXLDso",
+   "credit": "Podcast with @simonw",
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30"
+  },
+  {
+   "id": "yt-izuAcwXLDso-3",
+   "posted_at": "2026-11-30T00:37:18Z",
+   "author": "simonw",
+   "date": "2026-11-29",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Subagents",
+   "title": "Let ultracode playtest and iterate a game overnight",
+   "tip": "Simon gave Claude Opus 5.5 one of his game projects with the prompt \"this isn't fun, make it lots of fun\" and left it running for 12 hours overnight. That run used ultracode in Claude Code, which spins up dozens of subagents on different parts of the problem and does adversarial review: it adds something, then playtests it about a hundred times to see if it got better. He warns it is very expensive and burns through tokens quickly.",
+   "source_type": "video",
+   "tags": [
+    "ultracode",
+    "subagents",
+    "games",
+    "adversarial review",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=1954s",
+   "video_timestamp": "32:34",
+   "source_id": "yt-izuAcwXLDso",
+   "credit": "Podcast with @simonw",
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30"
+  },
+  {
+   "id": "yt-izuAcwXLDso-4",
+   "posted_at": "2026-11-30T00:37:18Z",
+   "author": "simonw",
+   "date": "2026-11-29",
+   "topic": "Claude Code",
+   "subcategory": "Model choice & cost",
+   "title": "Save heavy ultracode runs for the night before your weekly reset",
+   "tip": "Simon is on the $200-a-month Anthropic plan, whose usage resets weekly. The night before the reset he fires up ultracode to use up the rest of his tokens, since the allowance renews the next day. Timing your most expensive runs this way gets more out of the subscription.",
+   "source_type": "video",
+   "tags": [
+    "ultracode",
+    "usage limits",
+    "subscription",
+    "cost",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=1976s",
+   "video_timestamp": "32:56",
+   "source_id": "yt-izuAcwXLDso",
+   "credit": "Podcast with @simonw",
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30"
+  },
+  {
+   "id": "yt-izuAcwXLDso-5",
+   "posted_at": "2026-11-30T00:37:18Z",
+   "author": "simonw",
+   "date": "2026-11-29",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Rely on auto mode to watch for prompt injection",
+   "tip": "Simon describes auto mode as Claude Code's main engine for watching what the agent does and making sure nothing has tricked it into stealing your files or sending them somewhere. In his view, a daily Claude Code user running Opus 5.5 or higher probably doesn't need to worry much about prompt-injection attacks.",
+   "source_type": "video",
+   "tags": [
+    "auto mode",
+    "prompt injection",
+    "security",
+    "video"
+   ],
+   "source_url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=3277s",
+   "video_timestamp": "54:37",
+   "source_id": "yt-izuAcwXLDso",
+   "credit": "Podcast with @simonw",
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30"
   }
  ],
  "sources": [
@@ -3789,6 +4177,59 @@
    "date": "2026-11-28",
    "added_at": "2026-11-29T04:56:43-07:00",
    "edition": "2026-11-29"
+  },
+  {
+   "type": "post",
+   "title": "Lessons from building Claude Code: how Anthropic uses skills",
+   "id": "x-2127251195567726787",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2127251195567726787",
+   "date": "2026-11-29",
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30"
+  },
+  {
+   "type": "video",
+   "title": "Claude Desktop mockups on an editable canvas",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 42,
+   "summary": "42-second screen recording (watched): a mockup in Claude Desktop's left pane with the chat on the right. The user selects text and gets a formatting toolbar, opens the zoom menu (Zoom in/out, Zoom to fit, Zoom to selection, 25-200%, Layout guides, Undo, Redo), zooms out to several artboards (desktop and phone company pages, a home-page shelf), tries the text and shape tools, then scrolls the design at 100%.",
+   "id": "x-2127122560479355384",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2127122560479355384",
+   "date": "2026-11-29",
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30"
+  },
+  {
+   "type": "video",
+   "title": "Company pages on AI Templates",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 39,
+   "summary": "39-second screen recording (watched): aitmpl.com's Vercel company page (\"Claude Code components for Vercel and Next.js\") listing commands, skills, agents, hooks, settings and mods; at 0:23 the react-best-practices skill with its npx claude-code-templates install command; at 0:35 the Compatibility tab showing Claude Code \"Loads\".",
+   "id": "x-2127201359095300096",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2127201359095300096",
+   "date": "2026-11-29",
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30"
+  },
+  {
+   "id": "yt-izuAcwXLDso",
+   "url": "https://www.youtube.com/watch?v=izuAcwXLDso",
+   "posted_in": "https://x.com/simonw/status/2127200261739618540",
+   "type": "video",
+   "duration_s": 4433,
+   "summary_status": "done",
+   "has_local_copy": true,
+   "title": "Coding is solved: Now what do we do? (Simon Willison on Lenny's Podcast)",
+   "summary": "73:53 podcast (watched in three parts): Simon Willison on AI mania and working with Fable 5.2 and Opus 5.5, vibe-coding games (three.js and HTML, overnight ultracode runs in Claude Code), go-to-market as the new moat, the \"Deep Blue\" moment for engineers and mathematicians, AI-found security bugs and prompt injection (Claude Code auto mode), recursive self-improvement, the junior-engineer job market, and kakapo breeding season.",
+   "author": "simonw",
+   "date": "2026-11-29",
+   "added_at": "2026-11-30T05:03:40-07:00",
+   "edition": "2026-11-30"
   }
  ],
  "schema_version": 2

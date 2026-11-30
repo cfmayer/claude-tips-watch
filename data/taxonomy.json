@@ -162,6 +162,13 @@
     "dreaming",
     "wiki"
    ]
+  },
+  {
+   "name": "Prompt patterns",
+   "keywords": [
+    "give me some options",
+    "own judgment"
+   ]
   }
  ],
  "Claude API & platform": [
