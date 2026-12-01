@@ -5,8 +5,84 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-11-30T05:03:40-07:00</updated>
+  <updated>2026-12-01T04:56:11-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: stack-viewer mod: /stack for MCP servers</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127636065242546455"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2127636065242546455"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127636065242546455</id>
+    <published>2026-12-01T05:29:02Z</published>
+    <updated>2026-12-01T04:56:11-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>• Run /stack to see what each MCP server loads into a session: With dani_avila7&#x27;s updated stack-viewer mod installed, /stack shows per MCP server: token usage per tool and which tools are deferred, the skills and prompts the server provides, server scope and precedence, in a persistent panel. (Source: https://x.com/dani_avila7/status/2127636065242546455)</summary>
+  </entry>
+  <entry>
+    <title>Projects &amp; cloud sessions › Projects: Claude Projects: how to set up a project before you start working (updated Nov 30)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127587033098899538"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2127587033098899538"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127587033098899538</id>
+    <published>2026-12-01T02:14:12Z</published>
+    <updated>2026-12-01T04:56:11-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>• Curate a project&#x27;s Context instead of dumping files into it: Leave the Project coordinator (Beta) toggle on when you create a project; it is what splits work into parallel background threads. In Context, add only the one or two repositories almost every task touches and name the rest in the project instructions, since a thread can clone another repo mid-task. Don&#x27;t upload folders with hundreds of spreadsheets, PDFs or markdown files: a clean, relevant context lets Claude trust everything in it. If attaching repositories fails, reconnect GitHub at claude.ai/customize/connectors/integration-github; threads need the Claude GitHub App on each repo plus newer permissions.
+• Pick separate coordinator and thread models, and watch thread effort: In a project&#x27;s General settings you choose a Coordinator model and a Threads model; only threads take an effort level, and high effort on every thread is what burns through a plan fastest. Dani runs Mythos 5.2 as coordinator with Opus 5.5 at Medium effort on threads, and suggests Opus 5.5 plus Sonnet 5 for simpler projects. You can still ask for a different model on a single task in the conversation. Also turn on &quot;Continue threads automatically when usage limits reset&quot;.
+• Write Project instructions as the project&#x27;s CLAUDE.md and prune Auto memory: Project instructions (Memory settings, up to 16,000 characters) reach the coordinator and every new thread, so treat them as the project&#x27;s CLAUDE.md. Don&#x27;t repeat what each repo&#x27;s own CLAUDE.md already says; instead cover project context, each source and where it lives, which source is the source of truth when they conflict, how sources relate, invariants no task may break, and what to read first. Auto memory&#x27;s index, MEMORY.md, is read by every thread; if the UI marks it Over limit, the overflow no longer reaches threads, so review and clean up stale memory files now and then. Typing a note in the box at the bottom adds it to memory.
+• Keep keys out of Claude with network secrets and a setup script: A project&#x27;s threads run in a Cloud environment (the same environments used by other Claude Code cloud sessions and scheduled tasks). Keep Network access on Trusted and add extra hosts with Custom rather than opening full access. Use environment variables only for plain config such as regions or project IDs, since Claude and its commands can read them; put API keys in Network secrets, which the agent proxy attaches to requests for the hosts you list, so the key never reaches Claude or the session. A Bash setup script (up to 64 KB) runs before Claude Code launches and its file results are cached, but running processes such as a database must start per session.
+• Connect every connector before a project starts working: Connectors and plugins are now account-level, not project settings. Connect the MCP servers your threads need once at claude.ai/customize/connectors and make sure each is fully connected before sending work: every call to an MCP that isn&#x27;t connected wastes tokens and adds noise. Plugins and marketplaces are added from their own entry in Claude&#x27;s left sidebar.
+• Use Usage, Advanced and one-thread-per-PR to keep a project tidy: A project&#x27;s Usage section shows tokens (input, output, cache write and read), each scheduled task&#x27;s share with a toggle to pause it, and threads ranked by tokens. Advanced offers Pause project (saves usage), Restart Claude (if the main chat stops responding) and Debug access, which lets another project read this one&#x27;s chat and threads read-only, 7 days by default. Open a new thread for every pull request, even within one task, so each merged change maps to the thread that explains it. Ask the coordinator to run recurring jobs (say, a weekly dependency report) and it creates a scheduled task that runs as threads. There is a limit of 200 new threads per day across projects. (Source: https://x.com/dani_avila7/status/2127587033098899538)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Releases &amp; changelog: Claude Code 2.1.333 release highlights (unofficial changelog)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127534925863600406"/>
+    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2127534925863600406"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127534925863600406</id>
+    <published>2026-11-30T22:47:08Z</published>
+    <updated>2026-12-01T04:56:11-07:00</updated>
+    <author><name>@ClaudeCodeLog</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>42-second animated release card (watched): 2.1.333 with 67 flag and 268 CLI changes; highlights: stop one workflow agent while siblings continue (0:15), local /code-review follows the root REVIEW.md (0:21), gateway 429s carry error_code spend_limit_reached (0:28). Details in the thread.
+• Cap runaway asyncRewake hook loops: An asyncRewake hook that keeps exiting quickly with code 2 used to wake Claude in an endless loop. As of 2.1.333 wakes stop after 8 in a row; change the cap with the CLAUDE_CODE_STOP_HOOK_BLOCK_CAP environment variable.
+• See built-in plugins and hide example prompts in /plugin: 2.1.333 adds a Built-in tab to /plugin listing built-in plugins by group, including which ones your organization&#x27;s settings lock on or off, and an &quot;Example prompts&quot; switch in /plugin that turns off the dim &quot;Try ...&quot; examples in the empty prompt. claude plugin validate also gained a Runs list of the commands and servers a plugin&#x27;s or marketplace&#x27;s files name.
+• 0:15 Stop one workflow agent without halting its siblings: 2.1.333 lets Claude stop a single running agent in a workflow while the other agents keep going, for targeted stops instead of halting the whole workflow.
+• 0:21 Put review rules in REVIEW.md for local /code-review: From Claude Code 2.1.333, a local /code-review follows the REVIEW.md at the root of your repository&#x27;s default branch, so your repo&#x27;s review rules are enforced in local reviews too.
+• 0:28 Detect spend-limit 429s by their error code: Since 2.1.333 the gateway&#x27;s 429 for a user who hit their spend limit carries error.details.error_code: spend_limit_reached, so scripts and systems can tell a spend-limit hit apart from ordinary rate limiting. (Source: https://x.com/ClaudeCodeLog/status/2127534925863600406)</summary>
+  </entry>
+  <entry>
+    <title>Projects &amp; cloud sessions › Projects: Claude Code Projects beta for Team and Enterprise</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127508383783903626"/>
+    <link rel="related" href="https://x.com/ClaudeDevs/status/2127508383783903626"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127508383783903626</id>
+    <published>2026-11-30T21:01:40Z</published>
+    <updated>2026-12-01T04:56:11-07:00</updated>
+    <author><name>@ClaudeDevs</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>• Turn on Projects for a Team or Enterprise org: The Claude Code Projects public beta now covers Team and Enterprise plans, but an Owner has to switch it on first: Organization settings &gt; Projects, then turn on Project coordinator (or go straight to claude.ai/admin-settings/projects). A project takes a large job, such as answering an RFP or a code migration, splits it into threads and runs them in parallel. (Source: https://x.com/ClaudeDevs/status/2127508383783903626)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › PR review &amp; shipping: Claude Security plugin as a GitHub Action</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127487260300079139"/>
+    <link rel="related" href="https://x.com/ClaudeDevs/status/2127487260300079139"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127487260300079139</id>
+    <published>2026-11-30T19:37:44Z</published>
+    <updated>2026-12-01T04:56:11-07:00</updated>
+    <author><name>@ClaudeDevs</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>• Run the Claude Security plugin as a GitHub Action on PRs: The Claude Security plugin for Claude Code can now run as a GitHub Action: it reviews pull requests for vulnerabilities, suggests fixes you can commit, and can block the merge. The plugin can also triage scanner findings, help reduce your attack surface, and show scans live. (Source: https://x.com/ClaudeDevs/status/2127487260300079139)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Model upgrades: Sonnet 4.5 retires on the Claude API</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127485286536118311"/>
+    <link rel="related" href="https://x.com/cjav_dev/status/2127485286536118311"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127485286536118311</id>
+    <published>2026-11-30T19:29:53Z</published>
+    <updated>2026-12-01T04:56:11-07:00</updated>
+    <author><name>@cjav_dev</name></author>
+    <category term="edition-2026-12-01"/>
+    <summary>• Move off Sonnet 4.5 to claude-sonnet-5-5, and check prefill and thinking budgets: Sonnet 4.5 retired on the Claude API on Nov 30, 2026, so requests to it fail once it&#x27;s off. Switch to claude-sonnet-5-5, but it isn&#x27;t a drop-in replacement: requests using prefill or thinking budgets return a 400, so follow the Sonnet 5.5 migration guide. (Source: https://x.com/cjav_dev/status/2127485286536118311)</summary>
+  </entry>
   <entry>
     <title>Subagents, skills &amp; plugins › Skills: Lessons from building Claude Code: how Anthropic uses skills</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127251195567726787"/>
@@ -702,71 +778,5 @@
     <author><name>@ClaudeDevs</name></author>
     <category term="edition-2026-11-19"/>
     <summary>• Try experimental Code Mode: Code Mode is a new, experimental way for Claude Code to work with tools: Claude writes scripts that chain your tools together, and it can answer you while long commands are still running. Opt in with `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1`. (Source: https://x.com/ClaudeDevs/status/2122801681939234950)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Auth &amp; billing: Linked billing (beta)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122751844455956760"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2122751844455956760"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122751844455956760</id>
-    <published>2026-11-17T18:00:53Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Linked billing (beta): Linked billing is in beta on the Claude Platform: users of tools like Factory, Linear and Ramp can pay for Claude API usage through their own Claude Platform organization without sharing an API key. (Source: https://x.com/ClaudeDevs/status/2122751844455956760)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: AI Templates MCP in the Claude plugin marketplace</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122544936239218893"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2122544936239218893"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122544936239218893</id>
-    <published>2026-11-17T04:18:42Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• AI Templates MCP in the Claude plugin marketplace: The AI Templates MCP in the official Claude Plugin Marketplace lets Claude search nearly 2,000 Claude Code components (agents, skills, hooks, commands, MCPs, settings, plugins), inspect their source and security scans, and generate one command that installs up to 20 of them. Tools: search_components, get_component, get_install_command, list_categories. It is remote, read-only and needs no account. (Source: https://x.com/dani_avila7/status/2122544936239218893)</summary>
-  </entry>
-  <entry>
-    <title>Verification &amp; security › Sandboxing: The external sandbox pattern</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122500307557265651"/>
-    <link rel="related" href="https://x.com/simonw/status/2122500307557265651"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122500307557265651</id>
-    <published>2026-11-17T01:21:22Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@simonw</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• The external sandbox pattern: In the external sandbox pattern, the coding agent runs on your Mac but executes code inside a WebAssembly, QEMU or Apple Container sandbox. The write-up includes a demo for Claude Code (plus Codex and Pi). (Source: https://x.com/simonw/status/2122500307557265651)</summary>
-  </entry>
-  <entry>
-    <title>Verification &amp; security › Verification: Let Claude verify its own work</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122457608963395586"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2122457608963395586"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122457608963395586</id>
-    <published>2026-11-16T22:31:41Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Let Claude verify its own work: Claude writes better code when it can verify its work, and checks that used to be expensive (tests, benchmarks, end-to-end runs) are now cheap. The Claude Code team&#x27;s approach is written up on the Claude blog. (Source: https://x.com/ClaudeDevs/status/2122457608963395586)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Desktop, themes &amp; simulators: Test foldable layouts with iPhone Duo</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122439098740674839"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2122439098740674839"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122439098740674839</id>
-    <published>2026-11-16T21:18:08Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Test foldable layouts with iPhone Duo: Claude Code on desktop supports iPhone Duo in the iOS simulator (public beta). Run your app on Duo next to your conversation, and Claude can fold and unfold the device to test each layout. (Source: https://x.com/ClaudeDevs/status/2122439098740674839)</summary>
-  </entry>
-  <entry>
-    <title>Verification &amp; security › Security programs: Cyber Verification Program unlocks Defense Access</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122012847958007962"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2122012847958007962"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122012847958007962</id>
-    <published>2026-11-15T17:04:22Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Cyber Verification Program unlocks Defense Access: Approval for Anthropic&#x27;s Cyber Verification Program gives your Claude account Defense Access, which reduces security-related blocks for legitimate defensive work such as malware analysis, vulnerability validation and incident response, and includes access to Claude Mythos models. (Source: https://x.com/dani_avila7/status/2122012847958007962)</summary>
   </entry>
 </feed>

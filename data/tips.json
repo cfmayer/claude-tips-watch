@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-11-30T05:03:40-07:00",
+ "last_run": "2026-12-01T04:56:11-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -134,6 +134,14 @@
    "window": "2026-11-29/2026-11-30",
    "tips_added": 16,
    "sources_added": 4,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01",
+   "window": "2026-11-30/2026-12-01",
+   "tips_added": 15,
+   "sources_added": 6,
    "source_summaries_updated": 0
   }
  ],
@@ -3446,6 +3454,359 @@
    "credit": "Podcast with @simonw",
    "added_at": "2026-11-30T05:03:40-07:00",
    "edition": "2026-11-30"
+  },
+  {
+   "id": "x-2127508383783903626",
+   "posted_at": "2026-11-30T21:01:40Z",
+   "author": "ClaudeDevs",
+   "date": "2026-11-30",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Projects",
+   "title": "Turn on Projects for a Team or Enterprise org",
+   "tip": "The Claude Code Projects public beta now covers Team and Enterprise plans, but an Owner has to switch it on first: Organization settings > Projects, then turn on Project coordinator (or go straight to claude.ai/admin-settings/projects). A project takes a large job, such as answering an RFP or a code migration, splits it into threads and runs them in parallel.",
+   "source_type": "post",
+   "tags": [
+    "Projects",
+    "Team",
+    "Enterprise",
+    "admin settings",
+    "project coordinator"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2127508383783903626",
+   "related_urls": [
+    "https://claude.ai/admin-settings/projects",
+    "https://x.com/claudeai/status/2127510153205608636"
+   ],
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01",
+   "source_id": "x-2127508383783903626"
+  },
+  {
+   "id": "x-2127587033098899538",
+   "posted_at": "2026-12-01T02:14:12Z",
+   "author": "dani_avila7",
+   "date": "2026-11-30",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Projects",
+   "title": "Curate a project's Context instead of dumping files into it",
+   "tip": "Leave the Project coordinator (Beta) toggle on when you create a project; it is what splits work into parallel background threads. In Context, add only the one or two repositories almost every task touches and name the rest in the project instructions, since a thread can clone another repo mid-task. Don't upload folders with hundreds of spreadsheets, PDFs or markdown files: a clean, relevant context lets Claude trust everything in it. If attaching repositories fails, reconnect GitHub at claude.ai/customize/connectors/integration-github; threads need the Claude GitHub App on each repo plus newer permissions.",
+   "source_type": "article",
+   "tags": [
+    "Projects",
+    "context",
+    "GitHub",
+    "repositories"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127587033098899538",
+   "source_id": "x-2127587033098899538",
+   "related_urls": [
+    "https://x.com/dani_avila7/status/2104356640749187329",
+    "https://claude.ai/customize/connectors/integration-github"
+   ],
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127587033098899538-2",
+   "posted_at": "2026-12-01T02:14:12Z",
+   "author": "dani_avila7",
+   "date": "2026-11-30",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Projects",
+   "title": "Pick separate coordinator and thread models, and watch thread effort",
+   "tip": "In a project's General settings you choose a Coordinator model and a Threads model; only threads take an effort level, and high effort on every thread is what burns through a plan fastest. Dani runs Mythos 5.2 as coordinator with Opus 5.5 at Medium effort on threads, and suggests Opus 5.5 plus Sonnet 5 for simpler projects. You can still ask for a different model on a single task in the conversation. Also turn on \"Continue threads automatically when usage limits reset\".",
+   "source_type": "article",
+   "tags": [
+    "Projects",
+    "models",
+    "effort",
+    "usage limits"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127587033098899538",
+   "source_id": "x-2127587033098899538",
+   "related_urls": [
+    "https://x.com/dani_avila7/status/2104356640749187329"
+   ],
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127587033098899538-3",
+   "posted_at": "2026-12-01T02:14:12Z",
+   "author": "dani_avila7",
+   "date": "2026-11-30",
+   "topic": "Prompting & context",
+   "subcategory": "CLAUDE.md & instructions",
+   "title": "Write Project instructions as the project's CLAUDE.md and prune Auto memory",
+   "tip": "Project instructions (Memory settings, up to 16,000 characters) reach the coordinator and every new thread, so treat them as the project's CLAUDE.md. Don't repeat what each repo's own CLAUDE.md already says; instead cover project context, each source and where it lives, which source is the source of truth when they conflict, how sources relate, invariants no task may break, and what to read first. Auto memory's index, MEMORY.md, is read by every thread; if the UI marks it Over limit, the overflow no longer reaches threads, so review and clean up stale memory files now and then. Typing a note in the box at the bottom adds it to memory.",
+   "source_type": "article",
+   "tags": [
+    "Projects",
+    "project instructions",
+    "CLAUDE.md",
+    "auto memory",
+    "MEMORY.md"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127587033098899538",
+   "source_id": "x-2127587033098899538",
+   "related_urls": [
+    "https://x.com/dani_avila7/status/2104356640749187329"
+   ],
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127587033098899538-4",
+   "posted_at": "2026-12-01T02:14:12Z",
+   "author": "dani_avila7",
+   "date": "2026-11-30",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Long-running cloud sessions",
+   "title": "Keep keys out of Claude with network secrets and a setup script",
+   "tip": "A project's threads run in a Cloud environment (the same environments used by other Claude Code cloud sessions and scheduled tasks). Keep Network access on Trusted and add extra hosts with Custom rather than opening full access. Use environment variables only for plain config such as regions or project IDs, since Claude and its commands can read them; put API keys in Network secrets, which the agent proxy attaches to requests for the hosts you list, so the key never reaches Claude or the session. A Bash setup script (up to 64 KB) runs before Claude Code launches and its file results are cached, but running processes such as a database must start per session.",
+   "source_type": "article",
+   "tags": [
+    "Projects",
+    "cloud environment",
+    "network secrets",
+    "setup script",
+    "security"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127587033098899538",
+   "source_id": "x-2127587033098899538",
+   "related_urls": [
+    "https://x.com/dani_avila7/status/2104356640749187329"
+   ],
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127587033098899538-5",
+   "posted_at": "2026-12-01T02:14:12Z",
+   "author": "dani_avila7",
+   "date": "2026-11-30",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Projects",
+   "title": "Connect every connector before a project starts working",
+   "tip": "Connectors and plugins are now account-level, not project settings. Connect the MCP servers your threads need once at claude.ai/customize/connectors and make sure each is fully connected before sending work: every call to an MCP that isn't connected wastes tokens and adds noise. Plugins and marketplaces are added from their own entry in Claude's left sidebar.",
+   "source_type": "article",
+   "tags": [
+    "Projects",
+    "connectors",
+    "MCP",
+    "plugins"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127587033098899538",
+   "source_id": "x-2127587033098899538",
+   "related_urls": [
+    "https://x.com/dani_avila7/status/2104356640749187329",
+    "https://claude.ai/customize/connectors"
+   ],
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127587033098899538-6",
+   "posted_at": "2026-12-01T02:14:12Z",
+   "author": "dani_avila7",
+   "date": "2026-11-30",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Projects",
+   "title": "Use Usage, Advanced and one-thread-per-PR to keep a project tidy",
+   "tip": "A project's Usage section shows tokens (input, output, cache write and read), each scheduled task's share with a toggle to pause it, and threads ranked by tokens. Advanced offers Pause project (saves usage), Restart Claude (if the main chat stops responding) and Debug access, which lets another project read this one's chat and threads read-only, 7 days by default. Open a new thread for every pull request, even within one task, so each merged change maps to the thread that explains it. Ask the coordinator to run recurring jobs (say, a weekly dependency report) and it creates a scheduled task that runs as threads. There is a limit of 200 new threads per day across projects.",
+   "source_type": "article",
+   "tags": [
+    "Projects",
+    "usage",
+    "scheduled tasks",
+    "pull requests",
+    "debug access"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127587033098899538",
+   "source_id": "x-2127587033098899538",
+   "related_urls": [
+    "https://x.com/dani_avila7/status/2104356640749187329"
+   ],
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127487260300079139",
+   "posted_at": "2026-11-30T19:37:44Z",
+   "author": "ClaudeDevs",
+   "date": "2026-11-30",
+   "topic": "Claude Code",
+   "subcategory": "PR review & shipping",
+   "title": "Run the Claude Security plugin as a GitHub Action on PRs",
+   "tip": "The Claude Security plugin for Claude Code can now run as a GitHub Action: it reviews pull requests for vulnerabilities, suggests fixes you can commit, and can block the merge. The plugin can also triage scanner findings, help reduce your attack surface, and show scans live.",
+   "source_type": "post",
+   "tags": [
+    "security",
+    "GitHub Actions",
+    "pull requests",
+    "plugins",
+    "vulnerabilities"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2127487260300079139",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01",
+   "source_id": "x-2127487260300079139"
+  },
+  {
+   "id": "x-2127534925863600406",
+   "posted_at": "2026-11-30T22:47:08Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-11-30",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Put review rules in REVIEW.md for local /code-review",
+   "tip": "From Claude Code 2.1.333, a local /code-review follows the REVIEW.md at the root of your repository's default branch, so your repo's review rules are enforced in local reviews too.",
+   "source_type": "video",
+   "tags": [
+    "release",
+    "/code-review",
+    "REVIEW.md",
+    "video"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2127534925863600406",
+   "video_timestamp": "0:21",
+   "source_id": "x-2127534925863600406",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127534925863600406-2",
+   "posted_at": "2026-11-30T22:47:08Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-11-30",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Stop one workflow agent without halting its siblings",
+   "tip": "2.1.333 lets Claude stop a single running agent in a workflow while the other agents keep going, for targeted stops instead of halting the whole workflow.",
+   "source_type": "video",
+   "tags": [
+    "release",
+    "workflows",
+    "agents",
+    "video"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2127534925863600406",
+   "video_timestamp": "0:15",
+   "source_id": "x-2127534925863600406",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127534925863600406-3",
+   "posted_at": "2026-11-30T22:47:08Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-11-30",
+   "topic": "Claude API & platform",
+   "subcategory": "Auth & billing",
+   "title": "Detect spend-limit 429s by their error code",
+   "tip": "Since 2.1.333 the gateway's 429 for a user who hit their spend limit carries error.details.error_code: spend_limit_reached, so scripts and systems can tell a spend-limit hit apart from ordinary rate limiting.",
+   "source_type": "video",
+   "tags": [
+    "release",
+    "429",
+    "spend limit",
+    "gateway",
+    "video"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2127534925863600406",
+   "video_timestamp": "0:28",
+   "source_id": "x-2127534925863600406",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127534940904390656",
+   "posted_at": "2026-11-30T22:47:12Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-11-30",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Cap runaway asyncRewake hook loops",
+   "tip": "An asyncRewake hook that keeps exiting quickly with code 2 used to wake Claude in an endless loop. As of 2.1.333 wakes stop after 8 in a row; change the cap with the CLAUDE_CODE_STOP_HOOK_BLOCK_CAP environment variable.",
+   "source_type": "post",
+   "tags": [
+    "release",
+    "hooks",
+    "asyncRewake",
+    "CLAUDE_CODE_STOP_HOOK_BLOCK_CAP"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2127534940904390656",
+   "source_id": "x-2127534925863600406",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127534940904390656-2",
+   "posted_at": "2026-11-30T22:47:12Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-11-30",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "See built-in plugins and hide example prompts in /plugin",
+   "tip": "2.1.333 adds a Built-in tab to /plugin listing built-in plugins by group, including which ones your organization's settings lock on or off, and an \"Example prompts\" switch in /plugin that turns off the dim \"Try ...\" examples in the empty prompt. claude plugin validate also gained a Runs list of the commands and servers a plugin's or marketplace's files name.",
+   "source_type": "post",
+   "tags": [
+    "release",
+    "/plugin",
+    "plugins",
+    "claude plugin validate"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2127534940904390656",
+   "source_id": "x-2127534925863600406",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "id": "x-2127485286536118311",
+   "posted_at": "2026-11-30T19:29:53Z",
+   "author": "cjav_dev",
+   "date": "2026-11-30",
+   "topic": "Claude API & platform",
+   "subcategory": "Model upgrades",
+   "title": "Move off Sonnet 4.5 to claude-sonnet-5-5, and check prefill and thinking budgets",
+   "tip": "Sonnet 4.5 retired on the Claude API on Nov 30, 2026, so requests to it fail once it's off. Switch to claude-sonnet-5-5, but it isn't a drop-in replacement: requests using prefill or thinking budgets return a 400, so follow the Sonnet 5.5 migration guide.",
+   "source_type": "post",
+   "tags": [
+    "Sonnet 4.5",
+    "claude-sonnet-5-5",
+    "migration",
+    "prefill",
+    "thinking"
+   ],
+   "source_url": "https://x.com/cjav_dev/status/2127485286536118311",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide"
+   ],
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01",
+   "source_id": "x-2127485286536118311"
+  },
+  {
+   "id": "x-2127636065242546455",
+   "posted_at": "2026-12-01T05:29:02Z",
+   "author": "dani_avila7",
+   "date": "2026-11-30",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Run /stack to see what each MCP server loads into a session",
+   "tip": "With dani_avila7's updated stack-viewer mod installed, /stack shows per MCP server: token usage per tool and which tools are deferred, the skills and prompts the server provides, server scope and precedence, in a persistent panel.",
+   "source_type": "post",
+   "tags": [
+    "MCP",
+    "mods",
+    "/stack",
+    "context",
+    "tokens"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127636065242546455",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01",
+   "source_id": "x-2127636065242546455"
   }
  ],
  "sources": [
@@ -4230,6 +4591,70 @@
    "date": "2026-11-29",
    "added_at": "2026-11-30T05:03:40-07:00",
    "edition": "2026-11-30"
+  },
+  {
+   "type": "post",
+   "title": "Claude Code Projects beta for Team and Enterprise",
+   "id": "x-2127508383783903626",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2127508383783903626",
+   "date": "2026-11-30",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "type": "article",
+   "title": "Claude Projects: how to set up a project before you start working (updated Nov 30)",
+   "id": "x-2127587033098899538",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2127587033098899538",
+   "date": "2026-11-30",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "type": "post",
+   "title": "Claude Security plugin as a GitHub Action",
+   "id": "x-2127487260300079139",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2127487260300079139",
+   "date": "2026-11-30",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code 2.1.333 release highlights (unofficial changelog)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 42,
+   "summary": "42-second animated release card (watched): 2.1.333 with 67 flag and 268 CLI changes; highlights: stop one workflow agent while siblings continue (0:15), local /code-review follows the root REVIEW.md (0:21), gateway 429s carry error_code spend_limit_reached (0:28). Details in the thread.",
+   "id": "x-2127534925863600406",
+   "author": "ClaudeCodeLog",
+   "url": "https://x.com/ClaudeCodeLog/status/2127534925863600406",
+   "date": "2026-11-30",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "type": "post",
+   "title": "Sonnet 4.5 retires on the Claude API",
+   "id": "x-2127485286536118311",
+   "author": "cjav_dev",
+   "url": "https://x.com/cjav_dev/status/2127485286536118311",
+   "date": "2026-11-30",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
+  },
+  {
+   "type": "post",
+   "title": "stack-viewer mod: /stack for MCP servers",
+   "id": "x-2127636065242546455",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2127636065242546455",
+   "date": "2026-11-30",
+   "added_at": "2026-12-01T04:56:11-07:00",
+   "edition": "2026-12-01"
   }
  ],
  "schema_version": 2
