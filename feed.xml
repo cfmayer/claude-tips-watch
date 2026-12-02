@@ -5,8 +5,96 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-01T04:56:11-07:00</updated>
+  <updated>2026-12-02T04:58:30-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude Code › Commands &amp; settings: 400k auto-compact becomes the default on 1M models</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127937350835806672"/>
+    <link rel="related" href="https://x.com/lydiahallie/status/2127937350835806672"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127937350835806672</id>
+    <published>2026-12-02T01:26:14Z</published>
+    <updated>2026-12-02T04:58:30-07:00</updated>
+    <author><name>@lydiahallie</name></author>
+    <category term="edition-2026-12-02"/>
+    <summary>• Auto-compact now defaults to 400k on 1M models; run /autocompact 1m to keep the full window: Claude Code is rolling out 400k auto-compact as the default for most 1M-context models, which helps usage in long sessions. To keep compaction at the full 1M window, run /autocompact 1m or change it in /config (2.1.334 adds an Auto-compact window row there). (Source: https://x.com/lydiahallie/status/2127937350835806672)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Tool use: Advent of Claude Day 1: Programmatic tool calling</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127899864466088434"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2127899864466088434"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127899864466088434</id>
+    <published>2026-12-01T22:57:16Z</published>
+    <updated>2026-12-02T04:58:30-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-02"/>
+    <summary>22-second clip (watched): the Messages API request adds the code execution tool and allowed_callers on get_stock (0:04); Claude&#x27;s asyncio script calls the tool for 20 shops and prints two lines (0:08); before/after: 20 round trips and 20 results in context vs 1 script and 2 lines (0:15).
+• 0:04 Add allowed_callers to a tool so Claude can call it from code: Include the code execution tool in tools, then add an allowed_callers field to your own tool listing the code execution tool&#x27;s type (the clip shows {**get_stock, &quot;allowed_callers&quot;: [&quot;code_execution_20260120&quot;]} next to {&quot;type&quot;: &quot;code_execution_20260120&quot;, &quot;name&quot;: &quot;code_execution&quot;}). Claude can then call that tool from inside a script instead of one round trip at a time.
+• 0:08 Let Claude fan out tool calls in one script and return only the filtered answer: With programmatic tool calling, Claude writes Python that runs asyncio.gather over your tool (20 get_stock calls in one turn in the demo), filters the results in the sandbox and prints only what matters. Instead of 20 model round trips with 20 results in context, you get 1 script and 2 lines in context. (Source: https://x.com/adocomplete/status/2127899864466088434)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Releases &amp; changelog: Claude Code 2.1.334 release highlights (unofficial changelog)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127893013254844850"/>
+    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2127893013254844850"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127893013254844850</id>
+    <published>2026-12-01T22:30:03Z</published>
+    <updated>2026-12-02T04:58:30-07:00</updated>
+    <author><name>@ClaudeCodeLog</name></author>
+    <category term="edition-2026-12-02"/>
+    <summary>42-second animated release card (watched): 2.1.334 with 283 CLI changes; highlights: /model search box for lists over 25 (0:15), GitHub remote sessions block project reads until a classifier verdict (0:21), failed requests with thinking off are retried without the flag (0:27). Details in the thread.
+• Local /code-review now also follows REVIEW.md files in parent folders: 2.1.334 adds folder-level REVIEW.md support: local reviews also follow REVIEW.md files in folders above a committed change, not only the root one on the default branch.
+• Check a gateway config without starting it, and see the auto-compact size in /config: 2.1.334 adds claude gateway --config &lt;file&gt; --check to validate a gateway config file without starting it, an Auto-compact window row in /config to see and change the size /autocompact sets, and /desktop plus claude --desktop on Windows Arm. In VS Code, the new &quot;Review Session Changes&quot; command opens the files Claude edited in a session in one diff tab.
+• 0:15 Search long model lists in /model by name or ID: From Claude Code 2.1.334, /model shows a search box when the list has more than 25 models, matching model names and model IDs. (Source: https://x.com/ClaudeCodeLog/status/2127893013254844850)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › PR review &amp; shipping: How REVIEW.md works with /code-review (tested on 2.1.333)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127793699383886304"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2127793699383886304"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127793699383886304</id>
+    <published>2026-12-01T15:55:25Z</published>
+    <updated>2026-12-02T04:58:30-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-02"/>
+    <summary>• Commit REVIEW.md to the default branch for /code-review rules: /code-review reads REVIEW.md from the repository&#x27;s default branch, not your working tree. In dani_avila7&#x27;s tests on 2.1.333, a REVIEW.md only on a feature branch, uncommitted edits to it and nested REVIEW.md files were ignored, and rules updated on the remote needed a git fetch. Pull in more rule files with @filename.md. So a PR can&#x27;t loosen the rules used to review itself.
+• Use REVIEW.md rules to tune severity, exclude paths and limit minor findings: Reading the binary, dani_avila7 found that REVIEW.md rules can adjust finding severity, exclude paths and limit minor findings (with safeguards for security issues), up to 8 additional rule files with a combined 150 KB limit are supported, and symlinks or files blocked by Read permissions are not followed.
+• Keep project context in CLAUDE.md and review-only rules in REVIEW.md: CLAUDE.md is loaded from your local filesystem when a session starts and gives project context for everything Claude does. REVIEW.md is read from origin/HEAD (your default branch) and defines rules only for code reviews, which /code-review&#x27;s reviewer subagents apply to your branch diff. (Source: https://x.com/dani_avila7/status/2127793699383886304)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: Claude as trusted issuer for plugin auto-connect (GA on Team and Enterprise)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127839008151736748"/>
+    <link rel="related" href="https://x.com/ClaudeDevs/status/2127839008151736748"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127839008151736748</id>
+    <published>2026-12-01T18:55:27Z</published>
+    <updated>2026-12-02T04:58:30-07:00</updated>
+    <author><name>@ClaudeDevs</name></author>
+    <category term="edition-2026-12-02"/>
+    <summary>• Support Claude as the trusted issuer so teams auto-connect to your plugin: Claude as the trusted issuer for auto-connect is generally available on Team and Enterprise plans. If you build a plugin or connector, add support for it so members are connected automatically when they log in to Claude; the enterprise-managed auth docs cover the setup. (Source: https://x.com/ClaudeDevs/status/2127839008151736748)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Desktop apps &amp; artifacts: Advent of Claude Day 1: Artifacts become apps (beta)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127838532290892074"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2127838532290892074"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127838532290892074</id>
+    <published>2026-12-01T18:53:34Z</published>
+    <updated>2026-12-02T04:58:30-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-02"/>
+    <summary>25-second clip (watched): a prompt builds a Cocoa Timer artifact (0:04); title menu &gt; Install as app &gt; Install puts it in the Dock (0:08); allowing a menu bar item keeps it running there after the window closes, with a notification (0:15).
+• 0:08 Install an artifact as an app from its title menu: Describe the tool you want, then click the artifact&#x27;s title, choose Install as app and confirm Install. It opens in its own window with its own Dock icon on Mac (or PC).
+• 0:15 Allow an installed artifact app&#x27;s permission prompts for menu bar items and notifications: An installed artifact app asks before it adds a menu bar item, global shortcut, notification or runs programs. In the demo, allowing &quot;wants a menu bar item&quot; kept the timer running in the menu bar after the window was closed, and it sent a notification when the timer hit its mark. (Source: https://x.com/adocomplete/status/2127838532290892074)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Subagents: Advent of Claude Day 1: Dynamic workflows in Claude Code</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127799202994405826"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2127799202994405826"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2127799202994405826</id>
+    <published>2026-12-01T16:17:17Z</published>
+    <updated>2026-12-02T04:58:30-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-02"/>
+    <summary>23-second clip (watched): &quot;use a workflow to audit src/routes/ for missing auth checks&quot; and the run prompt (0:04); the audit-routes.js script with agent() and pipeline() (0:09); agents fan out, a verifier leaves 1 finding (0:15); press s in /workflows to save as /audit-routes (0:19).
+• 0:04 Say &quot;use a workflow&quot; to have Claude Code write a script that runs subagents: Ask for a workflow in plain words, for example &quot;use a workflow to audit src/routes/ for missing auth checks&quot;. Claude Code writes a script that runs a crew of subagents and offers Yes, run it / View raw script / No. The loop and the results live in code, so your context only sees the final answer (in the demo, a verifier agent cut two findings to the one real one).
+• 0:09 Read a workflow&#x27;s raw script, then save it as a slash command from /workflows: Choose View raw script to see the plan as JavaScript: export const meta with a name and description, await agent(prompt, { schema }) for structured output, and await pipeline(items, f =&gt; agent(...)) to fan out per item. To keep it, press s in /workflows to save it as a command (the demo saves /audit-routes). (Source: https://x.com/adocomplete/status/2127799202994405826)</summary>
+  </entry>
   <entry>
     <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: stack-viewer mod: /stack for MCP servers</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127636065242546455"/>
@@ -698,85 +786,5 @@
     <category term="edition-2026-11-19"/>
     <summary>• Claude Platform OAuth instead of API keys: With Claude Platform OAuth, users connect their Claude organization to your app instead of sharing API keys. Usage is billed to the customer&#x27;s organization, developers choose who pays for each request, and users can set spending limits and revoke access at any time.
 • Use billing_policy to choose who pays: With Linked Billing, set `billing_policy` to decide per API request whether your platform or your customer pays, so you can charge for your software while users pay for their own tokens. (Source: https://x.com/dani_avila7/status/2123135599833964893)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Subagents: supabase-schema-architect subagent</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122937536565641711"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2122937536565641711"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122937536565641711</id>
-    <published>2026-11-18T06:18:45Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• supabase-schema-architect subagent: For Supabase projects, the supabase-schema-architect agent designs schemas, migrations, RLS policies and Storage permissions. It covers explicit grants in every migration, RLS policies with auth.uid() and proper WITH CHECK rules, security definer functions without recursive policies, column-level permissions and PostgreSQL 16 trigger/RLS execution order. Before delivering, it tests access as two different authenticated users and runs the Supabase linter. Install: `npx claude-code-templates@latest --agent database/supabase-schema-architect`. (Source: https://x.com/dani_avila7/status/2122937536565641711)</summary>
-  </entry>
-  <entry>
-    <title>Projects &amp; cloud sessions › Long-running cloud sessions: Design long runs for surprise restarts</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122918299600093267"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2122918299600093267"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122918299600093267</id>
-    <published>2026-11-18T05:02:19Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Design long runs for surprise restarts: In Claude Projects and cloud sessions, the machine can restart without warning during hours-long processes, stopping containers, orchestrators and monitoring; completed work stays on disk but in-progress work can be lost. Make your orchestrator checkpoint after every step, resume from the last successful step, recover with a single script, check disk space and budget before each step, and alert you immediately when something stops. (Source: https://x.com/dani_avila7/status/2122918299600093267)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Releases &amp; changelog: Claude Code 2.1.327 release highlights (unofficial changelog)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122835481855394129"/>
-    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2122835481855394129"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122835481855394129</id>
-    <published>2026-11-17T23:33:13Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@ClaudeCodeLog</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Stateful multi-step workflows: Claude Code 2.1.327 can launch agents that split complex multi-step tasks into stateful workflows.
-• /install-github-app asks first: In 2.1.327, `/install-github-app` asks for confirmation before modifying a repository. (Source: https://x.com/ClaudeCodeLog/status/2122835481855394129)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Releases &amp; changelog: Claude Code 2.1.326 release highlights (unofficial changelog)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122821446602780783"/>
-    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2122821446602780783"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122821446602780783</id>
-    <published>2026-11-17T22:37:27Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@ClaudeCodeLog</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Confirmations for destructive actions: Claude Code 2.1.326 added confirmations for risky destructive actions (git operations, deletes) to reduce accidental data loss.
-• Agent-team sessions open in Code Mode: In 2.1.326, agent-team sessions start in Code Mode when it is enabled.
-• No more SSH logouts from PID reuse: In 2.1.326, the background service no longer kills user processes on PID reuse, which had caused unexpected SSH logouts. (Source: https://x.com/ClaudeCodeLog/status/2122821446602780783)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Desktop, themes &amp; simulators: Switch Claude Desktop to the Latest release channel</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122821051910684824"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2122821051910684824"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122821051910684824</id>
-    <published>2026-11-17T22:35:53Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Switch Claude Desktop to the Latest release channel: To get more frequent Claude Desktop builds on Windows and Mac, switch to the Latest release channel in Settings &gt; Desktop app. Fixes and improvements arrive faster, but these builds can be less reliable than Stable, which stays the default. (Source: https://x.com/ClaudeDevs/status/2122821051910684824)</summary>
-  </entry>
-  <entry>
-    <title>Verification &amp; security › Security programs: Anthropic&#x27;s security programs for developers</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122803331156398269"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2122803331156398269"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122803331156398269</id>
-    <published>2026-11-17T21:25:28Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Anthropic&#x27;s security programs for developers: Anthropic is cutting disclosure timelines for high and critical vulnerabilities from 90 to 30 days, and opening three programs: OSS Scanner (Claude scans open-source projects for vulnerabilities), Claude for Open Source (6 months of Claude Ultra free for eligible maintainers) and the Cyber Verification Program (access to Claude for legitimate security research). (Source: https://x.com/dani_avila7/status/2122803331156398269)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Code Mode &amp; tool use: Try experimental Code Mode</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2122801681939234950"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2122801681939234950"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2122801681939234950</id>
-    <published>2026-11-17T21:18:55Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Try experimental Code Mode: Code Mode is a new, experimental way for Claude Code to work with tools: Claude writes scripts that chain your tools together, and it can answer you while long commands are still running. Opt in with `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1`. (Source: https://x.com/ClaudeDevs/status/2122801681939234950)</summary>
   </entry>
 </feed>

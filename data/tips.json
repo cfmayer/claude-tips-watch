@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-01T04:56:11-07:00",
+ "last_run": "2026-12-02T04:58:30-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -142,6 +142,14 @@
    "window": "2026-11-30/2026-12-01",
    "tips_added": 15,
    "sources_added": 6,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02",
+   "window": "2026-12-01/2026-12-02",
+   "tips_added": 14,
+   "sources_added": 7,
    "source_summaries_updated": 0
   }
  ],
@@ -3807,6 +3815,309 @@
    "added_at": "2026-12-01T04:56:11-07:00",
    "edition": "2026-12-01",
    "source_id": "x-2127636065242546455"
+  },
+  {
+   "id": "x-2127937350835806672",
+   "posted_at": "2026-12-02T01:26:14Z",
+   "author": "lydiahallie",
+   "date": "2026-12-01",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Auto-compact now defaults to 400k on 1M models; run /autocompact 1m to keep the full window",
+   "tip": "Claude Code is rolling out 400k auto-compact as the default for most 1M-context models, which helps usage in long sessions. To keep compaction at the full 1M window, run /autocompact 1m or change it in /config (2.1.334 adds an Auto-compact window row there).",
+   "source_type": "post",
+   "tags": [
+    "auto-compact",
+    "/autocompact",
+    "1M context",
+    "/config",
+    "usage"
+   ],
+   "source_url": "https://x.com/lydiahallie/status/2127937350835806672",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02",
+   "source_id": "x-2127937350835806672"
+  },
+  {
+   "id": "x-2127899864466088434",
+   "posted_at": "2026-12-01T22:57:16Z",
+   "author": "adocomplete",
+   "date": "2026-12-01",
+   "topic": "Claude API & platform",
+   "subcategory": "Tool use",
+   "title": "Add allowed_callers to a tool so Claude can call it from code",
+   "tip": "Include the code execution tool in tools, then add an allowed_callers field to your own tool listing the code execution tool's type (the clip shows {**get_stock, \"allowed_callers\": [\"code_execution_20260120\"]} next to {\"type\": \"code_execution_20260120\", \"name\": \"code_execution\"}). Claude can then call that tool from inside a script instead of one round trip at a time.",
+   "source_type": "video",
+   "tags": [
+    "programmatic tool calling",
+    "allowed_callers",
+    "code execution",
+    "tools"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2127899864466088434",
+   "video_timestamp": "0:04",
+   "source_id": "x-2127899864466088434",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2127899864466088434-2",
+   "posted_at": "2026-12-01T22:57:16Z",
+   "author": "adocomplete",
+   "date": "2026-12-01",
+   "topic": "Claude API & platform",
+   "subcategory": "Tool use",
+   "title": "Let Claude fan out tool calls in one script and return only the filtered answer",
+   "tip": "With programmatic tool calling, Claude writes Python that runs asyncio.gather over your tool (20 get_stock calls in one turn in the demo), filters the results in the sandbox and prints only what matters. Instead of 20 model round trips with 20 results in context, you get 1 script and 2 lines in context.",
+   "source_type": "video",
+   "tags": [
+    "programmatic tool calling",
+    "asyncio",
+    "context",
+    "sandbox"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2127899864466088434",
+   "video_timestamp": "0:08",
+   "source_id": "x-2127899864466088434",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2127838532290892074",
+   "posted_at": "2026-12-01T18:53:34Z",
+   "author": "adocomplete",
+   "date": "2026-12-01",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Install an artifact as an app from its title menu",
+   "tip": "Describe the tool you want, then click the artifact's title, choose Install as app and confirm Install. It opens in its own window with its own Dock icon on Mac (or PC).",
+   "source_type": "video",
+   "tags": [
+    "artifacts",
+    "Install as app",
+    "desktop"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2127838532290892074",
+   "video_timestamp": "0:08",
+   "source_id": "x-2127838532290892074",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2127838532290892074-2",
+   "posted_at": "2026-12-01T18:53:34Z",
+   "author": "adocomplete",
+   "date": "2026-12-01",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Allow an installed artifact app's permission prompts for menu bar items and notifications",
+   "tip": "An installed artifact app asks before it adds a menu bar item, global shortcut, notification or runs programs. In the demo, allowing \"wants a menu bar item\" kept the timer running in the menu bar after the window was closed, and it sent a notification when the timer hit its mark.",
+   "source_type": "video",
+   "tags": [
+    "artifacts",
+    "permissions",
+    "menu bar",
+    "notifications"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2127838532290892074",
+   "video_timestamp": "0:15",
+   "source_id": "x-2127838532290892074",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2127799202994405826",
+   "posted_at": "2026-12-01T16:17:17Z",
+   "author": "adocomplete",
+   "date": "2026-12-01",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Subagents",
+   "title": "Say \"use a workflow\" to have Claude Code write a script that runs subagents",
+   "tip": "Ask for a workflow in plain words, for example \"use a workflow to audit src/routes/ for missing auth checks\". Claude Code writes a script that runs a crew of subagents and offers Yes, run it / View raw script / No. The loop and the results live in code, so your context only sees the final answer (in the demo, a verifier agent cut two findings to the one real one).",
+   "source_type": "video",
+   "tags": [
+    "dynamic workflows",
+    "subagents",
+    "context"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2127799202994405826",
+   "video_timestamp": "0:04",
+   "source_id": "x-2127799202994405826",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2127799202994405826-2",
+   "posted_at": "2026-12-01T16:17:17Z",
+   "author": "adocomplete",
+   "date": "2026-12-01",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Subagents",
+   "title": "Read a workflow's raw script, then save it as a slash command from /workflows",
+   "tip": "Choose View raw script to see the plan as JavaScript: export const meta with a name and description, await agent(prompt, { schema }) for structured output, and await pipeline(items, f => agent(...)) to fan out per item. To keep it, press s in /workflows to save it as a command (the demo saves /audit-routes).",
+   "source_type": "video",
+   "tags": [
+    "dynamic workflows",
+    "/workflows",
+    "agent()",
+    "pipeline()"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2127799202994405826",
+   "video_timestamp": "0:09",
+   "source_id": "x-2127799202994405826",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2127839008151736748",
+   "posted_at": "2026-12-01T18:55:27Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-01",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Support Claude as the trusted issuer so teams auto-connect to your plugin",
+   "tip": "Claude as the trusted issuer for auto-connect is generally available on Team and Enterprise plans. If you build a plugin or connector, add support for it so members are connected automatically when they log in to Claude; the enterprise-managed auth docs cover the setup.",
+   "source_type": "post",
+   "tags": [
+    "plugins",
+    "connectors",
+    "auto-connect",
+    "enterprise-managed auth",
+    "Team",
+    "Enterprise"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2127839008151736748",
+   "related_urls": [
+    "https://claude.com/docs/connectors/building/enterprise-managed-auth"
+   ],
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02",
+   "source_id": "x-2127839008151736748"
+  },
+  {
+   "id": "x-2127793699383886304",
+   "posted_at": "2026-12-01T15:55:25Z",
+   "author": "dani_avila7",
+   "date": "2026-12-01",
+   "topic": "Claude Code",
+   "subcategory": "PR review & shipping",
+   "title": "Commit REVIEW.md to the default branch for /code-review rules",
+   "tip": "/code-review reads REVIEW.md from the repository's default branch, not your working tree. In dani_avila7's tests on 2.1.333, a REVIEW.md only on a feature branch, uncommitted edits to it and nested REVIEW.md files were ignored, and rules updated on the remote needed a git fetch. Pull in more rule files with @filename.md. So a PR can't loosen the rules used to review itself.",
+   "source_type": "post",
+   "tags": [
+    "REVIEW.md",
+    "/code-review",
+    "default branch",
+    "git fetch"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127793699383886304",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02",
+   "source_id": "x-2127793699383886304"
+  },
+  {
+   "id": "x-2127793699383886304-2",
+   "posted_at": "2026-12-01T15:55:25Z",
+   "author": "dani_avila7",
+   "date": "2026-12-01",
+   "topic": "Claude Code",
+   "subcategory": "PR review & shipping",
+   "title": "Use REVIEW.md rules to tune severity, exclude paths and limit minor findings",
+   "tip": "Reading the binary, dani_avila7 found that REVIEW.md rules can adjust finding severity, exclude paths and limit minor findings (with safeguards for security issues), up to 8 additional rule files with a combined 150 KB limit are supported, and symlinks or files blocked by Read permissions are not followed.",
+   "source_type": "post",
+   "tags": [
+    "REVIEW.md",
+    "/code-review",
+    "severity",
+    "rule files"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127793699383886304",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02",
+   "source_id": "x-2127793699383886304"
+  },
+  {
+   "id": "x-2127859454339428586",
+   "posted_at": "2026-12-01T20:16:42Z",
+   "author": "dani_avila7",
+   "date": "2026-12-01",
+   "topic": "Claude Code",
+   "subcategory": "PR review & shipping",
+   "title": "Keep project context in CLAUDE.md and review-only rules in REVIEW.md",
+   "tip": "CLAUDE.md is loaded from your local filesystem when a session starts and gives project context for everything Claude does. REVIEW.md is read from origin/HEAD (your default branch) and defines rules only for code reviews, which /code-review's reviewer subagents apply to your branch diff.",
+   "source_type": "post",
+   "tags": [
+    "CLAUDE.md",
+    "REVIEW.md",
+    "/code-review"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2127859454339428586",
+   "source_id": "x-2127793699383886304",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2127893013254844850",
+   "posted_at": "2026-12-01T22:30:03Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-01",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Search long model lists in /model by name or ID",
+   "tip": "From Claude Code 2.1.334, /model shows a search box when the list has more than 25 models, matching model names and model IDs.",
+   "source_type": "video",
+   "tags": [
+    "release",
+    "/model",
+    "video"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2127893013254844850",
+   "video_timestamp": "0:15",
+   "source_id": "x-2127893013254844850",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2127893026777284712",
+   "posted_at": "2026-12-01T22:30:06Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-01",
+   "topic": "Claude Code",
+   "subcategory": "PR review & shipping",
+   "title": "Local /code-review now also follows REVIEW.md files in parent folders",
+   "tip": "2.1.334 adds folder-level REVIEW.md support: local reviews also follow REVIEW.md files in folders above a committed change, not only the root one on the default branch.",
+   "source_type": "post",
+   "tags": [
+    "release",
+    "REVIEW.md",
+    "/code-review"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2127893026777284712",
+   "source_id": "x-2127893013254844850",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2127893026777284712-2",
+   "posted_at": "2026-12-01T22:30:06Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-01",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Check a gateway config without starting it, and see the auto-compact size in /config",
+   "tip": "2.1.334 adds claude gateway --config <file> --check to validate a gateway config file without starting it, an Auto-compact window row in /config to see and change the size /autocompact sets, and /desktop plus claude --desktop on Windows Arm. In VS Code, the new \"Review Session Changes\" command opens the files Claude edited in a session in one diff tab.",
+   "source_type": "post",
+   "tags": [
+    "release",
+    "claude gateway",
+    "--check",
+    "/config",
+    "VS Code"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2127893026777284712",
+   "source_id": "x-2127893013254844850",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
   }
  ],
  "sources": [
@@ -4655,6 +4966,92 @@
    "date": "2026-11-30",
    "added_at": "2026-12-01T04:56:11-07:00",
    "edition": "2026-12-01"
+  },
+  {
+   "type": "post",
+   "title": "400k auto-compact becomes the default on 1M models",
+   "id": "x-2127937350835806672",
+   "author": "lydiahallie",
+   "url": "https://x.com/lydiahallie/status/2127937350835806672",
+   "date": "2026-12-01",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 1: Programmatic tool calling",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second clip (watched): the Messages API request adds the code execution tool and allowed_callers on get_stock (0:04); Claude's asyncio script calls the tool for 20 shops and prints two lines (0:08); before/after: 20 round trips and 20 results in context vs 1 script and 2 lines (0:15).",
+   "id": "x-2127899864466088434",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2127899864466088434",
+   "date": "2026-12-01",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 1: Artifacts become apps (beta)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 25,
+   "summary": "25-second clip (watched): a prompt builds a Cocoa Timer artifact (0:04); title menu > Install as app > Install puts it in the Dock (0:08); allowing a menu bar item keeps it running there after the window closes, with a notification (0:15).",
+   "id": "x-2127838532290892074",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2127838532290892074",
+   "date": "2026-12-01",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 1: Dynamic workflows in Claude Code",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 23,
+   "summary": "23-second clip (watched): \"use a workflow to audit src/routes/ for missing auth checks\" and the run prompt (0:04); the audit-routes.js script with agent() and pipeline() (0:09); agents fan out, a verifier leaves 1 finding (0:15); press s in /workflows to save as /audit-routes (0:19).",
+   "id": "x-2127799202994405826",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2127799202994405826",
+   "date": "2026-12-01",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "type": "post",
+   "title": "Claude as trusted issuer for plugin auto-connect (GA on Team and Enterprise)",
+   "id": "x-2127839008151736748",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2127839008151736748",
+   "date": "2026-12-01",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "type": "post",
+   "title": "How REVIEW.md works with /code-review (tested on 2.1.333)",
+   "id": "x-2127793699383886304",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2127793699383886304",
+   "date": "2026-12-01",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code 2.1.334 release highlights (unofficial changelog)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 42,
+   "summary": "42-second animated release card (watched): 2.1.334 with 283 CLI changes; highlights: /model search box for lists over 25 (0:15), GitHub remote sessions block project reads until a classifier verdict (0:21), failed requests with thinking off are retried without the flag (0:27). Details in the thread.",
+   "id": "x-2127893013254844850",
+   "author": "ClaudeCodeLog",
+   "url": "https://x.com/ClaudeCodeLog/status/2127893013254844850",
+   "date": "2026-12-01",
+   "added_at": "2026-12-02T04:58:30-07:00",
+   "edition": "2026-12-02"
   }
  ],
  "schema_version": 2
