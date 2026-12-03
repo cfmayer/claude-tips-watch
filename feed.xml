@@ -5,8 +5,81 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-02T04:58:30-07:00</updated>
+  <updated>2026-12-03T04:55:11-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude API &amp; platform › CLIs &amp; SDKs: Which Anthropic tool should you use, and when? ant, claude -p or the Agent SDK</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128302951923929180"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2128302951923929180"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128302951923929180</id>
+    <published>2026-12-03T01:39:00Z</published>
+    <updated>2026-12-03T04:55:11-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>• Pick ant, claude -p or the Agent SDK with three questions: If your script already has all the context and knows what to ask, use ant (the Claude API CLI): cheapest and most predictable. If Claude needs to search, read or run things in a repo, use claude -p with explicit tools and permissions. If the task lives inside an app and you need to control every step from code, use the Claude Agent SDK.
+• Call the Claude API from the shell with ant: ant is the official Claude API CLI: install with brew install anthropics/tap/ant and sign in with ant auth login (OAuth against the Console, no API key). Every API resource is a subcommand (ant messages create, ant models list, ant files upload), a path prefixed with @ inlines the file, and --transform filters the response without jq, e.g. ant models list --transform id --raw-output. ant never opens files on its own: it&#x27;s one API call.
+• Give an @file its own content block in ant: The @ prefix only expands when the path is the whole field value; inside a sentence it is sent as literal text. Put the file in its own content block.
+• Restrict claude -p with --tools, not --allowedTools: --allowedTools only pre-approves the tools you name; it doesn&#x27;t remove the rest (dani_avila7&#x27;s run used Bash anyway under auto mode). To really restrict a headless run, use --tools &quot;Read,Grep,Glob&quot; (removes every built-in tool you don&#x27;t name), add --strict-mcp-config because MCP tools stay, and pass --permission-mode default so it doesn&#x27;t inherit the mode from your settings. Changing the tool list also changes the prompt prefix: that run wrote over 10x as much to the prompt cache and cost USD 2.10 instead of 0.21.
+• Use claude -p --bare in CI on code you don&#x27;t control: claude -p loads the repo&#x27;s hooks and MCP servers without the trust dialog. In CI on untrusted code, use --bare: it skips the repo&#x27;s hooks, skills, MCP servers and CLAUDE.md, and needs an API key (ANTHROPIC_API_KEY). The article notes the docs say --bare will become the default for -p.
+• In the Agent SDK, canUseTool only sees calls that would ask for permission: The Agent SDK&#x27;s canUseTool callback only fires when a tool would ask for permission, so Read and even a read-only ls | grep never reached it. To see or block every call, use a PreToolUse hook, or pass tools: [&#x27;Read&#x27;, &#x27;Grep&#x27;, &#x27;Glob&#x27;] so the other tools don&#x27;t exist. The SDK bundles its own Claude Code binary rather than using the claude in your terminal. (Source: https://x.com/dani_avila7/status/2128302951923929180)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Commands &amp; settings: Claude Code 2.1.335 release highlights (unofficial changelog)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128285587295600651"/>
+    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2128285587295600651"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128285587295600651</id>
+    <published>2026-12-03T00:30:00Z</published>
+    <updated>2026-12-03T04:55:11-07:00</updated>
+    <author><name>@ClaudeCodeLog</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>36-second animated release card (watched): 2.1.335 with 36 flag, 125 CLI and 1 prompt change; highlights: claude mcp add --web (0:15) and org gateway sign-in via /login over SSH or headless Linux (0:21). Details in the thread.
+• Use claude mcp add --web to register a remote MCP server as a claude.ai connector: Claude Code 2.1.335 adds claude mcp add --web, which adds a remote MCP server as a claude.ai connector from your terminal, on paid plans.
+• Finish an org gateway sign-in with /login over SSH or on headless Linux: From 2.1.335, signing in to your organization&#x27;s gateway through its identity provider can be finished from /login, over SSH or on Linux with no display.
+• Run /claude-api harness-audit to find agent code written for older models: 2.1.335 adds /claude-api harness-audit, which looks for agent harness code written for older models (loop limits, sub-agents, context management, injected reminders, session-start code) and proposes fixes as a diff.
+• Tab-complete arguments for /model, /effort, /mcp and more: 2.1.335 adds Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments. In these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row.
+• Click a file path in a reply to open the file beside the chat: In fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see that file beside the chat at the line named (2.1.335).
+• Use the new Interrupt hook event to react when a turn is stopped: 2.1.335 adds an Interrupt hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it.
+• Open the desktop app from Linux with /desktop or claude --desktop: 2.1.335 adds /desktop and claude --desktop on Linux desktops. (Source: https://x.com/ClaudeCodeLog/status/2128285587295600651)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Caching &amp; cost: Advent of Claude Day 2: Cache diagnostics</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128281460390195571"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2128281460390195571"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128281460390195571</id>
+    <published>2026-12-03T00:13:36Z</published>
+    <updated>2026-12-03T04:55:11-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>26-second animated clip (watched): a chat bot&#x27;s turn 3 misses the cache; passing diagnostics with the previous message id returns model_changed (0:08-0:14), and pinning the model restores the cache read (0:17).
+• 0:08 Pass the previous response id in diagnostics to find out why the prompt cache missed: When a turn suddenly reads nothing from the prompt cache, add diagnostics={&quot;previous_message_id&quot;: r2.id} (the id of the previous response) to the request. The API compares the two requests (model, system, tools, messages) and names the first thing that changed; in the demo it returned model_changed with about 41,850 input tokens missed.
+• 0:17 Keep the model fixed across turns so a router doesn&#x27;t break the cache: In the demo a router (model=pick_model(question)) swapped Opus for Haiku on turn 3, so the whole prompt was written to the cache again. Pinning one model in client.messages.create brought turn 3 back to a cache read (40,980 tokens) with diagnostics: None. (Source: https://x.com/adocomplete/status/2128281460390195571)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Skills: Advent of Claude Day 2: Record a skill in Cowork</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128204195820175467"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2128204195820175467"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128204195820175467</id>
+    <published>2026-12-02T19:06:35Z</published>
+    <updated>2026-12-03T04:55:11-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>26-second animated clip (watched): in Cowork, + &gt; Record a skill (0:04), record the task with voice (0:09), review and Save the proposed skill (0:14), reuse it on a new spreadsheet the next week (0:19).
+• 0:04 Record a skill in Cowork by doing the task once while you talk it through: In Cowork on the Mac, click + in the message box and pick Record a skill, choose your microphone and click Start recording. Do the job on screen while narrating the rules (the demo says &quot;skip anything handmade&quot; and &quot;always end in .50&quot;); Claude captures the screen, clicks, typing and voice, then click Done.
+• 0:14 Check the rules Claude proposes from the recording, then Save and reuse the skill: After recording, Claude shows a New skill from recording card listing the rules it understood (sort by arrival date, skip handmade items, round up to .50); click Save. In a later session just attach the new file and ask, and the saved skill applies the same rules. (Source: https://x.com/adocomplete/status/2128204195820175467)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Skills: Advent of Claude Day 2: Skills that run the shell first</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128161673454489903"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2128161673454489903"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128161673454489903</id>
+    <published>2026-12-02T16:17:36Z</published>
+    <updated>2026-12-03T04:55:11-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-03"/>
+    <summary>22-second animated clip (watched): a pr-summary SKILL.md with !`gh ...` lines (0:04), the commands replaced by their output before Claude reads it (0:09), /pr-summary running in an Explore subagent (0:14).
+• 0:04 Write !`command` in SKILL.md so the skill loads with live command output: A skill can run shell commands before Claude reads it: lines like - Diff: !`gh pr diff`, - Comments: !`gh pr view --comments` and - Files: !`gh pr diff --name-only` are replaced by their output when the skill loads, so Claude starts with the real diff instead of spending a turn fetching it.
+• 0:04 Run a skill in a forked Explore subagent and limit its shell access: The demo&#x27;s .claude/skills/pr-summary/SKILL.md frontmatter sets name: pr-summary, context: fork, agent: Explore and allowed-tools: Bash(gh *). Running /pr-summary starts an Explore subagent with its own context and returns one short summary (what changed, risky file, open question). (Source: https://x.com/adocomplete/status/2128161673454489903)</summary>
+  </entry>
   <entry>
     <title>Claude Code › Commands &amp; settings: 400k auto-compact becomes the default on 1M models</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2127937350835806672"/>
@@ -728,63 +801,5 @@
 • 0:08 Lean on prompt caching in agent loops: In agentic turns, follow-up requests that repeat or append to the first request reuse cached blocks, which cuts cost.
 • 0:24 Don&#x27;t change the system prompt or effort mid-conversation: Changing the system prompt or the effort setting partway through a conversation breaks prompt caching.
 • 0:42 Use an evals harness when switching models: Build and tune an evals harness so that when you switch models or adjust settings such as thinking, you can confirm you get the same outcome on a better cost curve. (Source: https://x.com/ClaudeDevs/status/2120962481225146636)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Releases &amp; changelog: Claude Code 2.1.329 release highlights (unofficial changelog)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2123546030654333070"/>
-    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2123546030654333070"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2123546030654333070</id>
-    <published>2026-11-19T22:36:41Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@ClaudeCodeLog</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Risky-action confirmations removed again: Claude Code 2.1.329 removed the risky-action confirmations: gated steps no longer prompt and run automatically.
-• See scheduled work in /tasks: In 2.1.329, the session `/tasks` view shows scheduled tasks, `/loop` wakeups and goal forks; pressing `x` asks for confirmation before stopping a task. (Source: https://x.com/ClaudeCodeLog/status/2123546030654333070)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Subagents: api-security-audit subagent</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2123268852196786589"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2123268852196786589"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2123268852196786589</id>
-    <published>2026-11-19T04:15:17Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• api-security-audit subagent: Run the API Security Audit subagent on your REST API: it reviews authentication and JWT vulnerabilities, authorization flaws and privilege escalation, SQL/NoSQL injection, sensitive data exposure, and OWASP API Top 10 and rate limiting, then suggests fixes with code examples. Install: `npx claude-code-templates@latest --agent security/api-security-audit`. (Source: https://x.com/dani_avila7/status/2123268852196786589)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Releases &amp; changelog: Claude Code 2.1.328 release highlights (unofficial changelog)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2123226990551445634"/>
-    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2123226990551445634"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2123226990551445634</id>
-    <published>2026-11-19T01:28:56Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@ClaudeCodeLog</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Auto mode on clouds and gateways: Claude Code 2.1.328 adds auto mode for Opus/Sonnet 4.6 on clouds and gateways, letting sessions skip permission prompts. It also warns that cloud sessions may hold or drop messages when permission prompts are skipped.
-• onFailure: block for mcp_tool hooks: 2.1.328 added `onFailure: block` for mcp_tool hooks, so a failed hook call blocks the action instead of allowing a partial run. (Source: https://x.com/ClaudeCodeLog/status/2123226990551445634)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Skills: Check a skill&#x27;s compatibility across harnesses</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2123223560579633625"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2123223560579633625"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2123223560579633625</id>
-    <published>2026-11-19T01:15:19Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Check a skill&#x27;s compatibility across harnesses: A skill loading successfully doesn&#x27;t mean it works as intended across agents. aitmpl.com now runs NVIDIA SkillEvaluator to check a skill against six harnesses (Claude Code, Codex, Copilot CLI, OpenCode, Hermes, OpenClaw) and shows issues and suggested fixes for each; open any skill and select the Compatibility tab. (Source: https://x.com/dani_avila7/status/2123223560579633625)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Auth &amp; billing: Claude Platform OAuth and Linked Billing for agent platforms</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2123135599833964893"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2123135599833964893"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2123135599833964893</id>
-    <published>2026-11-18T19:25:47Z</published>
-    <updated>2026-11-19T21:51:19-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-19"/>
-    <summary>• Claude Platform OAuth instead of API keys: With Claude Platform OAuth, users connect their Claude organization to your app instead of sharing API keys. Usage is billed to the customer&#x27;s organization, developers choose who pays for each request, and users can set spending limits and revoke access at any time.
-• Use billing_policy to choose who pays: With Linked Billing, set `billing_policy` to decide per API request whether your platform or your customer pays, so you can charge for your software while users pay for their own tokens. (Source: https://x.com/dani_avila7/status/2123135599833964893)</summary>
   </entry>
 </feed>

@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-02T04:58:30-07:00",
+ "last_run": "2026-12-03T04:55:11-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -150,6 +150,14 @@
    "window": "2026-12-01/2026-12-02",
    "tips_added": 14,
    "sources_added": 7,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03",
+   "window": "2026-12-02/2026-12-03",
+   "tips_added": 19,
+   "sources_added": 5,
    "source_summaries_updated": 0
   }
  ],
@@ -4118,6 +4126,428 @@
    "source_id": "x-2127893013254844850",
    "added_at": "2026-12-02T04:58:30-07:00",
    "edition": "2026-12-02"
+  },
+  {
+   "id": "x-2128281460390195571",
+   "posted_at": "2026-12-03T00:13:36Z",
+   "author": "adocomplete",
+   "date": "2026-12-02",
+   "topic": "Claude API & platform",
+   "subcategory": "Caching & cost",
+   "title": "Pass the previous response id in diagnostics to find out why the prompt cache missed",
+   "tip": "When a turn suddenly reads nothing from the prompt cache, add diagnostics={\"previous_message_id\": r2.id} (the id of the previous response) to the request. The API compares the two requests (model, system, tools, messages) and names the first thing that changed; in the demo it returned model_changed with about 41,850 input tokens missed.",
+   "source_type": "video",
+   "tags": [
+    "prompt caching",
+    "cache diagnostics",
+    "previous_message_id",
+    "model_changed"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128281460390195571",
+   "video_timestamp": "0:08",
+   "source_id": "x-2128281460390195571",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128281460390195571-2",
+   "posted_at": "2026-12-03T00:13:36Z",
+   "author": "adocomplete",
+   "date": "2026-12-02",
+   "topic": "Claude API & platform",
+   "subcategory": "Caching & cost",
+   "title": "Keep the model fixed across turns so a router doesn't break the cache",
+   "tip": "In the demo a router (model=pick_model(question)) swapped Opus for Haiku on turn 3, so the whole prompt was written to the cache again. Pinning one model in client.messages.create brought turn 3 back to a cache read (40,980 tokens) with diagnostics: None.",
+   "source_type": "video",
+   "tags": [
+    "prompt caching",
+    "model routing",
+    "cache miss"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128281460390195571",
+   "video_timestamp": "0:17",
+   "source_id": "x-2128281460390195571",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128204195820175467",
+   "posted_at": "2026-12-02T19:06:35Z",
+   "author": "adocomplete",
+   "date": "2026-12-02",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Record a skill in Cowork by doing the task once while you talk it through",
+   "tip": "In Cowork on the Mac, click + in the message box and pick Record a skill, choose your microphone and click Start recording. Do the job on screen while narrating the rules (the demo says \"skip anything handmade\" and \"always end in .50\"); Claude captures the screen, clicks, typing and voice, then click Done.",
+   "source_type": "video",
+   "tags": [
+    "Cowork",
+    "Record a skill",
+    "skills",
+    "voice"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128204195820175467",
+   "video_timestamp": "0:04",
+   "source_id": "x-2128204195820175467",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128204195820175467-2",
+   "posted_at": "2026-12-02T19:06:35Z",
+   "author": "adocomplete",
+   "date": "2026-12-02",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Check the rules Claude proposes from the recording, then Save and reuse the skill",
+   "tip": "After recording, Claude shows a New skill from recording card listing the rules it understood (sort by arrival date, skip handmade items, round up to .50); click Save. In a later session just attach the new file and ask, and the saved skill applies the same rules.",
+   "source_type": "video",
+   "tags": [
+    "Cowork",
+    "Record a skill",
+    "skills"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128204195820175467",
+   "video_timestamp": "0:14",
+   "source_id": "x-2128204195820175467",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128161673454489903",
+   "posted_at": "2026-12-02T16:17:36Z",
+   "author": "adocomplete",
+   "date": "2026-12-02",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Write !`command` in SKILL.md so the skill loads with live command output",
+   "tip": "A skill can run shell commands before Claude reads it: lines like - Diff: !`gh pr diff`, - Comments: !`gh pr view --comments` and - Files: !`gh pr diff --name-only` are replaced by their output when the skill loads, so Claude starts with the real diff instead of spending a turn fetching it.",
+   "source_type": "video",
+   "tags": [
+    "skills",
+    "SKILL.md",
+    "shell",
+    "gh"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128161673454489903",
+   "video_timestamp": "0:04",
+   "source_id": "x-2128161673454489903",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128161673454489903-2",
+   "posted_at": "2026-12-02T16:17:36Z",
+   "author": "adocomplete",
+   "date": "2026-12-02",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Run a skill in a forked Explore subagent and limit its shell access",
+   "tip": "The demo's .claude/skills/pr-summary/SKILL.md frontmatter sets name: pr-summary, context: fork, agent: Explore and allowed-tools: Bash(gh *). Running /pr-summary starts an Explore subagent with its own context and returns one short summary (what changed, risky file, open question).",
+   "source_type": "video",
+   "tags": [
+    "skills",
+    "context: fork",
+    "Explore",
+    "allowed-tools",
+    "subagents"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128161673454489903",
+   "video_timestamp": "0:04",
+   "source_id": "x-2128161673454489903",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128285587295600651",
+   "posted_at": "2026-12-03T00:30:00Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-02",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Use claude mcp add --web to register a remote MCP server as a claude.ai connector",
+   "tip": "Claude Code 2.1.335 adds claude mcp add --web, which adds a remote MCP server as a claude.ai connector from your terminal, on paid plans.",
+   "source_type": "post",
+   "tags": [
+    "MCP",
+    "connectors",
+    "claude mcp add",
+    "2.1.335"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03",
+   "source_id": "x-2128285587295600651"
+  },
+  {
+   "id": "x-2128285587295600651-2",
+   "posted_at": "2026-12-03T00:30:00Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-02",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Finish an org gateway sign-in with /login over SSH or on headless Linux",
+   "tip": "From 2.1.335, signing in to your organization's gateway through its identity provider can be finished from /login, over SSH or on Linux with no display.",
+   "source_type": "post",
+   "tags": [
+    "/login",
+    "gateway",
+    "SSH",
+    "headless",
+    "2.1.335"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03",
+   "source_id": "x-2128285587295600651"
+  },
+  {
+   "id": "x-2128285600864252241",
+   "posted_at": "2026-12-03T00:30:03Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-02",
+   "topic": "Claude API & platform",
+   "subcategory": "Model upgrades",
+   "title": "Run /claude-api harness-audit to find agent code written for older models",
+   "tip": "2.1.335 adds /claude-api harness-audit, which looks for agent harness code written for older models (loop limits, sub-agents, context management, injected reminders, session-start code) and proposes fixes as a diff.",
+   "source_type": "post",
+   "tags": [
+    "/claude-api",
+    "harness-audit",
+    "agent harness",
+    "2.1.335"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128285600864252241",
+   "source_id": "x-2128285587295600651",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128285600864252241-2",
+   "posted_at": "2026-12-03T00:30:03Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-02",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Tab-complete arguments for /model, /effort, /mcp and more",
+   "tip": "2.1.335 adds Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments. In these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row.",
+   "source_type": "post",
+   "tags": [
+    "tab completion",
+    "/model",
+    "/effort",
+    "/config",
+    "2.1.335"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128285600864252241",
+   "source_id": "x-2128285587295600651",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128285600864252241-3",
+   "posted_at": "2026-12-03T00:30:03Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-02",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Click a file path in a reply to open the file beside the chat",
+   "tip": "In fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see that file beside the chat at the line named (2.1.335).",
+   "source_type": "post",
+   "tags": [
+    "click to view",
+    "fullscreen",
+    "2.1.335"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128285600864252241",
+   "source_id": "x-2128285587295600651",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128285600864252241-4",
+   "posted_at": "2026-12-03T00:30:03Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-02",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Use the new Interrupt hook event to react when a turn is stopped",
+   "tip": "2.1.335 adds an Interrupt hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it.",
+   "source_type": "post",
+   "tags": [
+    "hooks",
+    "Interrupt",
+    "2.1.335"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128285600864252241",
+   "source_id": "x-2128285587295600651",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128285600864252241-5",
+   "posted_at": "2026-12-03T00:30:03Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-02",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Open the desktop app from Linux with /desktop or claude --desktop",
+   "tip": "2.1.335 adds /desktop and claude --desktop on Linux desktops.",
+   "source_type": "post",
+   "tags": [
+    "/desktop",
+    "Linux",
+    "2.1.335"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128285600864252241",
+   "source_id": "x-2128285587295600651",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128302951923929180",
+   "posted_at": "2026-12-03T01:39:00Z",
+   "author": "dani_avila7",
+   "date": "2026-12-02",
+   "topic": "Claude API & platform",
+   "subcategory": "CLIs & SDKs",
+   "title": "Pick ant, claude -p or the Agent SDK with three questions",
+   "tip": "If your script already has all the context and knows what to ask, use ant (the Claude API CLI): cheapest and most predictable. If Claude needs to search, read or run things in a repo, use claude -p with explicit tools and permissions. If the task lives inside an app and you need to control every step from code, use the Claude Agent SDK.",
+   "source_type": "article",
+   "tags": [
+    "ant",
+    "claude -p",
+    "Agent SDK",
+    "headless"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2128302951923929180",
+   "source_id": "x-2128302951923929180",
+   "related_urls": [
+    "https://x.com/i/article/2128285702638936064"
+   ],
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128302951923929180-2",
+   "posted_at": "2026-12-03T01:39:00Z",
+   "author": "dani_avila7",
+   "date": "2026-12-02",
+   "topic": "Claude API & platform",
+   "subcategory": "CLIs & SDKs",
+   "title": "Call the Claude API from the shell with ant",
+   "tip": "ant is the official Claude API CLI: install with brew install anthropics/tap/ant and sign in with ant auth login (OAuth against the Console, no API key). Every API resource is a subcommand (ant messages create, ant models list, ant files upload), a path prefixed with @ inlines the file, and --transform filters the response without jq, e.g. ant models list --transform id --raw-output. ant never opens files on its own: it's one API call.",
+   "source_type": "article",
+   "tags": [
+    "ant",
+    "CLI",
+    "Claude API",
+    "--transform"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2128302951923929180",
+   "source_id": "x-2128302951923929180",
+   "related_urls": [
+    "https://x.com/i/article/2128285702638936064"
+   ],
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128302951923929180-3",
+   "posted_at": "2026-12-03T01:39:00Z",
+   "author": "dani_avila7",
+   "date": "2026-12-02",
+   "topic": "Claude API & platform",
+   "subcategory": "CLIs & SDKs",
+   "title": "Give an @file its own content block in ant",
+   "tip": "The @ prefix only expands when the path is the whole field value; inside a sentence it is sent as literal text. Put the file in its own content block.",
+   "source_type": "article",
+   "tags": [
+    "ant",
+    "@file",
+    "content blocks"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2128302951923929180",
+   "source_id": "x-2128302951923929180",
+   "related_urls": [
+    "https://x.com/i/article/2128285702638936064"
+   ],
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128302951923929180-4",
+   "posted_at": "2026-12-03T01:39:00Z",
+   "author": "dani_avila7",
+   "date": "2026-12-02",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Restrict claude -p with --tools, not --allowedTools",
+   "tip": "--allowedTools only pre-approves the tools you name; it doesn't remove the rest (dani_avila7's run used Bash anyway under auto mode). To really restrict a headless run, use --tools \"Read,Grep,Glob\" (removes every built-in tool you don't name), add --strict-mcp-config because MCP tools stay, and pass --permission-mode default so it doesn't inherit the mode from your settings. Changing the tool list also changes the prompt prefix: that run wrote over 10x as much to the prompt cache and cost USD 2.10 instead of 0.21.",
+   "source_type": "article",
+   "tags": [
+    "claude -p",
+    "--tools",
+    "--allowedTools",
+    "--strict-mcp-config",
+    "--permission-mode",
+    "prompt caching"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2128302951923929180",
+   "source_id": "x-2128302951923929180",
+   "related_urls": [
+    "https://x.com/i/article/2128285702638936064"
+   ],
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128302951923929180-5",
+   "posted_at": "2026-12-03T01:39:00Z",
+   "author": "dani_avila7",
+   "date": "2026-12-02",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Use claude -p --bare in CI on code you don't control",
+   "tip": "claude -p loads the repo's hooks and MCP servers without the trust dialog. In CI on untrusted code, use --bare: it skips the repo's hooks, skills, MCP servers and CLAUDE.md, and needs an API key (ANTHROPIC_API_KEY). The article notes the docs say --bare will become the default for -p.",
+   "source_type": "article",
+   "tags": [
+    "claude -p",
+    "--bare",
+    "CI",
+    "security"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2128302951923929180",
+   "source_id": "x-2128302951923929180",
+   "related_urls": [
+    "https://x.com/i/article/2128285702638936064"
+   ],
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128302951923929180-6",
+   "posted_at": "2026-12-03T01:39:00Z",
+   "author": "dani_avila7",
+   "date": "2026-12-02",
+   "topic": "Claude API & platform",
+   "subcategory": "CLIs & SDKs",
+   "title": "In the Agent SDK, canUseTool only sees calls that would ask for permission",
+   "tip": "The Agent SDK's canUseTool callback only fires when a tool would ask for permission, so Read and even a read-only ls | grep never reached it. To see or block every call, use a PreToolUse hook, or pass tools: ['Read', 'Grep', 'Glob'] so the other tools don't exist. The SDK bundles its own Claude Code binary rather than using the claude in your terminal.",
+   "source_type": "article",
+   "tags": [
+    "Agent SDK",
+    "canUseTool",
+    "PreToolUse",
+    "permissions"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2128302951923929180",
+   "source_id": "x-2128302951923929180",
+   "related_urls": [
+    "https://x.com/i/article/2128285702638936064"
+   ],
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
   }
  ],
  "sources": [
@@ -5052,6 +5482,72 @@
    "date": "2026-12-01",
    "added_at": "2026-12-02T04:58:30-07:00",
    "edition": "2026-12-02"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 2: Cache diagnostics",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 26,
+   "summary": "26-second animated clip (watched): a chat bot's turn 3 misses the cache; passing diagnostics with the previous message id returns model_changed (0:08-0:14), and pinning the model restores the cache read (0:17).",
+   "id": "x-2128281460390195571",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2128281460390195571",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 2: Record a skill in Cowork",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 26,
+   "summary": "26-second animated clip (watched): in Cowork, + > Record a skill (0:04), record the task with voice (0:09), review and Save the proposed skill (0:14), reuse it on a new spreadsheet the next week (0:19).",
+   "id": "x-2128204195820175467",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2128204195820175467",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 2: Skills that run the shell first",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched): a pr-summary SKILL.md with !`gh ...` lines (0:04), the commands replaced by their output before Claude reads it (0:09), /pr-summary running in an Explore subagent (0:14).",
+   "id": "x-2128161673454489903",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2128161673454489903",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code 2.1.335 release highlights (unofficial changelog)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 36,
+   "summary": "36-second animated release card (watched): 2.1.335 with 36 flag, 125 CLI and 1 prompt change; highlights: claude mcp add --web (0:15) and org gateway sign-in via /login over SSH or headless Linux (0:21). Details in the thread.",
+   "id": "x-2128285587295600651",
+   "author": "ClaudeCodeLog",
+   "url": "https://x.com/ClaudeCodeLog/status/2128285587295600651",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
+  },
+  {
+   "type": "article",
+   "title": "Which Anthropic tool should you use, and when? ant, claude -p or the Agent SDK",
+   "id": "x-2128302951923929180",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2128302951923929180",
+   "date": "2026-12-02",
+   "added_at": "2026-12-03T04:55:11-07:00",
+   "edition": "2026-12-03"
   }
  ],
  "schema_version": 2

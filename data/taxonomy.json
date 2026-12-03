@@ -212,6 +212,10 @@
   {
    "name": "Tool use",
    "keywords": []
+  },
+  {
+   "name": "CLIs & SDKs",
+   "keywords": []
   }
  ],
  "Verification & security": [
