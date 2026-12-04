@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-03T04:55:11-07:00",
+ "last_run": "2026-12-04T04:54:06-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -158,6 +158,14 @@
    "window": "2026-12-02/2026-12-03",
    "tips_added": 19,
    "sources_added": 5,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04",
+   "window": "2026-12-03/2026-12-04",
+   "tips_added": 19,
+   "sources_added": 9,
    "source_summaries_updated": 0
   }
  ],
@@ -4548,6 +4556,413 @@
    ],
    "added_at": "2026-12-03T04:55:11-07:00",
    "edition": "2026-12-03"
+  },
+  {
+   "id": "x-2128638993021710526",
+   "posted_at": "2026-12-03T23:54:18Z",
+   "author": "adocomplete",
+   "date": "2026-12-03",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Write a rubric of what done looks like before starting a Managed Agents task",
+   "tip": "Outcomes (beta) lets you hand a Managed Agents session a rubric instead of a prompt. The demo's rubric.md lists Content rules (every item lists its allergens, each price covers ingredients plus labor, holiday bundles cost less than the parts) and Output rules (one .xlsx with a sheet per shop, a numeric price column).",
+   "source_type": "video",
+   "tags": [
+    "Outcomes",
+    "Managed Agents",
+    "rubric",
+    "beta"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128638993021710526",
+   "video_timestamp": "0:04",
+   "source_id": "x-2128638993021710526",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128638993021710526-2",
+   "posted_at": "2026-12-03T23:54:18Z",
+   "author": "adocomplete",
+   "date": "2026-12-03",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Start the work with a user.define_outcome event and a max_iterations cap",
+   "tip": "Send client.beta.sessions.events.send(session_id=session.id, events=[{\"type\": \"user.define_outcome\", \"description\": \"...\", \"rubric\": {\"type\": \"text\", \"content\": RUBRIC}, \"max_iterations\": 5}]). A separate grader with its own context scores the work against the rubric and returns needs_revision with notes until it is satisfied or the agent runs out of tries.",
+   "source_type": "video",
+   "tags": [
+    "Outcomes",
+    "user.define_outcome",
+    "grader",
+    "max_iterations"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128638993021710526",
+   "video_timestamp": "0:08",
+   "source_id": "x-2128638993021710526",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128621088855003285",
+   "posted_at": "2026-12-03T22:43:10Z",
+   "author": "adocomplete",
+   "date": "2026-12-03",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Scheduled tasks",
+   "title": "Describe the job and its time once to get a cloud scheduled task",
+   "tip": "Type something like \"Every day at 6 AM, check the snow report and bookings, then draft the guest bulletin\"; Claude shows a card with the task name and schedule (Daily at 6:00 AM) and a Schedule button. The task runs in the cloud with no device online, can use your connectors, skills and plugins, and leaves the finished draft in your chat, where you can keep editing it.",
+   "source_type": "video",
+   "tags": [
+    "scheduled tasks",
+    "cloud",
+    "connectors",
+    "skills"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128621088855003285",
+   "video_timestamp": "0:04",
+   "source_id": "x-2128621088855003285",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128536225141371041",
+   "posted_at": "2026-12-03T17:05:57Z",
+   "author": "adocomplete",
+   "date": "2026-12-03",
+   "topic": "Claude Code",
+   "subcategory": "Remote & mobile access",
+   "title": "Type /remote-control to carry a local Claude Code session to your phone",
+   "tip": "Run /remote-control in a session; it reports \"Continue here, on your phone, or at claude.ai/code\". The same session continues in the Claude app or browser while your files, MCP servers and tools stay on your machine.",
+   "source_type": "video",
+   "tags": [
+    "/remote-control",
+    "Remote Control",
+    "mobile",
+    "claude.ai/code"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128536225141371041",
+   "video_timestamp": "0:08",
+   "source_id": "x-2128536225141371041",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128536225141371041-2",
+   "posted_at": "2026-12-03T17:05:57Z",
+   "author": "adocomplete",
+   "date": "2026-12-03",
+   "topic": "Claude Code",
+   "subcategory": "Remote & mobile access",
+   "title": "Approve permission prompts from your phone during Remote Control",
+   "tip": "When Claude needs a decision (the demo asks \"Allow git push?\"), the Remote Control session shows Allow and Deny buttons on the phone, so a run that tests and pushes can keep going while you're away from the desk.",
+   "source_type": "video",
+   "tags": [
+    "Remote Control",
+    "permissions",
+    "mobile"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128536225141371041",
+   "video_timestamp": "0:17",
+   "source_id": "x-2128536225141371041",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128621163396088106",
+   "posted_at": "2026-12-03T22:43:27Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-03",
+   "topic": "Claude API & platform",
+   "subcategory": "Infrastructure as code",
+   "title": "Manage workspaces, members and Managed Agents with the Anthropic Terraform provider",
+   "tip": "The provider (public beta) is set with source = \"anthropics/anthropic\". The demo's main.tf declares anthropic_workspace, anthropic_workspace_member (workspace_id, user_id, workspace_role = \"workspace_developer\") and anthropic_beta_agent (name, model = { id = \"claude-opus-5-5\" }, system, tools = [{ agent_toolset_20260401 = {} }]); the workspace resources use provider = anthropic.admin.",
+   "source_type": "video",
+   "tags": [
+    "Terraform",
+    "anthropics/anthropic",
+    "Managed Agents",
+    "workspaces"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+   "video_timestamp": "0:00",
+   "source_id": "x-2128621163396088106",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128621163396088106-2",
+   "posted_at": "2026-12-03T22:43:27Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-03",
+   "topic": "Claude API & platform",
+   "subcategory": "Infrastructure as code",
+   "title": "Review agent changes with terraform plan and create everything in one apply",
+   "tip": "Version agent definitions alongside the rest of your infrastructure and review each change with terraform plan; in the demo one terraform apply created the workspace, the member and the agent (3 added, 0 changed, 0 destroyed).",
+   "source_type": "video",
+   "tags": [
+    "Terraform",
+    "terraform plan",
+    "Managed Agents"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+   "video_timestamp": "0:06",
+   "source_id": "x-2128621163396088106",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128689470178230495",
+   "posted_at": "2026-12-04T03:14:53Z",
+   "author": "dani_avila7",
+   "date": "2026-12-03",
+   "topic": "Claude API & platform",
+   "subcategory": "Infrastructure as code",
+   "title": "See Terraform examples in the Claude Managed Agents Cookbook",
+   "tip": "dani_avila7 is adding Terraform examples for the new provider to his Claude Managed Agents Cookbook on GitHub.",
+   "source_type": "post",
+   "tags": [
+    "Terraform",
+    "Managed Agents",
+    "cookbook"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2128689470178230495",
+   "source_id": "x-2128621163396088106",
+   "related_urls": [
+    "https://github.com/davila7/claude-managed-agents-cookbook"
+   ],
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128507514912407674",
+   "posted_at": "2026-12-03T15:11:51Z",
+   "author": "claudeai",
+   "date": "2026-12-03",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Talk to Claude from your Apple Watch",
+   "tip": "Claude is on Apple Watch on all plans: start a voice conversation from your wrist or continue a recent one. Update the Claude app on your iPhone to get it.",
+   "source_type": "video",
+   "tags": [
+    "Apple Watch",
+    "voice",
+    "mobile"
+   ],
+   "source_url": "https://x.com/claudeai/status/2128507514912407674",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04",
+   "source_id": "x-2128507514912407674"
+  },
+  {
+   "id": "x-2128521769292317172",
+   "posted_at": "2026-12-03T16:08:30Z",
+   "author": "felixrieseberg",
+   "date": "2026-12-03",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Install artifact desktop apps on Ubuntu and Debian too",
+   "tip": "Artifacts installed as cross-platform desktop apps (Install as app) are now supported on Ubuntu and Debian, not just Mac and Windows.",
+   "source_type": "post",
+   "tags": [
+    "artifacts",
+    "Install as app",
+    "Linux",
+    "Ubuntu",
+    "Debian"
+   ],
+   "source_url": "https://x.com/felixrieseberg/status/2128521769292317172",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04",
+   "source_id": "x-2128521769292317172"
+  },
+  {
+   "id": "x-2128589438045290866",
+   "posted_at": "2026-12-03T20:37:23Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-03",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Read status line context % against the auto-compact window",
+   "tip": "From 2.1.336 the status line's used_percentage is the share of the auto-compact window used (or of context_window_size where none applies), and remaining_percentage is 100 minus that, so it tells you how close compaction is.",
+   "source_type": "post",
+   "tags": [
+    "status line",
+    "auto-compact",
+    "used_percentage",
+    "2.1.336"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128589438045290866",
+   "source_id": "x-2128589409763164611",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128589424736731315",
+   "posted_at": "2026-12-03T20:37:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-03",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Hooks saved in the Enterprise Admin Console now apply in Claude Code",
+   "tip": "2.1.336 applies hooks and a status line from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console, so they are enforced.",
+   "source_type": "post",
+   "tags": [
+    "hooks",
+    "Admin Console",
+    "managed settings",
+    "2.1.336"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128589424736731315",
+   "source_id": "x-2128589409763164611",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128589424736731315-2",
+   "posted_at": "2026-12-03T20:37:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-03",
+   "topic": "Claude Code",
+   "subcategory": "Remote & mobile access",
+   "title": "Answer a teammate agent's permission prompt from Remote Control",
+   "tip": "2.1.336 lets you answer an in-process agent teammate's permission prompt from Remote Control.",
+   "source_type": "post",
+   "tags": [
+    "Remote Control",
+    "agent teams",
+    "permissions",
+    "2.1.336"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128589424736731315",
+   "source_id": "x-2128589409763164611",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128589424736731315-3",
+   "posted_at": "2026-12-03T20:37:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-03",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Tune WebFetch and background shell timeouts with env vars",
+   "tip": "In 2.1.336 WebFetch gives up after 30 seconds with no data from a site; set CLAUDE_CODE_WEBFETCH_SILENCE_MS to change the limit (0 turns it off). BASH_DEFAULT_BACKGROUND_TIMEOUT_MS lengthens the default limit for background shell commands in Agent SDK and cloud sessions without touching foreground timeouts.",
+   "source_type": "post",
+   "tags": [
+    "WebFetch",
+    "CLAUDE_CODE_WEBFETCH_SILENCE_MS",
+    "BASH_DEFAULT_BACKGROUND_TIMEOUT_MS",
+    "2.1.336"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128589424736731315",
+   "source_id": "x-2128589409763164611",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128589424736731315-4",
+   "posted_at": "2026-12-03T20:37:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-03",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Name a folder in a Glob pattern to search only that folder",
+   "tip": "Since 2.1.336 a Glob pattern that names a folder searches only that folder, which is faster in large repositories. /help's command lists also gained search.",
+   "source_type": "post",
+   "tags": [
+    "Glob",
+    "/help",
+    "performance",
+    "2.1.336"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128589424736731315",
+   "source_id": "x-2128589409763164611",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128589424736731315-5",
+   "posted_at": "2026-12-03T20:37:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-03",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Keep files out of a plugin's bin/ folder",
+   "tip": "claude plugin validate now warns about a plugin with files in its bin/ folder, which claude.ai refuses, and --strict fails such a plugin (2.1.336).",
+   "source_type": "post",
+   "tags": [
+    "claude plugin validate",
+    "--strict",
+    "bin/",
+    "2.1.336"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128589424736731315",
+   "source_id": "x-2128589409763164611",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128589449499988271",
+   "posted_at": "2026-12-03T20:37:26Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-03",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Scheduled tasks",
+   "title": "Set a CRON_TZ prefix on cloud scheduled task cron expressions",
+   "tip": "Per 2.1.336's prompt text, a cloud scheduled task's cron_expression runs in the time zone of its CRON_TZ=<IANA time zone> prefix, or in UTC without one, and the minimum interval is 1 hour.",
+   "source_type": "post",
+   "tags": [
+    "scheduled tasks",
+    "cron",
+    "CRON_TZ",
+    "2.1.336"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128589449499988271",
+   "source_id": "x-2128589409763164611",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128567822985146737",
+   "posted_at": "2026-12-03T19:11:30Z",
+   "author": "dani_avila7",
+   "date": "2026-12-03",
+   "topic": "Claude API & platform",
+   "subcategory": "Model upgrades",
+   "title": "Run harness-audit from the /claude-api menu; it's read-only and ends with a verification plan",
+   "tip": "Type /claude-api and pick harness-audit (the same menu offers cost-optimize, latency-optimize, migrate, managed-agents-onboard and prompt-audit). It reviews loop limits, subagents, context management, workarounds and parameters that need recalibration, proposes fixes as code diffs and generates a verification plan, without executing or modifying your project code.",
+   "source_type": "video",
+   "tags": [
+    "/claude-api",
+    "harness-audit",
+    "read-only"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2128567822985146737",
+   "video_timestamp": "0:03",
+   "source_id": "x-2128567822985146737",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "id": "x-2128702277955314020",
+   "posted_at": "2026-12-04T04:05:47Z",
+   "author": "dani_avila7",
+   "date": "2026-12-03",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Audit your project's post-quantum TLS readiness with a read-only skill",
+   "tip": "Install with npx claude-code-templates@latest --skill security/post-quantum-cryptography-check. It discovers your project's public domains, APIs and MCP endpoints, rates each host 0 to 4, tests real post-quantum TLS negotiation (X25519MLKEM768), checks TLS, certificates, DNSSEC, HSTS and CSP, and recommends what to change for the next level.",
+   "source_type": "post",
+   "tags": [
+    "skills",
+    "security",
+    "post-quantum",
+    "TLS",
+    "claude-code-templates"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2128702277955314020",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04",
+   "source_id": "x-2128702277955314020"
   }
  ],
  "sources": [
@@ -5548,6 +5963,124 @@
    "date": "2026-12-02",
    "added_at": "2026-12-03T04:55:11-07:00",
    "edition": "2026-12-03"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 3: Outcomes (beta)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched): rubric.md (0:04), a user.define_outcome event with max_iterations 5 (0:08), and the agent/grader loop going draft, needs_revision, fix, until satisfied (0:13).",
+   "id": "x-2128638993021710526",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2128638993021710526",
+   "date": "2026-12-03",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 3: Scheduled tasks in the cloud",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched): describe a daily 6 AM job and click Schedule (0:04), the task runs in the cloud while the laptop sleeps (0:08), the finished draft waits in chat on the phone and gets a follow-up edit (0:13).",
+   "id": "x-2128621088855003285",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2128621088855003285",
+   "date": "2026-12-03",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 3: Remote Control",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 26,
+   "summary": "26-second animated clip (watched): /remote-control in the terminal (0:08), the session continues on the phone (0:11), tests run, and an Allow git push? prompt is approved from the phone (0:17).",
+   "id": "x-2128536225141371041",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2128536225141371041",
+   "date": "2026-12-03",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "type": "video",
+   "title": "Anthropic Terraform provider (public beta)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 20,
+   "summary": "20-second animated clip (watched): main.tf with workspace, member and agent resources (0:00), terraform apply plan (0:04-0:06), the three resources created (0:09-0:12), provider source anthropics/anthropic (0:17).",
+   "id": "x-2128621163396088106",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+   "date": "2026-12-03",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "type": "video",
+   "title": "Claude for Apple Watch",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 8,
+   "summary": "8-second promo (watched): the watch app cycling through Talking, Listening and Thinking states, with mic and end buttons; no setup steps shown.",
+   "id": "x-2128507514912407674",
+   "author": "claudeai",
+   "url": "https://x.com/claudeai/status/2128507514912407674",
+   "date": "2026-12-03",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "type": "post",
+   "title": "Artifact desktop apps on Ubuntu and Debian",
+   "id": "x-2128521769292317172",
+   "author": "felixrieseberg",
+   "url": "https://x.com/felixrieseberg/status/2128521769292317172",
+   "date": "2026-12-03",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code 2.1.336 release highlights (unofficial changelog)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 37,
+   "summary": "37-second animated release card (watched): 2.1.336 with 43 flag, 182 CLI and 1 prompt change; highlights: status line context % from the auto-compact window (0:15) and Admin Console hooks/settings applied in Claude Code (0:20). Details in the thread.",
+   "id": "x-2128589409763164611",
+   "author": "ClaudeCodeLog",
+   "url": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
+   "date": "2026-12-03",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "type": "video",
+   "title": "harness-audit in Claude Code",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 14,
+   "summary": "14-second screen recording (watched): /claude-api menu with harness-audit and other subcommands (0:03), the run starting a 'Harness audit for Claude API' session (0:07) that reads the bundled harness-audit skill and scans the repo (0:08-0:14).",
+   "id": "x-2128567822985146737",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2128567822985146737",
+   "date": "2026-12-03",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
+  },
+  {
+   "type": "post",
+   "title": "post-quantum-cryptography-check skill",
+   "id": "x-2128702277955314020",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2128702277955314020",
+   "date": "2026-12-03",
+   "added_at": "2026-12-04T04:54:06-07:00",
+   "edition": "2026-12-04"
   }
  ],
  "schema_version": 2

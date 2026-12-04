@@ -116,6 +116,10 @@
     "checkpoint",
     "resume"
    ]
+  },
+  {
+   "name": "Scheduled tasks",
+   "keywords": []
   }
  ],
  "Claude apps": [
@@ -141,6 +145,10 @@
     "permission",
     "refuse"
    ]
+  },
+  {
+   "name": "Mobile & Apple Watch",
+   "keywords": []
   }
  ],
  "Prompting & context": [
@@ -215,6 +223,10 @@
   },
   {
    "name": "CLIs & SDKs",
+   "keywords": []
+  },
+  {
+   "name": "Infrastructure as code",
    "keywords": []
   }
  ],
