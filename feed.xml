@@ -5,8 +5,131 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-04T04:54:06-07:00</updated>
+  <updated>2026-12-05T04:57:42-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Verification &amp; security › Security programs: post-quantum-cryptography-check: results and a TLS 1.3 caution</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2129032397710635369"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2129032397710635369"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2129032397710635369</id>
+    <published>2026-12-05T01:57:33Z</published>
+    <updated>2026-12-05T04:57:42-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-05"/>
+    <summary>• Check your traffic before enforcing TLS 1.3 after a post-quantum audit: After running the post-quantum-cryptography-check skill across projects, the gaps were in admin panels and APIs, not the main sites. Don&#x27;t blindly enforce TLS 1.3: some MCP clients and payment webhooks may still rely on TLS 1.2, so check traffic first. (Source: https://x.com/dani_avila7/status/2129032397710635369)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Mobile &amp; Apple Watch: Advent of Claude Day 4: Claude for Apple Watch</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2129009022154297629"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2129009022154297629"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2129009022154297629</id>
+    <published>2026-12-05T00:24:40Z</published>
+    <updated>2026-12-05T04:57:42-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-05"/>
+    <summary>25-second animated clip (watched): New session and Recents on the watch (0:04), a spoken question answered out loud (0:08), and a Send a message approval with Allow once (0:18).
+• 0:04 Talk to Claude from your Apple Watch: Open Claude on the watch and tap New session, then speak; Claude answers out loud. Recents on the same screen lets you pick up a recent chat, and it can read your calendar.
+• 0:18 Approve actions from your wrist: When Claude wants to act for you from the watch (the demo sends a message), it shows a Send a message prompt with Allow once, Always allow and Decline, plus Show details. (Source: https://x.com/adocomplete/status/2129009022154297629)</summary>
+  </entry>
+  <entry>
+    <title>Prompting &amp; context › Memory &amp; dreaming: Claude reviews memory in the background</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128988216674156939"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2128988216674156939"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128988216674156939</id>
+    <published>2026-12-04T23:02:00Z</published>
+    <updated>2026-12-05T04:57:42-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-05"/>
+    <summary>• Let Claude tidy its own memory: The Claude app now reviews memory in the background, merging duplicates and removing outdated versions, so you no longer need to clean up memory entries by hand. (Source: https://x.com/dani_avila7/status/2128988216674156939)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Tool use: Advent of Claude Day 4: Tool search tool</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128985229021065545"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2128985229021065545"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128985229021065545</id>
+    <published>2026-12-04T22:50:07Z</published>
+    <updated>2026-12-05T04:57:42-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-05"/>
+    <summary>22-second animated clip (watched): Claude starts with one tool and searches 140 deferred definitions server-side (0:04), the two changes to the tools array in Python (0:09), and 140 tools available with one loaded (0:15).
+• 0:09 Defer tool definitions and add the tool search tool: Add {&quot;type&quot;: &quot;tool_search_tool_bm25_20251119&quot;, &quot;name&quot;: &quot;tool_search_tool_bm25&quot;} to tools and mark the rest with &quot;defer_loading&quot;: True. Claude starts with just the search tool, finds the one it needs server-side and loads only that definition; the demo has 140 tools available and one in context. (Source: https://x.com/adocomplete/status/2128985229021065545)</summary>
+  </entry>
+  <entry>
+    <title>Prompting &amp; context › CLAUDE.md &amp; instructions: Sectioned personal instructions in Your Claude</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128977054557458540"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2128977054557458540"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128977054557458540</id>
+    <published>2026-12-04T22:17:38Z</published>
+    <updated>2026-12-05T04:57:42-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-05"/>
+    <summary>• Give Claude a sectioned profile in Settings &gt; Your Claude: On claude.ai go to Settings, then Your Claude, and write instructions under Who I am, Current work, Tech stack, How to work with me, Avoid, Writing, and Files and projects. You can ask Claude to help write the sections from your profile; start a new conversation after saving.
+• Add an update rule and a Last updated line so your profile doesn&#x27;t go stale: Under How to work with me include: &quot;If &#x27;Last updated&#x27; is more than 3 months old, or something I say contradicts this profile, tell me once at the start of the conversation so I can update it&quot;. End the instructions with Last updated: YYYY-MM. (Source: https://x.com/dani_avila7/status/2128977054557458540)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Skills: Claude Code 2.1.337 release highlights (unofficial changelog)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128938020690645469"/>
+    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2128938020690645469"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128938020690645469</id>
+    <published>2026-12-04T19:42:32Z</published>
+    <updated>2026-12-05T04:57:42-07:00</updated>
+    <author><name>@ClaudeCodeLog</name></author>
+    <category term="edition-2026-12-05"/>
+    <summary>42-second animated release card (watched): highlights for /plugin install from a git address (0:15), skills in the background (0:21) and artifact-publish visibility (0:27). Details in the thread.
+• Send a running skill to the background, or keep it in the chat: In Desktop, cloud and Remote Control sessions a running skill now has Run in background, so it continues without blocking (not on third-party providers). Put background: false in a skill&#x27;s frontmatter to keep it in the conversation.
+• Check built_in in hooks to spot Claude Desktop&#x27;s own MCP servers: Since 2.1.337 the MCP server details passed to hooks include built_in, which Claude Desktop sets on its own servers, some of which run commands or control the computer. A hook can use it to treat those servers differently.
+• 0:15 Install a plugin straight from a git address: In terminal Claude Code 2.1.337, /plugin install accepts a git@, https:// or owner/repo address and installs and activates the plugin in one step, ready to use right away. (Source: https://x.com/ClaudeCodeLog/status/2128938020690645469)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Desktop, themes &amp; simulators: Claude Code desktop app: recent improvements</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128934718662172914"/>
+    <link rel="related" href="https://x.com/ClaudeDevs/status/2128934718662172914"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128934718662172914</id>
+    <published>2026-12-04T19:29:25Z</published>
+    <updated>2026-12-05T04:57:42-07:00</updated>
+    <author><name>@ClaudeDevs</name></author>
+    <category term="edition-2026-12-05"/>
+    <summary>Five short screen recordings in the thread (all watched): Instructions Draft for me, Memory edit and settings.json editor (20 s); /goal card, steering a subagent and a Needs your input question (17 s); Changes pane image compare and side chat (16 s); shortcut remapping and browser mini view (20 s); a No folder session and a cloud session with No repository (18 s). Timestamps are per clip.
+• 0:01 Let Claude draft your project instructions in the desktop app: In the Claude Code desktop app, click Add next to Instructions in the Environment panel, then Draft for me. Claude proposes lines from the folder&#x27;s files (the demo pulls &quot;Run make test before you commit&quot; from the Makefile and a rule from README.md) and asks you to check each line. Add your own lines and Save: new sessions use them, and /compact applies them to the current one. Paid plans, local folders.
+• 0:01 Set a /goal and read the card that says why it isn&#x27;t met yet: Type /goal followed by a done condition (the demo: /goal Every winter constellation has a label). Claude keeps working until the condition is met, and a Goal card in the desktop app shows the turn count and the last check of what is still missing. Paid plans, local sessions.
+• 0:01 Remap desktop shortcuts, starting from Cmd+/: Press Cmd+/ (Ctrl+/ on Windows) to see every shortcut. In Keyboard shortcuts, click the pencil next to one and press the new keys (the demo sets Toggle browser to Option+Cmd+B); Esc cancels and Delete removes it.
+• 0:01 Start a session with No folder for quick one-off files: In a new session pick No folder in the folder menu. Folderless sessions now preview the pages, images and PDFs Claude makes; the demo asks for a full-moon countdown and gets a live full-moon.html preview.
+• 0:02 Compare before and after images in the Changes pane: When an image changes in a local session, click the change counter (+1 -1) to open Changes, then open the image. Side by side, Swipe, Onion skin and Difference views let you check what Claude changed; Difference highlights only the changed pixels, which helps with visual regression tests.
+• 0:07 Message a running subagent to steer it: Click a running background task and type in its Message this agent box; the demo tells the agent &quot;Use the Latin names&quot; and it adjusts mid-run. Paid plans, local sessions.
+• 0:07 Shrink the browser, terminal or side chat to a corner mini view: The browser, terminal and side chats can shrink to a mini view in the corner, so you can keep an eye on a running app while you keep chatting.
+• 0:08 Fix a saved memory from the desktop app: Open Memory in the Environment panel to see what Claude saved for the project (stored under ~/.claude/projects/&lt;project&gt;/memory/ and shared with other sessions in that folder, including the terminal). Pick one, click Edit, correct it and Save.
+• 0:08 Start a cloud session without picking a repo: In a new session open the environment menu, choose a Cloud environment (Default in the demo) and leave the repository as No repository. The demo has it write winter-stars.md and shows the rendered file.
+• 0:09 Paste a screenshot into a side chat to ask about it: Open a side chat (the speech-bubble-with-plus icon), paste or drop a screenshot or file into it, and ask your question there. The demo pastes the new checkout screen and asks whether the fee is per ticket.
+• 0:10 Jump to the next session that needs you with Cmd+Shift+J: Press Cmd+Shift+J (Ctrl+Shift+J on Windows) in the desktop app to go straight to the next session waiting on you, such as one showing a Needs your input question.
+• 0:14 Edit settings.json without leaving the desktop app: Settings &gt; Code &gt; Local development has an Edit button next to settings.json that opens ~/.claude/settings.json, the same file the terminal uses. The demo raises cleanupPeriodDays from 30 to 90; after saving, the app notes some settings apply to new sessions only. (Source: https://x.com/ClaudeDevs/status/2128934718662172914)</summary>
+  </entry>
+  <entry>
+    <title>Prompting &amp; context › Prompt patterns: The slop machine is a great editor (writing with Claude)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128930123604959707"/>
+    <link rel="related" href="https://x.com/felixrieseberg/status/2128930123604959707"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128930123604959707</id>
+    <published>2026-12-04T19:11:09Z</published>
+    <updated>2026-12-05T04:57:42-07:00</updated>
+    <author><name>@felixrieseberg</name></author>
+    <category term="edition-2026-12-05"/>
+    <summary>• Use Claude as a thinking partner before it writes anything: Start with: &quot;I want to write about [topic], but I don&#x27;t know exactly what I&#x27;m trying to say. Help me understand my own thoughts, beliefs, and opinions... challenge me the way a skeptical reader would. Make sure we pin down who the audience is... For now, don&#x27;t write any prose for me. Here&#x27;s what I&#x27;m thinking: [word salad]&quot;. A dictated stream of consciousness is fine.
+• Ask for three or four structures before any prose: Prompt: &quot;Propose three to four structure options for this piece, each built on a different approach, like an inverted pyramid, a narrative, or problem and solution. For each one, give me a one-line outline per section and tell me what the reader should know or feel at the end of it. Don&#x27;t write any prose yet.&quot;
+• Have a fresh session edit your draft as a first reader: Write the throwaway draft yourself, then give it to a new session that didn&#x27;t help write it and ask it to read like a first reader: Where did you get lost? What do you think I&#x27;m claiming? Which paragraph would you skip? Where is the grammar odd, metaphors overused, or the flow bad? Have it flag every hedge and every &quot;very&quot;.
+• Ask for five better variations of a weak passage: When a sentence or paragraph doesn&#x27;t flow, ask &quot;I don&#x27;t like the flow here, can you give me five variations that are better?&quot; and pick or blend, rather than having Claude rewrite the whole piece. (Source: https://x.com/felixrieseberg/status/2128930123604959707)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Hooks &amp; guardrails: Advent of Claude Day 4: Prompt hooks</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128928382641750119"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2128928382641750119"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128928382641750119</id>
+    <published>2026-12-04T19:04:14Z</published>
+    <updated>2026-12-05T04:57:42-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-05"/>
+    <summary>22-second animated clip (watched): settings.json with a type: prompt PreToolUse hook (0:04), the tool call, small model, verdict, Claude-again flow (0:10), and a blocked DROP TABLE rerouted to a scratch database (0:14).
+• 0:04 Write a hook as one plain-English rule with type: prompt: A hook doesn&#x27;t have to be a shell script. In .claude/settings.json the demo adds a PreToolUse hook with matcher &quot;Bash&quot; and {&quot;type&quot;: &quot;prompt&quot;, &quot;continueOnBlock&quot;: true, &quot;prompt&quot;: &quot;Block deleting shared data. $ARGUMENTS&quot;}. A small model reads each matching tool call and returns a verdict (ok: false) with a reason.
+• 0:10 Let the block reason steer Claude to a safer route: With the prompt hook from the demo (continueOnBlock: true), the reason goes back to Claude. When psql -c &quot;DROP TABLE wish_list&quot; is blocked as shared data, Claude replies that it will use a scratch copy, creates wish_scratch, seeds it and runs the migrations there. (Source: https://x.com/adocomplete/status/2128928382641750119)</summary>
+  </entry>
   <entry>
     <title>Subagents, skills &amp; plugins › Skills: post-quantum-cryptography-check skill</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128702277955314020"/>
@@ -668,118 +791,5 @@
     <category term="edition-2026-11-25"/>
     <summary>26-second clip (watched): only shows the finished desktop pet app running on the desktop; the prompt is in the post text.
 • First artifact app to try: a desktop pet: A quick way to try artifact apps: ask Claude &quot;Build me a desktop pet as an artifact app. Make it a cat/dog/bunny/enterprise-ready CRM&quot;. It takes only a few minutes. (Source: https://x.com/felixrieseberg/status/2125341947179290938)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: MCP turns two: Skills over MCP and Tasks</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2125289794871963935"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2125289794871963935"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2125289794871963935</id>
-    <published>2026-11-24T18:05:47Z</published>
-    <updated>2026-11-25T04:52:54-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>• Skills over MCP: servers ship their own skills: MCP servers can now ship with their own skills, so Claude Code knows how to use them out of the box. Announced for MCP&#x27;s second birthday together with Tasks. (Source: https://x.com/ClaudeDevs/status/2125289794871963935)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Auth &amp; billing: Claude Platform OAuth: Step-by-step Setup Guide</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2124967784291377195"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2124967784291377195"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2124967784291377195</id>
-    <published>2026-11-23T20:46:14Z</published>
-    <updated>2026-11-24T04:55:33-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-24"/>
-    <summary>• Claude Platform OAuth: let customers pay for their own usage: With Claude Platform OAuth (beta, Linked Billing), a customer links their Claude Console organization to your app once and sets a monthly spend limit; Claude calls they start in your app are then billed to their organization. It is not sign-in with a Claude.ai plan: Pro or Max can&#x27;t be linked, the org needs API billing (prepaid credits or invoice), and the person linking needs the Admin or Billing role. There is no client secret.
-• Test OAuth with a second account and test users: Create the app under Organization → Customers → OAuth apps (connection type organization_shared). The org that owns the app can&#x27;t link it, so test with a second Claude account using a different email and its own Console org with prepaid credits. In Testing mode only listed test users can link (max USD 50/month each); add them and your callback URL on the Settings tab (http://localhost works). Publishing needs a DNS record and an Anthropic review.
-• Enable both billing:attribution and offline_access: Turn on both the billing:attribution and offline_access permissions for the OAuth app. With offline_access off, the authorization request fails with invalid_scope, and you also don&#x27;t get the long-lived token that keeps access without asking the customer to approve again.
-• Use an issuer with inline keys instead of a cloud identity provider: You don&#x27;t need AWS, GCP, Okta or similar for workload identity: under Keys → Workload identity → Issuers, register an issuer with inline keys (the URL is just a name and doesn&#x27;t need to exist) and paste your public key. The key editor rejects the usual {&quot;keys&quot;: [...]} format; paste only the array. Then in the app&#x27;s Client authentication pick that issuer, a subject and the audience https://auth.claude.com. If you sign in Node, use ECDSA signatures in ieee-p1363 format or you get jwt_signature_invalid.
-• Set the default workspace before anyone links: Billed calls need a service account (Keys → Service accounts) plus a federation rule on the same issuer with the audience https://api.anthropic.com. Choose it as the Operator service account, then set &quot;Default workspace for platform auth mode OAuth tokens&quot; right below it. Without that field the last link step fails with unauthorized_client, and since the customer&#x27;s code lasts only 5 minutes you lose a whole approval round.
-• OAuth backend rules: rotate refresh tokens, bind state: Save the newest refresh token every time because it rotates on each use. Check that the returned state is yours and bind it to the browser that started the flow (for example with an HttpOnly cookie). Before approval a billed call returns 403 user_profile_billing_not_authorized, a handy check. Batches and billable code execution aren&#x27;t supported, and the customer&#x27;s ZDR or BAA doesn&#x27;t cover these calls. Customers can revoke from Keys → Linked platforms.
-• A skill that walks Claude through Linked Billing setup: @dani_avila7 built a Claude Platform OAuth skill that walks Claude through integrating Linked Billing into your app. Install it and ask Claude to set up Linked Billing; with the Chrome extension, Claude can ask for browser access to help fill out the Console steps. (Source: https://x.com/dani_avila7/status/2124967784291377195)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Releases &amp; changelog: Claude Code 2.1.331 release highlights (unofficial changelog)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2124985109853929758"/>
-    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2124985109853929758"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2124985109853929758</id>
-    <published>2026-11-23T21:55:05Z</published>
-    <updated>2026-11-24T04:55:33-07:00</updated>
-    <author><name>@ClaudeCodeLog</name></author>
-    <category term="edition-2026-11-24"/>
-    <summary>43-second animated release card (watched): 2.1.331 with 135 CLI changes and 1 prompt change; three highlights: risky-action confirmation removed from the system prompt, Code Mode for terminal sessions on cloud platforms, and a fix for MCP tool calls hanging up to 30 minutes.
-• 0:15 2.1.331 drops the risky-action confirmation rule: Claude Code 2.1.331 (135 CLI changes, 1 system prompt change) removes the system-prompt risky-action confirmation, so agents may run previously blocked risky steps automatically. Review your permission and deny settings if you relied on that prompt.
-• 0:21 2.1.331: Code Mode in cloud terminal sessions, MCP hang fix: In 2.1.331, terminal sessions add Code Mode on cloud platforms with syntax highlighting, and MCP tool calls no longer hang up to 30 minutes on malformed local or WebSocket replies. (Source: https://x.com/ClaudeCodeLog/status/2124985109853929758)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Desktop, themes &amp; simulators: Redesigned side panel in Claude Code desktop</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2124978802006851961"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2124978802006851961"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2124978802006851961</id>
-    <published>2026-11-23T21:30:01Z</published>
-    <updated>2026-11-24T04:55:33-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-11-24"/>
-    <summary>15-second screen demo (watched): opening Files, Browser and Terminal as tabs with the + menu and shortcuts, then moving Terminal to the bottom to watch server logs while testing in the Browser tab.
-• Side panel tools now open as tabs: In Claude Code on desktop, Files, Changes, Terminal and the other tools open as tabs beside your session. You can move a tab to see several at once or pop it out into its own window. Rolling out on Mac first; Windows and Linux are coming.
-• 0:03 Side panel shortcuts and the + tab menu: Open side-panel tools with shortcuts: Changes ⇧⌘D, Browser ⇧⌘B, Files ⇧⌘F, Terminal ⌘J, Side chat ⌘;. The + button in the tab bar adds a tab; in the demo the Browser tab opens the running dev server at localhost:3000.
-• 0:09 Split tabs to watch logs while you test: Click the layout icon at the top right of a tab to Move it (left, right, top or bottom), Fill and arrange, or Open in new window. In the demo, moving Terminal (running tail -f logs/server.log) to the bottom lets you click Add to cart in the Browser tab and watch the server log update below it. (Source: https://x.com/ClaudeDevs/status/2124978802006851961)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: Connectors and skills come together as plugins</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2124970294523945328"/>
-    <link rel="related" href="https://x.com/claudeai/status/2124970294523945328"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2124970294523945328</id>
-    <published>2026-11-23T20:56:12Z</published>
-    <updated>2026-11-24T04:55:33-07:00</updated>
-    <author><name>@claudeai</name></author>
-    <category term="edition-2026-11-24"/>
-    <summary>• Connectors and skills are now one thing: plugins: In Claude, connectors (to your tools) and skills come together as plugins, so one install can connect a tool, teach a skill, or both. Live on Free, Pro, Max and Ultra, with Team and Enterprise coming. Browse 10,000+ plugins at claude.ai/plugins. (Source: https://x.com/claudeai/status/2124970294523945328)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › PR review &amp; shipping: Introducing Claude Ship (beta) and /ship</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2124959436640858475"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2124959436640858475"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2124959436640858475</id>
-    <published>2026-11-23T20:13:04Z</published>
-    <updated>2026-11-24T04:55:33-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-11-24"/>
-    <summary>46-second animated demo (watched), labeled an illustrative example: typing /ship opens and reviews a PR, applies a review fix, then keeps watching the PR, fixing a failed check and answering a review comment until it is ready; merging is left to you.
-• Claude Ship vs. the /ship skill: There are two pieces: Claude Ship (beta) for Team and Enterprise, which you turn on in settings and which can review PRs, work on fixes and approve the ones your team&#x27;s policy allows; and the /ship skill, which anyone can use and which ships with the latest Claude Code version.
-• 0:09 Type /ship to open, review and watch a pull request: In Claude Code, type /ship to open a pull request if there is none, review it in the session, then keep watching it. In the demo the review flags an issue and offers Apply fixes or Walk through in changes, then Claude tests, commits and pushes.
-• 0:28 Let /ship handle failed checks and review comments: After pushing, /ship keeps watching the PR with scheduled check-ins: in the demo it fixes a failing CI test and answers a reviewer&#x27;s comment, then reports ready once checks pass and comments are answered. Merging stays with you, within your permissions and the repository&#x27;s branch rules. (Source: https://x.com/ClaudeDevs/status/2124959436640858475)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Data retention &amp; compliance: Zero data retention with Enterprise Frontier Safeguards (beta)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2124930253344948518"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2124930253344948518"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2124930253344948518</id>
-    <published>2026-11-23T18:17:06Z</published>
-    <updated>2026-11-24T04:55:33-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-11-24"/>
-    <summary>• Zero data retention with Enterprise Frontier Safeguards: ZDR with Enterprise Frontier Safeguards is in public beta for eligible orgs on the Claude Platform: encrypted copies of your Messages API traffic go to your own cloud storage, and automated checks look for misuse across requests and flag serious risks for your team to review. Useful if your company requires zero data retention and you still want to use Fable. (Source: https://x.com/ClaudeDevs/status/2124930253344948518)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: Disabling Auto charts in Claude Code</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2124568760145125427"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2124568760145125427"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2124568760145125427</id>
-    <published>2026-11-22T18:20:39Z</published>
-    <updated>2026-11-23T04:48:16-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-23"/>
-    <summary>• Turn off automatic charts in /config: If you don&#x27;t want the easel mod drawing charts automatically, run /config and look for the Auto charts option to disable it. (Source: https://x.com/dani_avila7/status/2124568760145125427)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Desktop, themes &amp; simulators: easel, a new built-in mod in Claude Code 2.1.330</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2124359426035356008"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2124359426035356008"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2124359426035356008</id>
-    <published>2026-11-22T04:28:50Z</published>
-    <updated>2026-11-22T04:49:29-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-22"/>
-    <summary>• Two ways to use the easel chart mod: easel is a built-in mod in Claude Code 2.1.330 that renders charts directly inside your conversations. Use it on demand by asking Claude to chart data from JSON, CSV, tables or query results, or let it run automatically when an MCP returns time-series metrics. (Source: https://x.com/dani_avila7/status/2124359426035356008)</summary>
   </entry>
 </feed>

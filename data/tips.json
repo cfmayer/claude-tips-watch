@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-04T04:54:06-07:00",
+ "last_run": "2026-12-05T04:57:42-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -165,6 +165,14 @@
    "edition": "2026-12-04",
    "window": "2026-12-03/2026-12-04",
    "tips_added": 19,
+   "sources_added": 9,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05",
+   "window": "2026-12-04/2026-12-05",
+   "tips_added": 28,
    "sources_added": 9,
    "source_summaries_updated": 0
   }
@@ -4963,6 +4971,598 @@
    "added_at": "2026-12-04T04:54:06-07:00",
    "edition": "2026-12-04",
    "source_id": "x-2128702277955314020"
+  },
+  {
+   "id": "x-2128934718662172914",
+   "posted_at": "2026-12-04T19:29:25Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-04",
+   "topic": "Prompting & context",
+   "subcategory": "CLAUDE.md & instructions",
+   "title": "Let Claude draft your project instructions in the desktop app",
+   "tip": "In the Claude Code desktop app, click Add next to Instructions in the Environment panel, then Draft for me. Claude proposes lines from the folder's files (the demo pulls \"Run make test before you commit\" from the Makefile and a rule from README.md) and asks you to check each line. Add your own lines and Save: new sessions use them, and /compact applies them to the current one. Paid plans, local folders.",
+   "source_type": "video",
+   "tags": [
+    "CLAUDE.md",
+    "desktop",
+    "instructions",
+    "/compact"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+   "video_timestamp": "0:01",
+   "source_id": "x-2128934718662172914",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128934718662172914-2",
+   "posted_at": "2026-12-04T19:29:25Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-04",
+   "topic": "Prompting & context",
+   "subcategory": "Memory & dreaming",
+   "title": "Fix a saved memory from the desktop app",
+   "tip": "Open Memory in the Environment panel to see what Claude saved for the project (stored under ~/.claude/projects/<project>/memory/ and shared with other sessions in that folder, including the terminal). Pick one, click Edit, correct it and Save.",
+   "source_type": "video",
+   "tags": [
+    "memory",
+    "desktop"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+   "video_timestamp": "0:08",
+   "source_id": "x-2128934718662172914",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128934718662172914-3",
+   "posted_at": "2026-12-04T19:29:25Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-04",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Edit settings.json without leaving the desktop app",
+   "tip": "Settings > Code > Local development has an Edit button next to settings.json that opens ~/.claude/settings.json, the same file the terminal uses. The demo raises cleanupPeriodDays from 30 to 90; after saving, the app notes some settings apply to new sessions only.",
+   "source_type": "video",
+   "tags": [
+    "settings.json",
+    "desktop",
+    "cleanupPeriodDays"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+   "video_timestamp": "0:14",
+   "source_id": "x-2128934718662172914",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128934720297992587",
+   "posted_at": "2026-12-04T19:29:25Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-04",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Set a /goal and read the card that says why it isn't met yet",
+   "tip": "Type /goal followed by a done condition (the demo: /goal Every winter constellation has a label). Claude keeps working until the condition is met, and a Goal card in the desktop app shows the turn count and the last check of what is still missing. Paid plans, local sessions.",
+   "source_type": "video",
+   "tags": [
+    "/goal",
+    "desktop"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128934720297992587",
+   "video_timestamp": "0:01",
+   "source_id": "x-2128934718662172914",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128934720297992587-2",
+   "posted_at": "2026-12-04T19:29:25Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-04",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Subagents",
+   "title": "Message a running subagent to steer it",
+   "tip": "Click a running background task and type in its Message this agent box; the demo tells the agent \"Use the Latin names\" and it adjusts mid-run. Paid plans, local sessions.",
+   "source_type": "video",
+   "tags": [
+    "subagents",
+    "background tasks",
+    "desktop"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128934720297992587",
+   "video_timestamp": "0:07",
+   "source_id": "x-2128934718662172914",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128934720297992587-3",
+   "posted_at": "2026-12-04T19:29:25Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-04",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Jump to the next session that needs you with Cmd+Shift+J",
+   "tip": "Press Cmd+Shift+J (Ctrl+Shift+J on Windows) in the desktop app to go straight to the next session waiting on you, such as one showing a Needs your input question.",
+   "source_type": "video",
+   "tags": [
+    "keyboard shortcut",
+    "desktop"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128934720297992587",
+   "video_timestamp": "0:10",
+   "source_id": "x-2128934718662172914",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128934721996681334",
+   "posted_at": "2026-12-04T19:29:26Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-04",
+   "topic": "Verification & security",
+   "subcategory": "Verification",
+   "title": "Compare before and after images in the Changes pane",
+   "tip": "When an image changes in a local session, click the change counter (+1 -1) to open Changes, then open the image. Side by side, Swipe, Onion skin and Difference views let you check what Claude changed; Difference highlights only the changed pixels, which helps with visual regression tests.",
+   "source_type": "video",
+   "tags": [
+    "Changes pane",
+    "image diff",
+    "visual regression",
+    "desktop"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128934721996681334",
+   "video_timestamp": "0:02",
+   "source_id": "x-2128934718662172914",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128934721996681334-2",
+   "posted_at": "2026-12-04T19:29:26Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-04",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Paste a screenshot into a side chat to ask about it",
+   "tip": "Open a side chat (the speech-bubble-with-plus icon), paste or drop a screenshot or file into it, and ask your question there. The demo pastes the new checkout screen and asks whether the fee is per ticket.",
+   "source_type": "video",
+   "tags": [
+    "side chat",
+    "screenshots",
+    "desktop"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128934721996681334",
+   "video_timestamp": "0:09",
+   "source_id": "x-2128934718662172914",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128934723670233490",
+   "posted_at": "2026-12-04T19:29:26Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-04",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Remap desktop shortcuts, starting from Cmd+/",
+   "tip": "Press Cmd+/ (Ctrl+/ on Windows) to see every shortcut. In Keyboard shortcuts, click the pencil next to one and press the new keys (the demo sets Toggle browser to Option+Cmd+B); Esc cancels and Delete removes it.",
+   "source_type": "video",
+   "tags": [
+    "keyboard shortcuts",
+    "desktop"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128934723670233490",
+   "video_timestamp": "0:01",
+   "source_id": "x-2128934718662172914",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128934723670233490-2",
+   "posted_at": "2026-12-04T19:29:26Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-04",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Shrink the browser, terminal or side chat to a corner mini view",
+   "tip": "The browser, terminal and side chats can shrink to a mini view in the corner, so you can keep an eye on a running app while you keep chatting.",
+   "source_type": "video",
+   "tags": [
+    "mini view",
+    "browser",
+    "desktop"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128934723670233490",
+   "video_timestamp": "0:07",
+   "source_id": "x-2128934718662172914",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128934725549224160",
+   "posted_at": "2026-12-04T19:29:26Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-04",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Start a session with No folder for quick one-off files",
+   "tip": "In a new session pick No folder in the folder menu. Folderless sessions now preview the pages, images and PDFs Claude makes; the demo asks for a full-moon countdown and gets a live full-moon.html preview.",
+   "source_type": "video",
+   "tags": [
+    "no folder",
+    "preview",
+    "desktop"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128934725549224160",
+   "video_timestamp": "0:01",
+   "source_id": "x-2128934718662172914",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128934725549224160-2",
+   "posted_at": "2026-12-04T19:29:26Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-04",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Long-running cloud sessions",
+   "title": "Start a cloud session without picking a repo",
+   "tip": "In a new session open the environment menu, choose a Cloud environment (Default in the demo) and leave the repository as No repository. The demo has it write winter-stars.md and shows the rendered file.",
+   "source_type": "video",
+   "tags": [
+    "cloud sessions",
+    "no repository",
+    "desktop"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2128934725549224160",
+   "video_timestamp": "0:08",
+   "source_id": "x-2128934718662172914",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128928382641750119",
+   "posted_at": "2026-12-04T19:04:14Z",
+   "author": "adocomplete",
+   "date": "2026-12-04",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Write a hook as one plain-English rule with type: prompt",
+   "tip": "A hook doesn't have to be a shell script. In .claude/settings.json the demo adds a PreToolUse hook with matcher \"Bash\" and {\"type\": \"prompt\", \"continueOnBlock\": true, \"prompt\": \"Block deleting shared data. $ARGUMENTS\"}. A small model reads each matching tool call and returns a verdict (ok: false) with a reason.",
+   "source_type": "video",
+   "tags": [
+    "prompt hooks",
+    "PreToolUse",
+    "settings.json",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128928382641750119",
+   "video_timestamp": "0:04",
+   "source_id": "x-2128928382641750119",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128928382641750119-2",
+   "posted_at": "2026-12-04T19:04:14Z",
+   "author": "adocomplete",
+   "date": "2026-12-04",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Let the block reason steer Claude to a safer route",
+   "tip": "With the prompt hook from the demo (continueOnBlock: true), the reason goes back to Claude. When psql -c \"DROP TABLE wish_list\" is blocked as shared data, Claude replies that it will use a scratch copy, creates wish_scratch, seeds it and runs the migrations there.",
+   "source_type": "video",
+   "tags": [
+    "prompt hooks",
+    "continueOnBlock",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128928382641750119",
+   "video_timestamp": "0:10",
+   "source_id": "x-2128928382641750119",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128985229021065545",
+   "posted_at": "2026-12-04T22:50:07Z",
+   "author": "adocomplete",
+   "date": "2026-12-04",
+   "topic": "Claude API & platform",
+   "subcategory": "Tool use",
+   "title": "Defer tool definitions and add the tool search tool",
+   "tip": "Add {\"type\": \"tool_search_tool_bm25_20251119\", \"name\": \"tool_search_tool_bm25\"} to tools and mark the rest with \"defer_loading\": True. Claude starts with just the search tool, finds the one it needs server-side and loads only that definition; the demo has 140 tools available and one in context.",
+   "source_type": "video",
+   "tags": [
+    "tool search tool",
+    "defer_loading",
+    "Messages API",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2128985229021065545",
+   "video_timestamp": "0:09",
+   "source_id": "x-2128985229021065545",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2129009022154297629",
+   "posted_at": "2026-12-05T00:24:40Z",
+   "author": "adocomplete",
+   "date": "2026-12-04",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Talk to Claude from your Apple Watch",
+   "tip": "Open Claude on the watch and tap New session, then speak; Claude answers out loud. Recents on the same screen lets you pick up a recent chat, and it can read your calendar.",
+   "source_type": "video",
+   "tags": [
+    "Apple Watch",
+    "voice",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129009022154297629",
+   "video_timestamp": "0:04",
+   "source_id": "x-2129009022154297629",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2129009022154297629-2",
+   "posted_at": "2026-12-05T00:24:40Z",
+   "author": "adocomplete",
+   "date": "2026-12-04",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Approve actions from your wrist",
+   "tip": "When Claude wants to act for you from the watch (the demo sends a message), it shows a Send a message prompt with Allow once, Always allow and Decline, plus Show details.",
+   "source_type": "video",
+   "tags": [
+    "Apple Watch",
+    "permissions",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129009022154297629",
+   "video_timestamp": "0:18",
+   "source_id": "x-2129009022154297629",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128938020690645469",
+   "posted_at": "2026-12-04T19:42:32Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-04",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Install a plugin straight from a git address",
+   "tip": "In terminal Claude Code 2.1.337, /plugin install accepts a git@, https:// or owner/repo address and installs and activates the plugin in one step, ready to use right away.",
+   "source_type": "video",
+   "tags": [
+    "/plugin install",
+    "2.1.337",
+    "git"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128938020690645469",
+   "video_timestamp": "0:15",
+   "source_id": "x-2128938020690645469",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128938034754126207",
+   "posted_at": "2026-12-04T19:42:35Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-04",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Send a running skill to the background, or keep it in the chat",
+   "tip": "In Desktop, cloud and Remote Control sessions a running skill now has Run in background, so it continues without blocking (not on third-party providers). Put background: false in a skill's frontmatter to keep it in the conversation.",
+   "source_type": "post",
+   "tags": [
+    "skills",
+    "background",
+    "frontmatter",
+    "2.1.337"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128938034754126207",
+   "source_id": "x-2128938020690645469",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128938034754126207-2",
+   "posted_at": "2026-12-04T19:42:35Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-04",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Check built_in in hooks to spot Claude Desktop's own MCP servers",
+   "tip": "Since 2.1.337 the MCP server details passed to hooks include built_in, which Claude Desktop sets on its own servers, some of which run commands or control the computer. A hook can use it to treat those servers differently.",
+   "source_type": "post",
+   "tags": [
+    "hooks",
+    "MCP",
+    "built_in",
+    "2.1.337"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2128938034754126207",
+   "source_id": "x-2128938020690645469",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "id": "x-2128977054557458540",
+   "posted_at": "2026-12-04T22:17:38Z",
+   "author": "dani_avila7",
+   "date": "2026-12-04",
+   "topic": "Prompting & context",
+   "subcategory": "CLAUDE.md & instructions",
+   "title": "Give Claude a sectioned profile in Settings > Your Claude",
+   "tip": "On claude.ai go to Settings, then Your Claude, and write instructions under Who I am, Current work, Tech stack, How to work with me, Avoid, Writing, and Files and projects. You can ask Claude to help write the sections from your profile; start a new conversation after saving.",
+   "source_type": "post",
+   "tags": [
+    "Your Claude",
+    "personal instructions",
+    "claude.ai"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2128977054557458540",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05",
+   "source_id": "x-2128977054557458540"
+  },
+  {
+   "id": "x-2128977054557458540-2",
+   "posted_at": "2026-12-04T22:17:38Z",
+   "author": "dani_avila7",
+   "date": "2026-12-04",
+   "topic": "Prompting & context",
+   "subcategory": "CLAUDE.md & instructions",
+   "title": "Add an update rule and a Last updated line so your profile doesn't go stale",
+   "tip": "Under How to work with me include: \"If 'Last updated' is more than 3 months old, or something I say contradicts this profile, tell me once at the start of the conversation so I can update it\". End the instructions with Last updated: YYYY-MM.",
+   "source_type": "post",
+   "tags": [
+    "Your Claude",
+    "personal instructions",
+    "update rule"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2128977054557458540",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05",
+   "source_id": "x-2128977054557458540"
+  },
+  {
+   "id": "x-2128988216674156939",
+   "posted_at": "2026-12-04T23:02:00Z",
+   "author": "dani_avila7",
+   "date": "2026-12-04",
+   "topic": "Prompting & context",
+   "subcategory": "Memory & dreaming",
+   "title": "Let Claude tidy its own memory",
+   "tip": "The Claude app now reviews memory in the background, merging duplicates and removing outdated versions, so you no longer need to clean up memory entries by hand.",
+   "source_type": "post",
+   "tags": [
+    "memory",
+    "claude.ai"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2128988216674156939",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05",
+   "source_id": "x-2128988216674156939"
+  },
+  {
+   "id": "x-2129032397710635369",
+   "posted_at": "2026-12-05T01:57:33Z",
+   "author": "dani_avila7",
+   "date": "2026-12-04",
+   "topic": "Verification & security",
+   "subcategory": "Security programs",
+   "title": "Check your traffic before enforcing TLS 1.3 after a post-quantum audit",
+   "tip": "After running the post-quantum-cryptography-check skill across projects, the gaps were in admin panels and APIs, not the main sites. Don't blindly enforce TLS 1.3: some MCP clients and payment webhooks may still rely on TLS 1.2, so check traffic first.",
+   "source_type": "post",
+   "tags": [
+    "post-quantum",
+    "TLS",
+    "MCP",
+    "skill"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2129032397710635369",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05",
+   "source_id": "x-2129032397710635369"
+  },
+  {
+   "id": "x-2128930123604959707",
+   "posted_at": "2026-12-04T19:11:09Z",
+   "author": "felixrieseberg",
+   "date": "2026-12-04",
+   "topic": "Prompting & context",
+   "subcategory": "Prompt patterns",
+   "title": "Use Claude as a thinking partner before it writes anything",
+   "tip": "Start with: \"I want to write about [topic], but I don't know exactly what I'm trying to say. Help me understand my own thoughts, beliefs, and opinions... challenge me the way a skeptical reader would. Make sure we pin down who the audience is... For now, don't write any prose for me. Here's what I'm thinking: [word salad]\". A dictated stream of consciousness is fine.",
+   "source_type": "post",
+   "tags": [
+    "writing",
+    "prompt",
+    "thought partner"
+   ],
+   "source_url": "https://x.com/felixrieseberg/status/2128930123604959707",
+   "related_urls": [
+    "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"
+   ],
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05",
+   "source_id": "x-2128930123604959707"
+  },
+  {
+   "id": "x-2128930123604959707-2",
+   "posted_at": "2026-12-04T19:11:09Z",
+   "author": "felixrieseberg",
+   "date": "2026-12-04",
+   "topic": "Prompting & context",
+   "subcategory": "Prompt patterns",
+   "title": "Ask for three or four structures before any prose",
+   "tip": "Prompt: \"Propose three to four structure options for this piece, each built on a different approach, like an inverted pyramid, a narrative, or problem and solution. For each one, give me a one-line outline per section and tell me what the reader should know or feel at the end of it. Don't write any prose yet.\"",
+   "source_type": "post",
+   "tags": [
+    "writing",
+    "outline",
+    "prompt"
+   ],
+   "source_url": "https://x.com/felixrieseberg/status/2128930123604959707",
+   "related_urls": [
+    "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"
+   ],
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05",
+   "source_id": "x-2128930123604959707"
+  },
+  {
+   "id": "x-2128930123604959707-3",
+   "posted_at": "2026-12-04T19:11:09Z",
+   "author": "felixrieseberg",
+   "date": "2026-12-04",
+   "topic": "Prompting & context",
+   "subcategory": "Prompt patterns",
+   "title": "Have a fresh session edit your draft as a first reader",
+   "tip": "Write the throwaway draft yourself, then give it to a new session that didn't help write it and ask it to read like a first reader: Where did you get lost? What do you think I'm claiming? Which paragraph would you skip? Where is the grammar odd, metaphors overused, or the flow bad? Have it flag every hedge and every \"very\".",
+   "source_type": "post",
+   "tags": [
+    "writing",
+    "editing",
+    "fresh session"
+   ],
+   "source_url": "https://x.com/felixrieseberg/status/2128930123604959707",
+   "related_urls": [
+    "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"
+   ],
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05",
+   "source_id": "x-2128930123604959707"
+  },
+  {
+   "id": "x-2128930123604959707-4",
+   "posted_at": "2026-12-04T19:11:09Z",
+   "author": "felixrieseberg",
+   "date": "2026-12-04",
+   "topic": "Prompting & context",
+   "subcategory": "Prompt patterns",
+   "title": "Ask for five better variations of a weak passage",
+   "tip": "When a sentence or paragraph doesn't flow, ask \"I don't like the flow here, can you give me five variations that are better?\" and pick or blend, rather than having Claude rewrite the whole piece.",
+   "source_type": "post",
+   "tags": [
+    "writing",
+    "variations",
+    "prompt"
+   ],
+   "source_url": "https://x.com/felixrieseberg/status/2128930123604959707",
+   "related_urls": [
+    "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"
+   ],
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05",
+   "source_id": "x-2128930123604959707"
   }
  ],
  "sources": [
@@ -6081,6 +6681,119 @@
    "date": "2026-12-03",
    "added_at": "2026-12-04T04:54:06-07:00",
    "edition": "2026-12-04"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code desktop app: recent improvements",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 20,
+   "summary": "Five short screen recordings in the thread (all watched): Instructions Draft for me, Memory edit and settings.json editor (20 s); /goal card, steering a subagent and a Needs your input question (17 s); Changes pane image compare and side chat (16 s); shortcut remapping and browser mini view (20 s); a No folder session and a cloud session with No repository (18 s). Timestamps are per clip.",
+   "id": "x-2128934718662172914",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+   "date": "2026-12-04",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 4: Prompt hooks",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched): settings.json with a type: prompt PreToolUse hook (0:04), the tool call, small model, verdict, Claude-again flow (0:10), and a blocked DROP TABLE rerouted to a scratch database (0:14).",
+   "id": "x-2128928382641750119",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2128928382641750119",
+   "date": "2026-12-04",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 4: Tool search tool",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched): Claude starts with one tool and searches 140 deferred definitions server-side (0:04), the two changes to the tools array in Python (0:09), and 140 tools available with one loaded (0:15).",
+   "id": "x-2128985229021065545",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2128985229021065545",
+   "date": "2026-12-04",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 4: Claude for Apple Watch",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 25,
+   "summary": "25-second animated clip (watched): New session and Recents on the watch (0:04), a spoken question answered out loud (0:08), and a Send a message approval with Allow once (0:18).",
+   "id": "x-2129009022154297629",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2129009022154297629",
+   "date": "2026-12-04",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code 2.1.337 release highlights (unofficial changelog)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 42,
+   "summary": "42-second animated release card (watched): highlights for /plugin install from a git address (0:15), skills in the background (0:21) and artifact-publish visibility (0:27). Details in the thread.",
+   "id": "x-2128938020690645469",
+   "author": "ClaudeCodeLog",
+   "url": "https://x.com/ClaudeCodeLog/status/2128938020690645469",
+   "date": "2026-12-04",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "type": "post",
+   "title": "Sectioned personal instructions in Your Claude",
+   "id": "x-2128977054557458540",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2128977054557458540",
+   "date": "2026-12-04",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "type": "post",
+   "title": "Claude reviews memory in the background",
+   "id": "x-2128988216674156939",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2128988216674156939",
+   "date": "2026-12-04",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "type": "post",
+   "title": "post-quantum-cryptography-check: results and a TLS 1.3 caution",
+   "id": "x-2129032397710635369",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2129032397710635369",
+   "date": "2026-12-04",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
+  },
+  {
+   "type": "post",
+   "title": "The slop machine is a great editor (writing with Claude)",
+   "related_urls": [
+    "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"
+   ],
+   "id": "x-2128930123604959707",
+   "author": "felixrieseberg",
+   "url": "https://x.com/felixrieseberg/status/2128930123604959707",
+   "date": "2026-12-04",
+   "added_at": "2026-12-05T04:57:42-07:00",
+   "edition": "2026-12-05"
   }
  ],
  "schema_version": 2
