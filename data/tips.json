@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-05T04:52:00-07:00",
+ "last_run": "2026-12-06T04:52:38-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -174,6 +174,14 @@
    "window": "2026-12-04/2026-12-05",
    "tips_added": 28,
    "sources_added": 9,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06",
+   "window": "2026-12-05/2026-12-06",
+   "tips_added": 10,
+   "sources_added": 5,
    "source_summaries_updated": 0
   }
  ],
@@ -5563,6 +5571,218 @@
    "added_at": "2026-12-05T04:57:42-07:00",
    "edition": "2026-12-05",
    "source_id": "x-2128930123604959707"
+  },
+  {
+   "id": "x-2129305153534849089",
+   "posted_at": "2026-12-05T20:01:23Z",
+   "author": "adocomplete",
+   "date": "2026-12-05",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Ask Claude Code to build a mod for its own interface",
+   "tip": "Describe the change you want in plain words. The demo types \"make a mod that counts the sleeps until Christmas above the prompt\"; Claude uses its plugin-authoring skill and writes snow-day/hooks/register.js. Mods can draw a band above your prompt, open a pane, restyle the spinner or hold a tool call.",
+   "source_type": "video",
+   "tags": [
+    "mods",
+    "plugin-authoring",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129305153534849089",
+   "video_timestamp": "0:04",
+   "source_id": "x-2129305153534849089",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129305153534849089-2",
+   "posted_at": "2026-12-05T20:01:23Z",
+   "author": "adocomplete",
+   "date": "2026-12-05",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Turn on hot reloading so a mod loads in the session you're in",
+   "tip": "When Claude asks \"Enable hot reloading for this session?\", choose Turn them on. When the turn ends the mod loads (\"snow-day loaded\") and reloads whenever Claude edits it, without restarting the session.",
+   "source_type": "video",
+   "tags": [
+    "mods",
+    "hot reload",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129305153534849089",
+   "video_timestamp": "0:07",
+   "source_id": "x-2129305153534849089",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129305153534849089-3",
+   "posted_at": "2026-12-05T20:01:23Z",
+   "author": "adocomplete",
+   "date": "2026-12-05",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Read the mod: a register(on) hook on ui.render",
+   "tip": "The generated hooks/register.js is a few lines: export function register(on) { on('ui.render', { component: 'AbovePrompt' }, async ($, e) => { const { Text } = $.ui.resolve(e); ... return Text({ children: [...] }) }) }. Check the file Claude writes before you keep it.",
+   "source_type": "video",
+   "tags": [
+    "mods",
+    "ui.render",
+    "AbovePrompt"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129305153534849089",
+   "video_timestamp": "0:09",
+   "source_id": "x-2129305153534849089",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129364658486489421",
+   "posted_at": "2026-12-05T23:57:50Z",
+   "author": "adocomplete",
+   "date": "2026-12-05",
+   "topic": "Claude API & platform",
+   "subcategory": "Vision & structured outputs",
+   "title": "Get pixel bounding boxes back as structured output",
+   "tip": "Define a schema (the demo: class Found(BaseModel): ornaments: list[list[int]]), call client.messages.parse(model=\"claude-opus-5-5\", max_tokens=2048, output_format=Found, ...) with the image and the text \"Box every ornament as [x1, y1, x2, y2] in pixels.\" The parsed output is a list of pixel boxes.",
+   "source_type": "video",
+   "tags": [
+    "vision",
+    "bounding boxes",
+    "messages.parse",
+    "structured outputs",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129364658486489421",
+   "video_timestamp": "0:04",
+   "source_id": "x-2129364658486489421",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129364658486489421-2",
+   "posted_at": "2026-12-05T23:57:50Z",
+   "author": "adocomplete",
+   "date": "2026-12-05",
+   "topic": "Claude API & platform",
+   "subcategory": "Vision & structured outputs",
+   "title": "Make an oversized image fail instead of being silently resized",
+   "tip": "So the pixel coordinates match your original image, add \"transformations\": {\"oversized_image\": \"error\"} to the image content block (next to type and source). A too-large image then returns an error rather than being resized behind your back.",
+   "source_type": "video",
+   "tags": [
+    "vision",
+    "image resize",
+    "transformations",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129364658486489421",
+   "video_timestamp": "0:09",
+   "source_id": "x-2129364658486489421",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129365260142551501",
+   "posted_at": "2026-12-06T00:00:14Z",
+   "author": "adocomplete",
+   "date": "2026-12-05",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Ask for an artifact with Claude inside it",
+   "tip": "Ask for a game, tutor or coach where Claude responds to what's typed (the demo: \"Make a text adventure in a snowed-in mountain pass. Claude narrates and reacts to anything I type\"). The artifact calls Claude itself, so you don't need an API key or hosting.",
+   "source_type": "video",
+   "tags": [
+    "artifacts",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129365260142551501",
+   "video_timestamp": "0:04",
+   "source_id": "x-2129365260142551501",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129365260142551501-2",
+   "posted_at": "2026-12-06T00:00:14Z",
+   "author": "adocomplete",
+   "date": "2026-12-05",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Approve the artifact's use of Claude",
+   "tip": "Before the artifact can call Claude it asks \"Let this artifact use Claude?\" with Allow and Don't allow. After you allow it, each reply in the page is generated on the fly, and the demo game updates its inventory from the answers.",
+   "source_type": "video",
+   "tags": [
+    "artifacts",
+    "permissions",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129365260142551501",
+   "video_timestamp": "0:08",
+   "source_id": "x-2129365260142551501",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129256218438803563",
+   "posted_at": "2026-12-05T16:46:56Z",
+   "author": "dani_avila7",
+   "date": "2026-12-05",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Run /auto-mode-setup to teach auto mode about your environment",
+   "tip": "Run /auto-mode-setup in Claude Code. It reads the project and your recent Claude sessions, finds trusted services, repositories and infrastructure, and proposes custom security rules that you review before they're applied. If you already have entries, pick Add to them (keeps them) or Start fresh (replaces the environment section).",
+   "source_type": "video",
+   "tags": [
+    "auto mode",
+    "/auto-mode-setup",
+    "permissions"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2129256218438803563",
+   "video_timestamp": "0:00",
+   "source_id": "x-2129256218438803563",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129256218438803563-2",
+   "posted_at": "2026-12-05T16:46:56Z",
+   "author": "dani_avila7",
+   "date": "2026-12-05",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Choose what /auto-mode-setup scans",
+   "tip": "On the \"Teach auto mode about your environment?\" screen, use left/right to set How you use Claude here (Open source, Hobby, Mixed) and Space to toggle Also scan shell history and Also scan your other repos, then Continue. The scan runs in the background while you keep working.",
+   "source_type": "video",
+   "tags": [
+    "auto mode",
+    "/auto-mode-setup"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2129256218438803563",
+   "video_timestamp": "0:07",
+   "source_id": "x-2129256218438803563",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129354682984452218",
+   "posted_at": "2026-12-05T23:18:12Z",
+   "author": "dani_avila7",
+   "date": "2026-12-05",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Browse and install aitmpl components inside Claude Code with a /gallery mod",
+   "tip": "dani_avila7's Component Gallery mod adds /gallery [rising | week | type | stop], which opens an aitmpl gallery pane beside the transcript with tabs (Rising, This week, Skills, Agents, Commands, MCPs, Hooks, Settings, Mods, Loops). Open a card and click Install here to install it into the project; /gallery stop closes it. It's built on 2.1.337's image cards, scrollable tabbed containers, progress bars and spinners.",
+   "source_type": "video",
+   "tags": [
+    "mods",
+    "aitmpl",
+    "/gallery",
+    "2.1.337"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2129354682984452218",
+   "video_timestamp": "0:01",
+   "source_id": "x-2129354682984452218",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
   }
  ],
  "sources": [
@@ -6794,6 +7014,79 @@
    "date": "2026-12-04",
    "added_at": "2026-12-05T04:57:42-07:00",
    "edition": "2026-12-05"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 5: Claude Code mods",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second clip (watched): a plain-English request for a mod (0:04), the hot-reload prompt (0:07), the generated hooks/register.js (0:09), and the mod rendering above the prompt (0:14).",
+   "id": "x-2129305153534849089",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2129305153534849089",
+   "date": "2026-12-05",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 5: Bounding boxes",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 23,
+   "summary": "23-second clip (watched): messages.parse with a pixel-box schema (0:04), the oversized_image error transformation (0:09), and a tree-judge page listing each ornament's box (0:14).",
+   "id": "x-2129364658486489421",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2129364658486489421",
+   "date": "2026-12-05",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 5: Artifacts that call Claude",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched): asking for a text adventure with Claude inside (0:04), the Let this artifact use Claude? prompt (0:08), and the game replying to typed moves (0:12).",
+   "id": "x-2129365260142551501",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2129365260142551501",
+   "date": "2026-12-05",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "type": "video",
+   "title": "/auto-mode-setup in Claude Code",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 19,
+   "summary": "19-second screen recording (watched): running /auto-mode-setup, choosing Add to them, setting the scan options, and the background scan starting.",
+   "id": "x-2129256218438803563",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2129256218438803563",
+   "date": "2026-12-05",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
+  },
+  {
+   "type": "video",
+   "title": "Component Gallery mod for Claude Code (aitmpl)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 24,
+   "summary": "24-second screen recording (watched): /gallery opens the aitmpl pane, tabs filter components, and Install here installs frontend-design into the project.",
+   "related_urls": [
+    "https://aitmpl.com"
+   ],
+   "id": "x-2129354682984452218",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2129354682984452218",
+   "date": "2026-12-05",
+   "added_at": "2026-12-06T04:54:29-07:00",
+   "edition": "2026-12-06"
   }
  ],
  "schema_version": 2

@@ -228,6 +228,14 @@
   {
    "name": "Infrastructure as code",
    "keywords": []
+  },
+  {
+   "name": "Vision & structured outputs",
+   "keywords": [
+    "bounding box",
+    "vision",
+    "image"
+   ]
   }
  ],
  "Verification & security": [
