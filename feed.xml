@@ -5,8 +5,47 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-06T04:52:38-07:00</updated>
+  <updated>2026-12-07T04:55:17-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude API &amp; platform › Tool use: Advent of Claude Day 6: Computer use toolset</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2129702102318629257"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2129702102318629257"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2129702102318629257</id>
+    <published>2026-12-06T22:18:43Z</published>
+    <updated>2026-12-07T04:56:44-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>23-second animated clip (watched): one tools entry returns a batch of actions (0:04), the code plays them on a sandboxed desktop (0:09), and a failed step stops the rest of the batch so Claude replans (0:15).
+• 0:04 Turn on computer use with one entry in the tools array: Computer use no longer needs a beta header: the demo adds {&quot;type&quot;: &quot;computer_toolset_20260801&quot;} to tools in client.messages.create (model &quot;claude-opus-5-5&quot;), sends the task plus a first screenshot, and one response comes back with several tool_use blocks (left_click [640, 212], type &quot;Comet&quot;, key &quot;Return&quot;, screenshot). Claude has 17 desktop actions, which lets you script old software that has no API.
+• 0:15 Play the batched actions in a sandbox and stop at the first failure: Your code runs the returned actions in order on a sandboxed desktop. If one fails (the demo&#x27;s click hits &quot;error: dialog open&quot;), don&#x27;t run the rest of the batch; the remaining actions show as Not executed and Claude replans from there. (Source: https://x.com/adocomplete/status/2129702102318629257)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Desktop apps &amp; artifacts: Advent of Claude Day 6: Interactive visuals</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2129687809091121614"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2129687809091121614"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2129687809091121614</id>
+    <published>2026-12-06T21:21:56Z</published>
+    <updated>2026-12-07T04:56:44-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>21-second animated clip (watched): a snowflake question turns into a widget with sliders (0:04), a follow-up updates it (0:09), and Save as artifact keeps it (0:14).
+• 0:04 Ask a question that deserves a picture and Claude draws it in the reply: When a visual explains it better, Claude builds a diagram, chart or small interactive visual right in the reply, with sliders and buttons that work. The demo asks &quot;Why do snowflakes get fancy at some temperatures and plain at others? Let me play with it&quot; and gets a widget with Temperature and Humidity sliders; a follow-up question (&quot;What happens at -15 with lots of moisture?&quot;) updates the same visual.
+• 0:14 Keep a visual you like: copy, download or save it as an artifact: Open the visual&#x27;s Keep this visual menu and choose Copy as image, Download, or Save as artifact. A saved one goes to the Artifacts tab, with an Open button. (Source: https://x.com/adocomplete/status/2129687809091121614)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Commands &amp; settings: Advent of Claude Day 6: /goal</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2129653465832165764"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2129653465832165764"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2129653465832165764</id>
+    <published>2026-12-06T19:05:27Z</published>
+    <updated>2026-12-07T04:56:44-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-07"/>
+    <summary>24-second animated clip (watched): /goal with a game-engine prompt (0:04), the checker answering not yet while tests climb from 554 to 762 passing (0:09), and the runnable Sleigh Dash game it produced (0:14).
+• 0:02 Use /goal to keep Claude Code working until a condition is true: Type /goal followed by the end state you want, instead of typing &quot;keep going&quot; after each turn. Claude keeps working, and after every turn a second, smaller model checks the condition and answers not yet, met, or impossible.
+• 0:04 Name a finish line Claude can prove: Pick a goal that can be checked. In the demo, &quot;/goal build a modern game engine in Rust comparable to Unity or Unreal&quot; runs cargo test --workspace each turn; the checker keeps answering not yet (&quot;a foundation, not yet a peer of Unity or Unreal&quot;) while the test count grows, so Claude keeps building, and you can leave it running. (Source: https://x.com/adocomplete/status/2129653465832165764)</summary>
+  </entry>
   <entry>
     <title>Claude apps › Desktop apps &amp; artifacts: Advent of Claude Day 5: Artifacts that call Claude</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2129365260142551501"/>
@@ -745,48 +784,5 @@
 • 2:30 Run a large agent swarm on a minimal harness: a git repo and a shared database: For the Fermat&#x27;s Last Theorem formalization, a 1,000-agent run used a minimal harness with no human steering: just a git repository for the work and a shared database for coordination. The lead agent created its own tables to run 999 helpers: Announce (global orders), Assign (who owns what), Notes (blockers and findings), Subtasks (shared to-do list) and Landed (verified, committed work).
 • 12:50 Add an offline &quot;dreaming&quot; pass between sessions: Agents write memory myopically during a session. Between sessions, run Claude offline over the transcripts (a searchable event log) and its memory notes to compile them into structured memory representations such as wikis, then inject that memory into every new session.
 • 13:56 Use dreaming to fix bad memories and fill wiki gaps: Have the dreaming pass review raw memory for false assumptions that made earlier sessions fail or loop, and rewrite those notes so the next session avoids the trap. A wiki plus a search tool beat a search tool alone, and a second pass that looks for missing entries and links fills gaps in the wiki. (Source: https://www.youtube.com/watch?v=wrfbI5eyLAI)</summary>
-  </entry>
-  <entry>
-    <title>Verification &amp; security › Verification: Migrating the Messages API to Rust with verification loops for Claude agents</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2125627317263466739"/>
-    <link rel="related" href="https://x.com/AnthropicAI/status/2125627317263466739"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2125627317263466739</id>
-    <published>2026-11-25T16:26:59Z</published>
-    <updated>2026-11-26T05:00:31-07:00</updated>
-    <author><name>@AnthropicAI</name></author>
-    <category term="edition-2026-11-26"/>
-    <summary>• When tests can&#x27;t define correct, use the old system as the oracle: For a migration Claude writes, a passing test suite isn&#x27;t enough: Anthropic&#x27;s Rust port passed about 98% of tests while only about a quarter of production inputs matched. Shadow real traffic through old and new code and compare. Because Claude&#x27;s replies are nondeterministic, run the model once and replay that output to the new version, then compare every step before and after the model call.
-• Audit tests that Claude ported along with the code: If Claude changes tests together with the code, a pass can mean the test was weakened. Auditing the ported tests in the Messages API migration turned up more than 100 weakened assertions, so review test diffs separately.
-• Give each diff a checkpoint and fingerprint an agent can act on: Make the verifier&#x27;s signal precise: compare results step by step (accept/reject, settings, prompt pieces) so the first step that differs shows where to look, and record a fingerprint (where the difference starts and the length difference) so one bug&#x27;s records group together. Hand that small record to an agent to fix. Have a script group records every 10 to 30 minutes and alert a coordinating Claude agent only on a new kind, which assigns a worker agent and a Slack thread to it.
-• Fast inner loop in a sandbox, slower outer loop on real traffic: Give each agent a cloud sandbox with both codebases and local checks that take under a second (build the prompt both ways without calling the model; run outputs through a fake model). The agent writes a request that should reproduce the fingerprint, edits until both versions match, and adds a test that fails on the old code. Only after PR review does a fix go to the outer loop, where shadowed traffic shows whether the fingerprint is gone.
-• Keep human review at the seam: verifiers reward the cheapest match: A verifier can tell an agent whether outputs matched, not whether the fix is good. In the migration an agent copied a tool description into files to make prompts match instead of calling the real service; an engineer rejected it as throwaway code. Put engineers on reviewing proposed fixes and judging bug-vs-intended differences, not on every guess.
-• Turn review corrections into memory, CLAUDE.md rules and checks: So engineers never make the same correction twice, have agents save rejected approaches and the right fix as memory notes that later agents check. Have an agent group recurring review comments (about 60 in the migration) into proposed rules, which an engineer edits and approves for CLAUDE.md. Encode lasting lessons as tests, lints and merge checks. (Source: https://x.com/AnthropicAI/status/2125627317263466739)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Managed Agents: Claude Managed Agents cookbook (7 modules)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2125609655493615757"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2125609655493615757"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2125609655493615757</id>
-    <published>2026-11-25T15:16:48Z</published>
-    <updated>2026-11-26T05:00:31-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-26"/>
-    <summary>• Learn Claude Managed Agents with a 7-module cookbook: Watch the ClaudeDevs conversation on how Claude Managed Agents works, then clone davila7/claude-managed-agents-cookbook and go through its 7 modules, from running a simple session to building Dynamic Workflows, before using CMA in your own projects. (Source: https://x.com/dani_avila7/status/2125609655493615757)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Releases &amp; changelog: Claude Code 2.1.332 release highlights (unofficial changelog)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2125406441796206946"/>
-    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2125406441796206946"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2125406441796206946</id>
-    <published>2026-11-25T01:49:18Z</published>
-    <updated>2026-11-25T04:52:54-07:00</updated>
-    <author><name>@ClaudeCodeLog</name></author>
-    <category term="edition-2026-11-25"/>
-    <summary>36-second animated release card (watched): 2.1.332 with 150 CLI changes and 1 prompt change; highlights: confirmation by default for risky or destructive actions, and MCP-hosted skills (beta) shown as server:skill in the / menu. Details in the thread.
-• New PreSkillShellCommand hook can block a skill&#x27;s inline shell: 2.1.332 adds a PreSkillShellCommand hook event that can refuse a skill or command&#x27;s inline shell commands as it loads. On 2.1.331 and older, a settings file that names this hook opens a dialog at start.
-• /permissions now rejects rules that would be skipped: In 2.1.332, /permissions refuses a rule that would be ignored at the next start, such as rm -rf with no tool name, and shows why, so check your rules include the tool name.
-• Self-hosted runners: OAuth tokens can now start with oat02-: On self-hosted runners, CLAUDE_CODE_OAUTH_TOKEN&#x27;s prefix can now end in oat02- as well as oat01-. Update proxy rules and log scrubbers that match oat01-, and mask the whole value.
-• 0:15 2.1.332 asks before risky or destructive actions again: Claude Code 2.1.332 (150 CLI changes, 1 system prompt change) defaults to confirmation for risky or destructive actions. The new &quot;execute with care&quot; prompt rule has Claude judge reversibility and blast radius: local, reversible steps go ahead, while destructive, hard-to-undo, shared-state or third-party upload actions get a confirmation request (with extra git status/stash checks). This reverses the 2.1.331 change.
-• 0:21 Skills served by MCP servers show up as server:skill: From 2.1.332, skills hosted on MCP servers (beta) appear in the / menu as server:skill; your other skills keep their names. (Source: https://x.com/ClaudeCodeLog/status/2125406441796206946)</summary>
   </entry>
 </feed>

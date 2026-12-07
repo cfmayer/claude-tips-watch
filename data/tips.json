@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-06T04:52:38-07:00",
+ "last_run": "2026-12-07T04:55:17-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -182,6 +182,14 @@
    "window": "2026-12-05/2026-12-06",
    "tips_added": 10,
    "sources_added": 5,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-07T04:56:44-07:00",
+   "edition": "2026-12-07",
+   "window": "2026-12-06/2026-12-07",
+   "tips_added": 6,
+   "sources_added": 3,
    "source_summaries_updated": 0
   }
  ],
@@ -5783,6 +5791,134 @@
    "source_id": "x-2129354682984452218",
    "added_at": "2026-12-06T04:54:29-07:00",
    "edition": "2026-12-06"
+  },
+  {
+   "id": "x-2129653465832165764",
+   "posted_at": "2026-12-06T19:05:27Z",
+   "author": "adocomplete",
+   "date": "2026-12-06",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Use /goal to keep Claude Code working until a condition is true",
+   "tip": "Type /goal followed by the end state you want, instead of typing \"keep going\" after each turn. Claude keeps working, and after every turn a second, smaller model checks the condition and answers not yet, met, or impossible.",
+   "source_type": "video",
+   "tags": [
+    "/goal",
+    "long-running",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129653465832165764",
+   "video_timestamp": "0:02",
+   "source_id": "x-2129653465832165764",
+   "added_at": "2026-12-07T04:56:44-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129653465832165764-2",
+   "posted_at": "2026-12-06T19:05:27Z",
+   "author": "adocomplete",
+   "date": "2026-12-06",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Name a finish line Claude can prove",
+   "tip": "Pick a goal that can be checked. In the demo, \"/goal build a modern game engine in Rust comparable to Unity or Unreal\" runs cargo test --workspace each turn; the checker keeps answering not yet (\"a foundation, not yet a peer of Unity or Unreal\") while the test count grows, so Claude keeps building, and you can leave it running.",
+   "source_type": "video",
+   "tags": [
+    "/goal",
+    "checker",
+    "tests",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129653465832165764",
+   "video_timestamp": "0:04",
+   "source_id": "x-2129653465832165764",
+   "added_at": "2026-12-07T04:56:44-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129687809091121614",
+   "posted_at": "2026-12-06T21:21:56Z",
+   "author": "adocomplete",
+   "date": "2026-12-06",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Ask a question that deserves a picture and Claude draws it in the reply",
+   "tip": "When a visual explains it better, Claude builds a diagram, chart or small interactive visual right in the reply, with sliders and buttons that work. The demo asks \"Why do snowflakes get fancy at some temperatures and plain at others? Let me play with it\" and gets a widget with Temperature and Humidity sliders; a follow-up question (\"What happens at -15 with lots of moisture?\") updates the same visual.",
+   "source_type": "video",
+   "tags": [
+    "interactive visuals",
+    "charts",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129687809091121614",
+   "video_timestamp": "0:04",
+   "source_id": "x-2129687809091121614",
+   "added_at": "2026-12-07T04:56:44-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129687809091121614-2",
+   "posted_at": "2026-12-06T21:21:56Z",
+   "author": "adocomplete",
+   "date": "2026-12-06",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Keep a visual you like: copy, download or save it as an artifact",
+   "tip": "Open the visual's Keep this visual menu and choose Copy as image, Download, or Save as artifact. A saved one goes to the Artifacts tab, with an Open button.",
+   "source_type": "video",
+   "tags": [
+    "interactive visuals",
+    "artifacts",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129687809091121614",
+   "video_timestamp": "0:14",
+   "source_id": "x-2129687809091121614",
+   "added_at": "2026-12-07T04:56:44-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129702102318629257",
+   "posted_at": "2026-12-06T22:18:43Z",
+   "author": "adocomplete",
+   "date": "2026-12-06",
+   "topic": "Claude API & platform",
+   "subcategory": "Tool use",
+   "title": "Turn on computer use with one entry in the tools array",
+   "tip": "Computer use no longer needs a beta header: the demo adds {\"type\": \"computer_toolset_20260801\"} to tools in client.messages.create (model \"claude-opus-5-5\"), sends the task plus a first screenshot, and one response comes back with several tool_use blocks (left_click [640, 212], type \"Comet\", key \"Return\", screenshot). Claude has 17 desktop actions, which lets you script old software that has no API.",
+   "source_type": "video",
+   "tags": [
+    "computer use",
+    "tools",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129702102318629257",
+   "video_timestamp": "0:04",
+   "source_id": "x-2129702102318629257",
+   "added_at": "2026-12-07T04:56:44-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2129702102318629257-2",
+   "posted_at": "2026-12-06T22:18:43Z",
+   "author": "adocomplete",
+   "date": "2026-12-06",
+   "topic": "Claude API & platform",
+   "subcategory": "Tool use",
+   "title": "Play the batched actions in a sandbox and stop at the first failure",
+   "tip": "Your code runs the returned actions in order on a sandboxed desktop. If one fails (the demo's click hits \"error: dialog open\"), don't run the rest of the batch; the remaining actions show as Not executed and Claude replans from there.",
+   "source_type": "video",
+   "tags": [
+    "computer use",
+    "sandbox",
+    "error handling",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129702102318629257",
+   "video_timestamp": "0:15",
+   "source_id": "x-2129702102318629257",
+   "added_at": "2026-12-07T04:56:44-07:00",
+   "edition": "2026-12-07"
   }
  ],
  "sources": [
@@ -7087,6 +7223,48 @@
    "date": "2026-12-05",
    "added_at": "2026-12-06T04:54:29-07:00",
    "edition": "2026-12-06"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 6: /goal",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 24,
+   "summary": "24-second animated clip (watched): /goal with a game-engine prompt (0:04), the checker answering not yet while tests climb from 554 to 762 passing (0:09), and the runnable Sleigh Dash game it produced (0:14).",
+   "id": "x-2129653465832165764",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2129653465832165764",
+   "date": "2026-12-06",
+   "added_at": "2026-12-07T04:56:44-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 6: Interactive visuals",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched): a snowflake question turns into a widget with sliders (0:04), a follow-up updates it (0:09), and Save as artifact keeps it (0:14).",
+   "id": "x-2129687809091121614",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2129687809091121614",
+   "date": "2026-12-06",
+   "added_at": "2026-12-07T04:56:44-07:00",
+   "edition": "2026-12-07"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 6: Computer use toolset",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 23,
+   "summary": "23-second animated clip (watched): one tools entry returns a batch of actions (0:04), the code plays them on a sandboxed desktop (0:09), and a failed step stops the rest of the batch so Claude replans (0:15).",
+   "id": "x-2129702102318629257",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2129702102318629257",
+   "date": "2026-12-06",
+   "added_at": "2026-12-07T04:56:44-07:00",
+   "edition": "2026-12-07"
   }
  ],
  "schema_version": 2
