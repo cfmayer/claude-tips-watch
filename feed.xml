@@ -5,8 +5,72 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-07T04:55:17-07:00</updated>
+  <updated>2026-12-08T11:54:57.664000+00:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude Code › Remote &amp; mobile access: Turn on Rex&#x27;s agent integration and session naming for Claude Code</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2130104174029193491"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2130104174029193491"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2130104174029193491</id>
+    <published>2026-12-08T00:56:25Z</published>
+    <updated>2026-12-08T04:56:59-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-08"/>
+    <summary>• Turn on Rex&#x27;s agent integration and session naming for Claude Code: In Rex, open Settings &gt; Integrations and enable &quot;Integrate with available agents&quot; (installs a Rex skill and session hooks, so Claude Code can open tabs, split panes, run commands and read output from other terminals) and &quot;Let agents name sessions&quot; (agents rename sessions after the task). It helps keep parallel agent sessions organized. Start a new session after enabling them. (Source: https://x.com/dani_avila7/status/2130104174029193491)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Chat &amp; permissions: Give Claude Tag read-only access to a GitHub repo</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2130102443472273737"/>
+    <link rel="related" href="https://x.com/noahzweben/status/2130102443472273737"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2130102443472273737</id>
+    <published>2026-12-08T00:49:32Z</published>
+    <updated>2026-12-08T04:56:59-07:00</updated>
+    <author><name>@noahzweben</name></author>
+    <category term="edition-2026-12-08"/>
+    <summary>• Give Claude Tag read-only access to a GitHub repo: For support or sales channels that should ask questions about the codebase without opening PRs, set the repository to Read-only. An Owner or Claude Tag admin does it in Organization settings &gt; Claude Tag, under Claude&#x27;s access: in a bundle, pick Read-only in the menu beside the repository (or from the row&#x27;s ⋮ menu). Claude can then clone the repo and read its issues and PRs, but can&#x27;t push, open PRs or comment.
+• Check that no other grant makes the repo writable: Read-only applies only where no other grant gives Claude write access. A repository granted Read and write elsewhere, or covered by &quot;Every repository in&quot; (always Read and write), stays writable in that channel. Open the channel&#x27;s page under Claude&#x27;s access &gt; Channels to see which level applies. The level doesn&#x27;t apply in one-to-one DMs from members with their own connected Claude account. (Source: https://x.com/noahzweben/status/2130102443472273737)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Caching &amp; cost: Advent of Claude Day 7: Task budgets</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2130100934697271528"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2130100934697271528"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2130100934697271528</id>
+    <published>2026-12-08T00:43:32Z</published>
+    <updated>2026-12-08T04:56:59-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-08"/>
+    <summary>21-second animated clip (watched; code frame checked): max_tokens-only truncation vs. a task budget (0:04), the output_config task_budget code (0:09), and the budget countdown from 100k to 81k across tool calls (0:14).
+• 0:04 Give long jobs a task budget, not just max_tokens: With max_tokens alone, a long job can be cut off mid-sentence and come back truncated. A task budget tells Claude how much it has for the whole job, thinking and tools included, so it reads what matters, notices the countdown and finishes with its findings.
+• 0:09 Set the budget with one field in output_config: The demo calls client.beta.messages.stream with model &quot;claude-opus-5-5&quot;, max_tokens=128000, output_config={&quot;effort&quot;: &quot;high&quot;, &quot;task_budget&quot;: {&quot;type&quot;: &quot;tokens&quot;, &quot;total&quot;: 100000}} and betas=[&quot;task-budgets-2026-03-13&quot;].
+• 0:14 Let Claude pace tool calls against the countdown: Only Claude sees the remaining budget. In the demo it chains think + bash, grep and a report while the budget drops from 100k to 81k, and it finishes with room to spare. (Source: https://x.com/adocomplete/status/2130100934697271528)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Mobile &amp; Apple Watch: Advent of Claude Day 7: Claude Duet</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2130042118613967068"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2130042118613967068"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2130042118613967068</id>
+    <published>2026-12-07T20:49:50Z</published>
+    <updated>2026-12-08T04:56:59-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-08"/>
+    <summary>21-second animated clip (watched): a morning brief on the phone (0:04), a spoken reply that triggers a cloud-browser check (0:08), and the Send / Not now approval before Gmail sends (0:14).
+• 0:04 Let Claude Duet text you first: Claude Duet messages you instead of waiting to be opened: a short brief each morning, drafts for the things that need you, and an update when a job is done. The demo&#x27;s brief reads &quot;3 things in progress, 1 needs you&quot; and already has emails drafted.
+• 0:08 Answer Duet the way you&#x27;d answer a person: Reply by voice or text in plain words. In the demo, &quot;Offer them free engraving, and check if anyone has sleds sooner&quot; sends Claude to a cloud browser to check 3 workshops, and it updates the drafts with what it found.
+• 0:14 Nothing goes out until you tap Send: Duet is designed to ask before it sends, pays, signs or deletes. Drafts wait behind a Send / Not now prompt; after Send the demo shows &quot;Gmail 2 emails sent&quot; and Claude says it will tell you when they reply. (Source: https://x.com/adocomplete/status/2130042118613967068)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Model choice &amp; cost: Advent of Claude Day 7: Advisor</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2129993308147777780"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2129993308147777780"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2129993308147777780</id>
+    <published>2026-12-07T17:35:52Z</published>
+    <updated>2026-12-08T04:56:59-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-08"/>
+    <summary>22-second animated clip (watched; terminal frames checked): claude --model sonnet --advisor opus (0:04), the advisor turning a dual-write plan into drain-then-switch (0:09), and the edit plus passing tests (0:14).
+• 0:04 Run a fast model with a stronger advisor: claude --model sonnet --advisor opus: Start Claude Code with --advisor to pair a quick model doing the work with a stronger one that steps in only when it matters. The terminal confirms &quot;Advisor Tool (experimental) is on&quot;.
+• 0:09 The advisor reviews the plan before any edits; press ctrl+o to read what it saw: Before committing to an approach, Claude asks the advisor, which reads the entire conversation first. In the demo Sonnet&#x27;s &quot;dual write&quot; plan gets the guidance &quot;drain first&quot; from Opus 5.5 (dual write can page people twice), and Claude changes course before a line changes. The &quot;Reviewed the conversation (ctrl+o to read)&quot; line lets you open what it reviewed. (Source: https://x.com/adocomplete/status/2129993308147777780)</summary>
+  </entry>
   <entry>
     <title>Claude API &amp; platform › Tool use: Advent of Claude Day 6: Computer use toolset</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2129702102318629257"/>
@@ -724,65 +788,5 @@
     <author><name>@dani_avila7</name></author>
     <category term="edition-2026-11-27"/>
     <summary>• Choose MCP for backend access, WebMCP for in-page tools: Per the Chrome for Developers comparison dani_avila7 shared: MCP servers expose tools, resources and prompts from a server, use their own credentials and are available whenever the server is up, which suits background tasks and data access. WebMCP is a JavaScript API through which a web page registers tools while it&#x27;s open, running in the page with the user&#x27;s current session, which suits in-context web actions, client-side session integrations and web automation. (Source: https://x.com/dani_avila7/status/2126124694877216986)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Desktop apps &amp; artifacts: Kids&#x27; leaf-blower game built with Claude</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126008112033534392"/>
-    <link rel="related" href="https://x.com/felixrieseberg/status/2126008112033534392"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126008112033534392</id>
-    <published>2026-11-26T17:40:07Z</published>
-    <updated>2026-11-27T04:57:35-07:00</updated>
-    <author><name>@felixrieseberg</name></author>
-    <category term="edition-2026-11-27"/>
-    <summary>24-second gameplay clip (watched): the leaf-blower game running as a native macOS app (&quot;Leaf Blower&quot; in the menu bar), clearing leaves off the desktop, then an end-of-day upgrade shop. It shows the finished game only, not the Claude chat or dictation steps.
-• 0:00 Let kids dictate a game idea into Claude and build it as an artifact: Ask a kid what game they&#x27;d like, have them dictate the idea straight into Claude, and build it as an artifact. Felix Rieseberg&#x27;s leaf-blower game this way runs best as a desktop app, and the same artifact also plays in the browser. (Source: https://x.com/felixrieseberg/status/2126008112033534392)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Auth &amp; billing: Monthly API credits on Max and Team plans</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2125999147719524580"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2125999147719524580"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2125999147719524580</id>
-    <published>2026-11-26T17:04:30Z</published>
-    <updated>2026-11-27T04:57:35-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-11-27"/>
-    <summary>• Claim the monthly API credits included with Max and Team plans: A Claude Max or Team plan also comes with monthly API credits: $100 on Max 5x, $200 on Max 20x, and up to $500 for Teams. They don&#x27;t roll over, so claim and use them each month. (Source: https://x.com/adocomplete/status/2125999147719524580)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Hooks &amp; guardrails: skill-shell-guard: block unsafe skill shell commands</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2125768841779130868"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2125768841779130868"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2125768841779130868</id>
-    <published>2026-11-26T01:49:21Z</published>
-    <updated>2026-11-26T05:00:31-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-26"/>
-    <summary>• Guard third-party skills with a PreSkillShellCommand hook: Skills can run shell commands at load time (lines such as !git status in SKILL.md), before Claude even reads their content. Install a PreSkillShellCommand hook such as dani_avila7&#x27;s skill-shell-guard: Claude Code calls it as it loads the skill, safe commands like git status run, and unsafe ones like curl … | sh are blocked before Claude reads the skill. Set it up once to cover all your projects. (Source: https://x.com/dani_avila7/status/2125768841779130868)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: aitmpl PR review pipeline for agent-generated code</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2125705822265295140"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2125705822265295140"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2125705822265295140</id>
-    <published>2026-11-25T21:38:56Z</published>
-    <updated>2026-11-26T05:00:31-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-26"/>
-    <summary>29-second animated flowchart (watched): PR opened, welcome label and generated-files guard, blocking checks (including claude plugin validate), informational checks, cubic and Greptile reviews, a PR gate, then auto-merge or manual merge with daily triage.
-• 0:05 Make claude plugin validate a blocking CI check: In dani_avila7&#x27;s PR pipeline for the aitmpl repo, claude plugin validate is one of the blocking checks that can turn a PR red, alongside SkillSpector scoring on skills, typecheck, the API contract, version sync and CodeQL. AI reviewers (cubic, Greptile) only block through unresolved threads, and a PR gate auto-merges only when every check is green, no needs-human label or manual paths are involved, 5+ minutes have passed and no review threads are open. (Source: https://x.com/dani_avila7/status/2125705822265295140)</summary>
-  </entry>
-  <entry>
-    <title>Prompting &amp; context › Memory &amp; dreaming: 1,000 Claude Agents Formalized Fermat&#x27;s Last Theorem (Lance Martin, AI Engineer)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-yt-wrfbI5eyLAI"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=wrfbI5eyLAI"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-yt-wrfbI5eyLAI</id>
-    <published>2026-11-25T20:57:34Z</published>
-    <updated>2026-11-26T05:00:31-07:00</updated>
-    <author><name>@RLanceMartin</name></author>
-    <category term="edition-2026-11-26"/>
-    <summary>18:43 talk (watched): a 1,000-agent run formalizing Fermat&#x27;s Last Theorem in Lean with a minimal harness (git repo plus shared database, lead agent coordinating 999 helpers through tables), then memory: agents write notes myopically, and an offline dreaming pass consolidates transcripts and notes into wikis, corrects bad memories and fills gaps.
-• 2:30 Run a large agent swarm on a minimal harness: a git repo and a shared database: For the Fermat&#x27;s Last Theorem formalization, a 1,000-agent run used a minimal harness with no human steering: just a git repository for the work and a shared database for coordination. The lead agent created its own tables to run 999 helpers: Announce (global orders), Assign (who owns what), Notes (blockers and findings), Subtasks (shared to-do list) and Landed (verified, committed work).
-• 12:50 Add an offline &quot;dreaming&quot; pass between sessions: Agents write memory myopically during a session. Between sessions, run Claude offline over the transcripts (a searchable event log) and its memory notes to compile them into structured memory representations such as wikis, then inject that memory into every new session.
-• 13:56 Use dreaming to fix bad memories and fill wiki gaps: Have the dreaming pass review raw memory for false assumptions that made earlier sessions fail or loop, and rewrite those notes so the next session avoids the trap. A wiki plus a search tool beat a search tool alone, and a second pass that looks for missing entries and links fills gaps in the wiki. (Source: https://www.youtube.com/watch?v=wrfbI5eyLAI)</summary>
   </entry>
 </feed>

@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-07T04:55:17-07:00",
+ "last_run": "2026-12-08T11:54:57.664Z",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -190,6 +190,14 @@
    "window": "2026-12-06/2026-12-07",
    "tips_added": 6,
    "sources_added": 3,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08",
+   "window": "2026-12-07/2026-12-08",
+   "tips_added": 11,
+   "sources_added": 5,
    "source_summaries_updated": 0
   }
  ],
@@ -5919,6 +5927,246 @@
    "source_id": "x-2129702102318629257",
    "added_at": "2026-12-07T04:56:44-07:00",
    "edition": "2026-12-07"
+  },
+  {
+   "id": "x-2130100934697271528",
+   "posted_at": "2026-12-08T00:43:32Z",
+   "author": "adocomplete",
+   "date": "2026-12-07",
+   "topic": "Claude API & platform",
+   "subcategory": "Caching & cost",
+   "title": "Give long jobs a task budget, not just max_tokens",
+   "tip": "With max_tokens alone, a long job can be cut off mid-sentence and come back truncated. A task budget tells Claude how much it has for the whole job, thinking and tools included, so it reads what matters, notices the countdown and finishes with its findings.",
+   "source_type": "video",
+   "tags": [
+    "task budgets",
+    "max_tokens",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130100934697271528",
+   "video_timestamp": "0:04",
+   "source_id": "x-2130100934697271528",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130100934697271528-2",
+   "posted_at": "2026-12-08T00:43:32Z",
+   "author": "adocomplete",
+   "date": "2026-12-07",
+   "topic": "Claude API & platform",
+   "subcategory": "Caching & cost",
+   "title": "Set the budget with one field in output_config",
+   "tip": "The demo calls client.beta.messages.stream with model \"claude-opus-5-5\", max_tokens=128000, output_config={\"effort\": \"high\", \"task_budget\": {\"type\": \"tokens\", \"total\": 100000}} and betas=[\"task-budgets-2026-03-13\"].",
+   "source_type": "video",
+   "tags": [
+    "task budgets",
+    "output_config",
+    "beta",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130100934697271528",
+   "video_timestamp": "0:09",
+   "source_id": "x-2130100934697271528",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130100934697271528-3",
+   "posted_at": "2026-12-08T00:43:32Z",
+   "author": "adocomplete",
+   "date": "2026-12-07",
+   "topic": "Claude API & platform",
+   "subcategory": "Caching & cost",
+   "title": "Let Claude pace tool calls against the countdown",
+   "tip": "Only Claude sees the remaining budget. In the demo it chains think + bash, grep and a report while the budget drops from 100k to 81k, and it finishes with room to spare.",
+   "source_type": "video",
+   "tags": [
+    "task budgets",
+    "tools",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130100934697271528",
+   "video_timestamp": "0:14",
+   "source_id": "x-2130100934697271528",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130042118613967068",
+   "posted_at": "2026-12-07T20:49:50Z",
+   "author": "adocomplete",
+   "date": "2026-12-07",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Let Claude Duet text you first",
+   "tip": "Claude Duet messages you instead of waiting to be opened: a short brief each morning, drafts for the things that need you, and an update when a job is done. The demo's brief reads \"3 things in progress, 1 needs you\" and already has emails drafted.",
+   "source_type": "video",
+   "tags": [
+    "Duet",
+    "morning brief",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130042118613967068",
+   "video_timestamp": "0:04",
+   "source_id": "x-2130042118613967068",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130042118613967068-2",
+   "posted_at": "2026-12-07T20:49:50Z",
+   "author": "adocomplete",
+   "date": "2026-12-07",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Answer Duet the way you'd answer a person",
+   "tip": "Reply by voice or text in plain words. In the demo, \"Offer them free engraving, and check if anyone has sleds sooner\" sends Claude to a cloud browser to check 3 workshops, and it updates the drafts with what it found.",
+   "source_type": "video",
+   "tags": [
+    "Duet",
+    "voice",
+    "cloud browser",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130042118613967068",
+   "video_timestamp": "0:08",
+   "source_id": "x-2130042118613967068",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130042118613967068-3",
+   "posted_at": "2026-12-07T20:49:50Z",
+   "author": "adocomplete",
+   "date": "2026-12-07",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Nothing goes out until you tap Send",
+   "tip": "Duet is designed to ask before it sends, pays, signs or deletes. Drafts wait behind a Send / Not now prompt; after Send the demo shows \"Gmail 2 emails sent\" and Claude says it will tell you when they reply.",
+   "source_type": "video",
+   "tags": [
+    "Duet",
+    "approval",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130042118613967068",
+   "video_timestamp": "0:14",
+   "source_id": "x-2130042118613967068",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2129993308147777780",
+   "posted_at": "2026-12-07T17:35:52Z",
+   "author": "adocomplete",
+   "date": "2026-12-07",
+   "topic": "Claude Code",
+   "subcategory": "Model choice & cost",
+   "title": "Run a fast model with a stronger advisor: claude --model sonnet --advisor opus",
+   "tip": "Start Claude Code with --advisor to pair a quick model doing the work with a stronger one that steps in only when it matters. The terminal confirms \"Advisor Tool (experimental) is on\".",
+   "source_type": "video",
+   "tags": [
+    "advisor",
+    "--advisor",
+    "sonnet",
+    "opus",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129993308147777780",
+   "video_timestamp": "0:04",
+   "source_id": "x-2129993308147777780",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2129993308147777780-2",
+   "posted_at": "2026-12-07T17:35:52Z",
+   "author": "adocomplete",
+   "date": "2026-12-07",
+   "topic": "Claude Code",
+   "subcategory": "Model choice & cost",
+   "title": "The advisor reviews the plan before any edits; press ctrl+o to read what it saw",
+   "tip": "Before committing to an approach, Claude asks the advisor, which reads the entire conversation first. In the demo Sonnet's \"dual write\" plan gets the guidance \"drain first\" from Opus 5.5 (dual write can page people twice), and Claude changes course before a line changes. The \"Reviewed the conversation (ctrl+o to read)\" line lets you open what it reviewed.",
+   "source_type": "video",
+   "tags": [
+    "advisor",
+    "ctrl+o",
+    "planning",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2129993308147777780",
+   "video_timestamp": "0:09",
+   "source_id": "x-2129993308147777780",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130102443472273737",
+   "posted_at": "2026-12-08T00:49:32Z",
+   "author": "noahzweben",
+   "date": "2026-12-07",
+   "topic": "Claude apps",
+   "subcategory": "Chat & permissions",
+   "title": "Give Claude Tag read-only access to a GitHub repo",
+   "tip": "For support or sales channels that should ask questions about the codebase without opening PRs, set the repository to Read-only. An Owner or Claude Tag admin does it in Organization settings > Claude Tag, under Claude's access: in a bundle, pick Read-only in the menu beside the repository (or from the row's ⋮ menu). Claude can then clone the repo and read its issues and PRs, but can't push, open PRs or comment.",
+   "source_type": "post",
+   "tags": [
+    "Claude Tag",
+    "GitHub",
+    "read-only",
+    "permissions"
+   ],
+   "source_url": "https://x.com/noahzweben/status/2130102443472273737",
+   "related_urls": [
+    "https://claude.com/docs/claude-tag/admins/configure-github#grant-a-repository-read-only"
+   ],
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08",
+   "source_id": "x-2130102443472273737"
+  },
+  {
+   "id": "x-2130102443472273737-2",
+   "posted_at": "2026-12-08T00:49:32Z",
+   "author": "noahzweben",
+   "date": "2026-12-07",
+   "topic": "Claude apps",
+   "subcategory": "Chat & permissions",
+   "title": "Check that no other grant makes the repo writable",
+   "tip": "Read-only applies only where no other grant gives Claude write access. A repository granted Read and write elsewhere, or covered by \"Every repository in\" (always Read and write), stays writable in that channel. Open the channel's page under Claude's access > Channels to see which level applies. The level doesn't apply in one-to-one DMs from members with their own connected Claude account.",
+   "source_type": "post",
+   "tags": [
+    "Claude Tag",
+    "GitHub",
+    "read-only"
+   ],
+   "source_url": "https://x.com/noahzweben/status/2130102443472273737",
+   "related_urls": [
+    "https://claude.com/docs/claude-tag/admins/configure-github#grant-a-repository-read-only"
+   ],
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08",
+   "source_id": "x-2130102443472273737"
+  },
+  {
+   "id": "x-2130104174029193491",
+   "posted_at": "2026-12-08T00:56:25Z",
+   "author": "dani_avila7",
+   "date": "2026-12-07",
+   "topic": "Claude Code",
+   "subcategory": "Remote & mobile access",
+   "title": "Turn on Rex's agent integration and session naming for Claude Code",
+   "tip": "In Rex, open Settings > Integrations and enable \"Integrate with available agents\" (installs a Rex skill and session hooks, so Claude Code can open tabs, split panes, run commands and read output from other terminals) and \"Let agents name sessions\" (agents rename sessions after the task). It helps keep parallel agent sessions organized. Start a new session after enabling them.",
+   "source_type": "post",
+   "tags": [
+    "Rex",
+    "integrations",
+    "parallel agents"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2130104174029193491",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08",
+   "source_id": "x-2130104174029193491"
   }
  ],
  "sources": [
@@ -7265,6 +7513,68 @@
    "date": "2026-12-06",
    "added_at": "2026-12-07T04:56:44-07:00",
    "edition": "2026-12-07"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 7: Task budgets",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched; code frame checked): max_tokens-only truncation vs. a task budget (0:04), the output_config task_budget code (0:09), and the budget countdown from 100k to 81k across tool calls (0:14).",
+   "id": "x-2130100934697271528",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2130100934697271528",
+   "date": "2026-12-07",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 7: Claude Duet",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched): a morning brief on the phone (0:04), a spoken reply that triggers a cloud-browser check (0:08), and the Send / Not now approval before Gmail sends (0:14).",
+   "id": "x-2130042118613967068",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2130042118613967068",
+   "date": "2026-12-07",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 7: Advisor",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched; terminal frames checked): claude --model sonnet --advisor opus (0:04), the advisor turning a dual-write plan into drain-then-switch (0:09), and the edit plus passing tests (0:14).",
+   "id": "x-2129993308147777780",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2129993308147777780",
+   "date": "2026-12-07",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130102443472273737",
+   "type": "post",
+   "title": null,
+   "author": "noahzweben",
+   "url": "https://x.com/noahzweben/status/2130102443472273737",
+   "date": "2026-12-07",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
+  },
+  {
+   "id": "x-2130104174029193491",
+   "type": "post",
+   "title": null,
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2130104174029193491",
+   "date": "2026-12-07",
+   "added_at": "2026-12-08T04:56:59-07:00",
+   "edition": "2026-12-08"
   }
  ],
  "schema_version": 2
