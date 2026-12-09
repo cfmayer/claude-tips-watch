@@ -5,8 +5,103 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-08T11:54:57.664000+00:00</updated>
+  <updated>2026-12-09T11:50:12.382000+00:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude apps › Desktop apps &amp; artifacts: Advent of Claude Day 8: Connected artifacts</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2130461708561027292"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2130461708561027292"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2130461708561027292</id>
+    <published>2026-12-09T00:37:08Z</published>
+    <updated>2026-12-09T04:52:56-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>21-second animated clip (watched): prompt for a shop board from calendar and orders (0:04), the Google Calendar and Asana permission prompt, the live board (0:08), and Ship closing Asana tasks (0:14).
+• 0:04 Ask for an artifact wired to your connected apps: Describe the page you open every morning, such as &quot;A board with today&#x27;s deliveries from my calendar, open orders, and a ship button&quot;. Claude asks to use the connected apps (Google Calendar and Asana in the demo); click Allow and the artifact fills in from them.
+• 0:09 Buttons in a connected artifact write back to the app: A connected artifact can write as well as read: clicking Ship on the board marks the matching Asana tasks done (&quot;Click a button here, the task closes there&quot;), while calendar deliveries are only read. (Source: https://x.com/adocomplete/status/2130461708561027292)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Tool use: Advent of Claude Day 8: Advisor tool (Claude Platform)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2130458262973923762"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2130458262973923762"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2130458262973923762</id>
+    <published>2026-12-09T00:23:26Z</published>
+    <updated>2026-12-09T04:52:56-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>22-second animated clip (watched; code frames checked): Sonnet 5.5 executor consulting Opus 5.5 at a fork (0:04), the advisor_20260301 tool config in route.py (0:09), and the response.content blocks (0:14).
+• 0:09 Add the advisor tool to a Messages request: A smaller executor model does the work and can consult a stronger one inside the same request. The demo calls client.beta.messages.create with model=&quot;claude-sonnet-5-5&quot;, betas=[&quot;advisor-tool-2026-03-01&quot;] and tools=[{&quot;type&quot;: &quot;advisor_20260301&quot;, &quot;name&quot;: &quot;advisor&quot;, &quot;model&quot;: &quot;claude-opus-5-5&quot;, &quot;max_uses&quot;: 3}].
+• 0:14 Expect the consultation inside one reply: The advisor reads the whole transcript and returns guidance, not output; the executor finishes the job. response.content comes back as text, then a server_tool_use block named advisor whose content is an advisor_redacted_result, then more text. (Source: https://x.com/adocomplete/status/2130458262973923762)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Infrastructure as code: Provision a Managed Agents sandbox and agent with one main.tf</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2130409867181457653"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2130409867181457653"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2130409867181457653</id>
+    <published>2026-12-08T21:11:08Z</published>
+    <updated>2026-12-09T04:52:56-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>• Provision a Managed Agents sandbox and agent with one main.tf: Dani Avila&#x27;s Claude Managed Agents Cookbook has a Terraform notebook: a single main.tf and three commands (terraform init, plan, apply) provision a cloud sandbox and an agent directly in your Claude account. A step-by-step PDF guide, in English and Spanish, is in the repo&#x27;s docs folder. (Source: https://x.com/dani_avila7/status/2130409867181457653)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Agent harness design: Unhobbling agent harnesses (claude.dev blog)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2130377920824877172"/>
+    <link rel="related" href="https://x.com/ClaudeDevs/status/2130377920824877172"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2130377920824877172</id>
+    <published>2026-12-08T19:04:11Z</published>
+    <updated>2026-12-09T04:52:56-07:00</updated>
+    <author><name>@ClaudeDevs</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>• Drop &quot;double-check your work&quot; instructions: Starting with Opus 5, Claude checks its own work without being asked, and the docs now recommend removing verification rituals. On Anthropic&#x27;s support-desk benchmark, telling Opus 5.5 to re-look-up an order after every refund or escalation raised cost about 23% with no performance gain.
+• Check finished work once instead of reviewing every step: Replace intermediate reviewers with a single completion check against clear criteria, for example /goal in Claude Code or outcomes in Claude Managed Agents (beta). A reviewer on every tool call raised cost per ticket about 89% without improving accuracy. Send specific failures back to Claude and limit retries.
+• Remove think-out-loud scaffolds and think tools: Since Claude 4, interleaved thinking lets Claude reason between tool calls natively, so &lt;brainstorm&gt; tags and dedicated think tools are usually unnecessary. With Opus 5.5, instructions asking Claude to write out its reasoning may even cause a request to be declined.
+• Give the goal and criteria, not fixed steps: Give Claude the goal, the reasons behind it and completion criteria; prescribe steps only when their order or completeness matters, remove outdated rules, and say when and why the remaining rules apply. Claude Code removed over 80% of its system prompt for Opus 5 and Fable 5 with no measurable loss; its &quot;avoid comments&quot; rule became &quot;match the surrounding code&#x27;s comment density, naming, and idiom&quot;.
+• Prefer general tools over narrow single-purpose ones: Give Claude general tools with simple interfaces, such as shell or SQL, and avoid overlapping single-purpose tools. Keep narrow tools only when they enforce a boundary or enable a specific UX. In Anthropic&#x27;s Fermat&#x27;s Last Theorem work, a shared SQL database replaced a messaging tool and Claude built its own tables for assignments, notes and finished work.
+• Make sub-agent delegation optional: Tell Claude when delegation is worthwhile, but don&#x27;t require it or fix roles that mirror an org chart. Forcing fact-finding through a specialist raised cost per ticket about 55% because Claude often repeated the lookup; a single agent using skills often beat a pre-defined specialist team.
+• Show Claude its real time and token limits: Show the actual limits Claude should plan around, say whether to finish fast or use what&#x27;s available, and don&#x27;t hard-code budgets that are too small. With a 6,000-token budget and a countdown for 12 tickets, Claude stopped early and resolved only 41% of the last five tickets, versus 100% with 40,000 tokens. Opus 5.5 paces work well when shown elapsed time.
+• Use the effort parameter instead of IMPORTANT/MUST/CRITICAL: Boosters are now an uncalibrated effort signal: &quot;be extra careful on every ticket&quot; added refund-history checks and raised cost about 11%. Control depth with effort, and if work looks shallow try higher effort before adding instructions.
+• Audit your prompts and harness with /doctor prompt-audit and /claude-api: Run claude update, then in a session: /doctor prompt-audit to check CLAUDE.md and skills; /claude-api prompt-audit in a custom harness&#x27;s working directory to check prompts, tool descriptions or skills; /claude-api harness-audit to check the harness code. On the benchmark with planted anti-patterns, the audits cut cost per ticket about 23% (illustrative). Run evals before and after applying the changes.
+• Give unattended agents a tool to report problems: In unattended runs, give Claude a tool to report a missing file, a broken credential or a tool that fails silently; the reports reveal harness problems. /claude-api harness-audit suggests adding one, and uses saved reports as evidence. (Source: https://x.com/ClaudeDevs/status/2130377920824877172)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Subagents: Advent of Claude Day 8: Worktree isolation</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2130352615968104923"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2130352615968104923"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2130352615968104923</id>
+    <published>2026-12-08T17:23:38Z</published>
+    <updated>2026-12-09T04:52:56-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>22-second animated clip (watched): isolation: worktree in .claude/agents/refactorer.md (0:04), .worktreeinclude copying .env into each worktree (0:09), three refactorer agents finishing in separate worktrees (0:13).
+• 0:04 Give a subagent its own git worktree with isolation: worktree: Add isolation: worktree to the agent file&#x27;s frontmatter (the demo&#x27;s .claude/agents/refactorer.md) and each run gets its own checkout, so parallel subagents don&#x27;t edit the same files.
+• 0:09 List gitignored files like .env in .worktreeinclude: A .worktreeinclude file in the project root lists files to copy into each worktree; in the demo it lists .env, which then appears in every .claude/worktrees/&lt;name&gt;/ folder.
+• 0:13 Ask for worktrees in the prompt and merge when ready: The demo prompt &quot;rename Stall to Booth everywhere. use worktrees for your agents&quot; runs three refactorer agents at once, each in its own worktree with passing tests, and Claude reports they&#x27;re ready to merge. (Source: https://x.com/adocomplete/status/2130352615968104923)</summary>
+  </entry>
+  <entry>
+    <title>Verification &amp; security › Security programs: Scan your own repo with the Claude Security plugin</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2130342429127581949"/>
+    <link rel="related" href="https://x.com/cjav_dev/status/2130342429127581949"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2130342429127581949</id>
+    <published>2026-12-08T16:43:09Z</published>
+    <updated>2026-12-09T04:52:56-07:00</updated>
+    <author><name>@cjav_dev</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>• Scan your own repo with the Claude Security plugin: In Claude Code run /plugin install claude-security@claude-plugins-official, then /claude-security scan this repo. It also works from the desktop app. (Source: https://x.com/cjav_dev/status/2130342429127581949)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: QuickBooks in Claude</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2130290328305565878"/>
+    <link rel="related" href="https://x.com/claudeai/status/2130290328305565878"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2130290328305565878</id>
+    <published>2026-12-08T13:16:07Z</published>
+    <updated>2026-12-09T04:52:56-07:00</updated>
+    <author><name>@claudeai</name></author>
+    <category term="edition-2026-12-09"/>
+    <summary>24-second demo (watched): adding the Intuit QuickBooks plugin (0:01), &quot;Catch up on my books.&quot; categorizing the bank feed (0:10), clarifying unsure vendors (0:14), and approving 64 transactions plus a bank rule (0:19).
+• 0:01 Add the Intuit QuickBooks plugin and start from its skills: Add the Intuit QuickBooks plugin from its overview page; it brings a QuickBooks connector plus skills such as /categorize-transactions, /reconcile and /create-reports. In the demo, &quot;Catch up on my books.&quot; pulls the bank feed and sorts transactions into categories. Available on all Claude plans in the US.
+• 0:14 Explain the transactions Claude isn&#x27;t sure about, then approve: Claude flags what it can&#x27;t categorize; answer in plain words (&quot;Imani helps on weekends. Hilltop Fuel is always delivery.&quot;) and it fills in the categories and offers a bank rule. Nothing is saved until you approve (&quot;Yes, add them all.&quot;). (Source: https://x.com/claudeai/status/2130290328305565878)</summary>
+  </entry>
   <entry>
     <title>Claude Code › Remote &amp; mobile access: Turn on Rex&#x27;s agent integration and session naming for Claude Code</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2130104174029193491"/>
@@ -709,84 +804,5 @@
     <category term="edition-2026-11-30"/>
     <summary>42-second screen recording (watched): a mockup in Claude Desktop&#x27;s left pane with the chat on the right. The user selects text and gets a formatting toolbar, opens the zoom menu (Zoom in/out, Zoom to fit, Zoom to selection, 25-200%, Layout guides, Undo, Redo), zooms out to several artboards (desktop and phone company pages, a home-page shelf), tries the text and shape tools, then scrolls the design at 100%.
 • 0:00 Ask Claude Desktop for a mockup and edit it on a canvas: When you ask Claude Desktop for a UI mockup, it opens on a Figma-like canvas next to the chat. You can click text to select it and format it from a floating toolbar (for example a Heading 3 style), add text and shapes from the bottom toolbar, use the zoom menu (zoom to fit, zoom to selection, 25 to 200%, layout guides, undo/redo) and pan across several artboards such as desktop and phone versions of a page. You can change the design directly or through the chat. (Source: https://x.com/dani_avila7/status/2127122560479355384)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Skills: dream-queue: an end-of-day Claude Code skill</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126905059816415474"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2126905059816415474"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126905059816415474</id>
-    <published>2026-11-29T05:04:16Z</published>
-    <updated>2026-11-29T04:56:43-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-29"/>
-    <summary>• End the workday with the dream-queue skill to get tomorrow&#x27;s top 3 priorities: Run /dream-queue (or say &quot;wrap up&quot;) at the end of the day. The skill checks your repo and leaves up to 3 priorities for tomorrow, each with evidence, a first step and a definition of done. It flags uncommitted work, unpushed branches, worktrees and new TODOs; if gh is available it also checks your PRs, pending reviews, issues and CI, and warns about anything at risk overnight without acting on it. Next morning ask &quot;Good morning, where should I start?&quot; and it updates the queue based on what changed. It&#x27;s read-only: no commits, pushes or CLAUDE.md changes. Install with npx claude-code-templates@latest --skill productivity/dream-queue. (Source: https://x.com/dani_avila7/status/2126905059816415474)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: MCP Server Cards reach Final status</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126827093799440702"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2126827093799440702"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126827093799440702</id>
-    <published>2026-11-28T23:54:28Z</published>
-    <updated>2026-11-29T04:56:43-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-29"/>
-    <summary>• Publish an MCP Server Card so clients can discover your server before connecting: MCP Server Cards (SEP-2127) are now Final: a server publishes a static metadata document describing its transports, protocol versions and connection guidance, so clients and registries can discover and configure it without opening a connection. /server-card is the reserved recommended location, and the schema lives in the experimental-ext-server-card repo linked from the SEP. On AI Templates (aitmpl.com), MCPs that publish a Server Card get a &quot;Server Card verified&quot; badge; Hugging Face&#x27;s MCP already supports it. (Source: https://x.com/dani_avila7/status/2126827093799440702)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: One task, one Claude Code session</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126692776930689161"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2126692776930689161"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126692776930689161</id>
-    <published>2026-11-28T15:00:44Z</published>
-    <updated>2026-11-29T04:56:43-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-29"/>
-    <summary>• Try one task in one session with the Explanatory output style: To cut the fatigue of switching between many parallel sessions, work a single task in a single Claude Code session from start to finish: avoid background subagents and switch the output style to Explanatory so you follow what Claude is doing. dani_avila7 says he felt more relaxed and got things right on the first attempt more often because he was paying attention. (Source: https://x.com/dani_avila7/status/2126692776930689161)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Managed Agents: Managed Agents: domain allow-list for web tools</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126526006039040084"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2126526006039040084"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126526006039040084</id>
-    <published>2026-11-28T03:58:03Z</published>
-    <updated>2026-11-28T04:53:33-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-28"/>
-    <summary>• Restrict a Managed Agent&#x27;s web tools to specific domains: Set allowed_domains on the web_fetch or web_search tool config when updating a Claude Managed Agent (for example allowed_domains: [&quot;wikipedia.org&quot;], which also covers its subdomains). Fetches to other sites fail with a url_not_allowed tool error, and the agent reports that it couldn&#x27;t reach them. dani_avila7 added this as a module in his Claude Managed Agents Cookbook. (Source: https://x.com/dani_avila7/status/2126526006039040084)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: claude-lean-slim setting: fewer background requests</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126353385121034518"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2126353385121034518"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126353385121034518</id>
-    <published>2026-11-27T16:32:07Z</published>
-    <updated>2026-11-28T04:53:33-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-28"/>
-    <summary>• Turn off Claude Code&#x27;s background requests to save tokens: The claude-lean-slim setting in Claude Code Templates (aitmpl.com) sets five environment switches that turn off Claude Code&#x27;s background requests: next-prompt suggestions, session titles, away recaps, agent progress summaries and idle check-ins. Each of those re-sends the conversation; what Claude is told doesn&#x27;t change. Install it with npx claude-code-templates@latest --setting environment/claude-lean-slim. The contributor&#x27;s logging-proxy test of the same 3-prompt chat went from 7 requests (~85K tokens) to 4 (~40K) with the same answers. (Source: https://x.com/dani_avila7/status/2126353385121034518)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Remote &amp; mobile access: Claude Code on your iPhone with Rex and Tailscale</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126336728826798315"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2126336728826798315"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126336728826798315</id>
-    <published>2026-11-27T15:25:56Z</published>
-    <updated>2026-11-28T04:53:33-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-28"/>
-    <summary>• Run your Mac&#x27;s Claude Code sessions on an iPhone with Rex and Tailscale: Run Claude Code inside Rex on the Mac: Rex keeps every terminal session in a server process that any Rex client can attach to, including the Rex iOS app. Rex Server has Tailscale built in, so the iPhone reaches those same sessions with no open ports, SSH or port forwarding. Keep Rex off the public internet; Tailscale is its security layer.
-• Set up Rex&#x27;s Tailscale server: hostname, HTTPS, then pair by QR code: In Rex settings (⌘,) &gt; Server, click Sign In under Tailscale and choose the hostname now; it becomes your address (name.tailnet.ts.net) and is published in public certificate logs once HTTPS is on. New tailnets start with HTTPS certificates off: in the Tailscale admin console go to DNS, rename the tailnet first if you want (you can&#x27;t after the first certificate), then Enable HTTPS and turn Tailscale on again in Rex. On the iPhone install Tailscale with the same account, install Rex, tap Get Started &gt; Pair via QR Code, and show the code on the Mac with rex server tailscale pair.
-• Avoid the Rex setup gotchas that close sessions or rename the node: Don&#x27;t click Update Server or Stop Server on Rex&#x27;s Server settings page while you work: both restart the server and close every session, Claude Code included. From the terminal, always pass the hostname (rex server tailscale on --hostname your-name), or Rex renames the node to &quot;rex&quot;. rex server status shows your HTTPS address. (Source: https://x.com/dani_avila7/status/2126336728826798315)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: MCP vs WebMCP comparison</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2126124694877216986"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2126124694877216986"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2126124694877216986</id>
-    <published>2026-11-27T01:23:23Z</published>
-    <updated>2026-11-27T04:57:35-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-11-27"/>
-    <summary>• Choose MCP for backend access, WebMCP for in-page tools: Per the Chrome for Developers comparison dani_avila7 shared: MCP servers expose tools, resources and prompts from a server, use their own credentials and are available whenever the server is up, which suits background tasks and data access. WebMCP is a JavaScript API through which a web page registers tools while it&#x27;s open, running in the page with the user&#x27;s current session, which suits in-context web actions, client-side session integrations and web automation. (Source: https://x.com/dani_avila7/status/2126124694877216986)</summary>
   </entry>
 </feed>

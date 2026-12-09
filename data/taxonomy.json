@@ -236,6 +236,13 @@
     "vision",
     "image"
    ]
+  },
+  {
+   "name": "Agent harness design",
+   "keywords": [
+    "harness",
+    "anti-pattern"
+   ]
   }
  ],
  "Verification & security": [

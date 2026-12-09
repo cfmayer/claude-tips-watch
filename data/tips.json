@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-08T11:54:57.664Z",
+ "last_run": "2026-12-09T11:50:12.382Z",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -198,6 +198,14 @@
    "window": "2026-12-07/2026-12-08",
    "tips_added": 11,
    "sources_added": 5,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09",
+   "window": "2026-12-08/2026-12-09",
+   "tips_added": 21,
+   "sources_added": 7,
    "source_summaries_updated": 0
   }
  ],
@@ -6167,6 +6175,479 @@
    "added_at": "2026-12-08T04:56:59-07:00",
    "edition": "2026-12-08",
    "source_id": "x-2130104174029193491"
+  },
+  {
+   "id": "x-2130461708561027292",
+   "posted_at": "2026-12-09T00:37:08Z",
+   "author": "adocomplete",
+   "date": "2026-12-08",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Ask for an artifact wired to your connected apps",
+   "tip": "Describe the page you open every morning, such as \"A board with today's deliveries from my calendar, open orders, and a ship button\". Claude asks to use the connected apps (Google Calendar and Asana in the demo); click Allow and the artifact fills in from them.",
+   "source_type": "video",
+   "tags": [
+    "connected artifacts",
+    "connectors",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130461708561027292",
+   "video_timestamp": "0:04",
+   "source_id": "x-2130461708561027292",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130461708561027292-2",
+   "posted_at": "2026-12-09T00:37:08Z",
+   "author": "adocomplete",
+   "date": "2026-12-08",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Buttons in a connected artifact write back to the app",
+   "tip": "A connected artifact can write as well as read: clicking Ship on the board marks the matching Asana tasks done (\"Click a button here, the task closes there\"), while calendar deliveries are only read.",
+   "source_type": "video",
+   "tags": [
+    "connected artifacts",
+    "Asana",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130461708561027292",
+   "video_timestamp": "0:09",
+   "source_id": "x-2130461708561027292",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130458262973923762",
+   "posted_at": "2026-12-09T00:23:26Z",
+   "author": "adocomplete",
+   "date": "2026-12-08",
+   "topic": "Claude API & platform",
+   "subcategory": "Tool use",
+   "title": "Add the advisor tool to a Messages request",
+   "tip": "A smaller executor model does the work and can consult a stronger one inside the same request. The demo calls client.beta.messages.create with model=\"claude-sonnet-5-5\", betas=[\"advisor-tool-2026-03-01\"] and tools=[{\"type\": \"advisor_20260301\", \"name\": \"advisor\", \"model\": \"claude-opus-5-5\", \"max_uses\": 3}].",
+   "source_type": "video",
+   "tags": [
+    "advisor tool",
+    "beta",
+    "Sonnet 5.5",
+    "Opus 5.5",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130458262973923762",
+   "video_timestamp": "0:09",
+   "source_id": "x-2130458262973923762",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130458262973923762-2",
+   "posted_at": "2026-12-09T00:23:26Z",
+   "author": "adocomplete",
+   "date": "2026-12-08",
+   "topic": "Claude API & platform",
+   "subcategory": "Tool use",
+   "title": "Expect the consultation inside one reply",
+   "tip": "The advisor reads the whole transcript and returns guidance, not output; the executor finishes the job. response.content comes back as text, then a server_tool_use block named advisor whose content is an advisor_redacted_result, then more text.",
+   "source_type": "video",
+   "tags": [
+    "advisor tool",
+    "server_tool_use",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130458262973923762",
+   "video_timestamp": "0:14",
+   "source_id": "x-2130458262973923762",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130352615968104923",
+   "posted_at": "2026-12-08T17:23:38Z",
+   "author": "adocomplete",
+   "date": "2026-12-08",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Subagents",
+   "title": "Give a subagent its own git worktree with isolation: worktree",
+   "tip": "Add isolation: worktree to the agent file's frontmatter (the demo's .claude/agents/refactorer.md) and each run gets its own checkout, so parallel subagents don't edit the same files.",
+   "source_type": "video",
+   "tags": [
+    "worktree",
+    "isolation",
+    "subagents",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130352615968104923",
+   "video_timestamp": "0:04",
+   "source_id": "x-2130352615968104923",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130352615968104923-2",
+   "posted_at": "2026-12-08T17:23:38Z",
+   "author": "adocomplete",
+   "date": "2026-12-08",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Subagents",
+   "title": "List gitignored files like .env in .worktreeinclude",
+   "tip": "A .worktreeinclude file in the project root lists files to copy into each worktree; in the demo it lists .env, which then appears in every .claude/worktrees/<name>/ folder.",
+   "source_type": "video",
+   "tags": [
+    "worktree",
+    ".worktreeinclude",
+    ".env",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130352615968104923",
+   "video_timestamp": "0:09",
+   "source_id": "x-2130352615968104923",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130352615968104923-3",
+   "posted_at": "2026-12-08T17:23:38Z",
+   "author": "adocomplete",
+   "date": "2026-12-08",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Subagents",
+   "title": "Ask for worktrees in the prompt and merge when ready",
+   "tip": "The demo prompt \"rename Stall to Booth everywhere. use worktrees for your agents\" runs three refactorer agents at once, each in its own worktree with passing tests, and Claude reports they're ready to merge.",
+   "source_type": "video",
+   "tags": [
+    "worktree",
+    "parallel agents",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2130352615968104923",
+   "video_timestamp": "0:13",
+   "source_id": "x-2130352615968104923",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130290328305565878",
+   "posted_at": "2026-12-08T13:16:07Z",
+   "author": "claudeai",
+   "date": "2026-12-08",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Add the Intuit QuickBooks plugin and start from its skills",
+   "tip": "Add the Intuit QuickBooks plugin from its overview page; it brings a QuickBooks connector plus skills such as /categorize-transactions, /reconcile and /create-reports. In the demo, \"Catch up on my books.\" pulls the bank feed and sorts transactions into categories. Available on all Claude plans in the US.",
+   "source_type": "video",
+   "tags": [
+    "QuickBooks",
+    "plugin",
+    "bookkeeping"
+   ],
+   "source_url": "https://x.com/claudeai/status/2130290328305565878",
+   "video_timestamp": "0:01",
+   "source_id": "x-2130290328305565878",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130290328305565878-2",
+   "posted_at": "2026-12-08T13:16:07Z",
+   "author": "claudeai",
+   "date": "2026-12-08",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Explain the transactions Claude isn't sure about, then approve",
+   "tip": "Claude flags what it can't categorize; answer in plain words (\"Imani helps on weekends. Hilltop Fuel is always delivery.\") and it fills in the categories and offers a bank rule. Nothing is saved until you approve (\"Yes, add them all.\").",
+   "source_type": "video",
+   "tags": [
+    "QuickBooks",
+    "bank rule",
+    "approval"
+   ],
+   "source_url": "https://x.com/claudeai/status/2130290328305565878",
+   "video_timestamp": "0:14",
+   "source_id": "x-2130290328305565878",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130377920824877172",
+   "posted_at": "2026-12-08T19:04:11Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-08",
+   "topic": "Prompting & context",
+   "subcategory": "Prompt patterns",
+   "title": "Drop \"double-check your work\" instructions",
+   "tip": "Starting with Opus 5, Claude checks its own work without being asked, and the docs now recommend removing verification rituals. On Anthropic's support-desk benchmark, telling Opus 5.5 to re-look-up an order after every refund or escalation raised cost about 23% with no performance gain.",
+   "source_type": "article",
+   "tags": [
+    "harness anti-patterns",
+    "verification"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+   "source_id": "x-2130377920824877172",
+   "related_urls": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://x.com/RLanceMartin/status/2130378291513299171"
+   ],
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130377920824877172-2",
+   "posted_at": "2026-12-08T19:04:11Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-08",
+   "topic": "Claude API & platform",
+   "subcategory": "Agent harness design",
+   "title": "Check finished work once instead of reviewing every step",
+   "tip": "Replace intermediate reviewers with a single completion check against clear criteria, for example /goal in Claude Code or outcomes in Claude Managed Agents (beta). A reviewer on every tool call raised cost per ticket about 89% without improving accuracy. Send specific failures back to Claude and limit retries.",
+   "source_type": "article",
+   "tags": [
+    "harness anti-patterns",
+    "/goal",
+    "outcomes"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+   "source_id": "x-2130377920824877172",
+   "related_urls": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://x.com/RLanceMartin/status/2130378291513299171"
+   ],
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130377920824877172-3",
+   "posted_at": "2026-12-08T19:04:11Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-08",
+   "topic": "Prompting & context",
+   "subcategory": "Prompt patterns",
+   "title": "Remove think-out-loud scaffolds and think tools",
+   "tip": "Since Claude 4, interleaved thinking lets Claude reason between tool calls natively, so <brainstorm> tags and dedicated think tools are usually unnecessary. With Opus 5.5, instructions asking Claude to write out its reasoning may even cause a request to be declined.",
+   "source_type": "article",
+   "tags": [
+    "harness anti-patterns",
+    "thinking"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+   "source_id": "x-2130377920824877172",
+   "related_urls": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://x.com/RLanceMartin/status/2130378291513299171"
+   ],
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130377920824877172-4",
+   "posted_at": "2026-12-08T19:04:11Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-08",
+   "topic": "Prompting & context",
+   "subcategory": "CLAUDE.md & instructions",
+   "title": "Give the goal and criteria, not fixed steps",
+   "tip": "Give Claude the goal, the reasons behind it and completion criteria; prescribe steps only when their order or completeness matters, remove outdated rules, and say when and why the remaining rules apply. Claude Code removed over 80% of its system prompt for Opus 5 and Fable 5 with no measurable loss; its \"avoid comments\" rule became \"match the surrounding code's comment density, naming, and idiom\".",
+   "source_type": "article",
+   "tags": [
+    "harness anti-patterns",
+    "system prompt",
+    "rules"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+   "source_id": "x-2130377920824877172",
+   "related_urls": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://x.com/RLanceMartin/status/2130378291513299171"
+   ],
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130377920824877172-5",
+   "posted_at": "2026-12-08T19:04:11Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-08",
+   "topic": "Claude API & platform",
+   "subcategory": "Agent harness design",
+   "title": "Prefer general tools over narrow single-purpose ones",
+   "tip": "Give Claude general tools with simple interfaces, such as shell or SQL, and avoid overlapping single-purpose tools. Keep narrow tools only when they enforce a boundary or enable a specific UX. In Anthropic's Fermat's Last Theorem work, a shared SQL database replaced a messaging tool and Claude built its own tables for assignments, notes and finished work.",
+   "source_type": "article",
+   "tags": [
+    "harness anti-patterns",
+    "tool design"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+   "source_id": "x-2130377920824877172",
+   "related_urls": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://x.com/RLanceMartin/status/2130378291513299171"
+   ],
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130377920824877172-6",
+   "posted_at": "2026-12-08T19:04:11Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-08",
+   "topic": "Claude API & platform",
+   "subcategory": "Agent harness design",
+   "title": "Make sub-agent delegation optional",
+   "tip": "Tell Claude when delegation is worthwhile, but don't require it or fix roles that mirror an org chart. Forcing fact-finding through a specialist raised cost per ticket about 55% because Claude often repeated the lookup; a single agent using skills often beat a pre-defined specialist team.",
+   "source_type": "article",
+   "tags": [
+    "harness anti-patterns",
+    "subagents"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+   "source_id": "x-2130377920824877172",
+   "related_urls": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://x.com/RLanceMartin/status/2130378291513299171"
+   ],
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130377920824877172-7",
+   "posted_at": "2026-12-08T19:04:11Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-08",
+   "topic": "Claude API & platform",
+   "subcategory": "Agent harness design",
+   "title": "Show Claude its real time and token limits",
+   "tip": "Show the actual limits Claude should plan around, say whether to finish fast or use what's available, and don't hard-code budgets that are too small. With a 6,000-token budget and a countdown for 12 tickets, Claude stopped early and resolved only 41% of the last five tickets, versus 100% with 40,000 tokens. Opus 5.5 paces work well when shown elapsed time.",
+   "source_type": "article",
+   "tags": [
+    "harness anti-patterns",
+    "token budget",
+    "time budget"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+   "source_id": "x-2130377920824877172",
+   "related_urls": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://x.com/RLanceMartin/status/2130378291513299171"
+   ],
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130377920824877172-8",
+   "posted_at": "2026-12-08T19:04:11Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-08",
+   "topic": "Prompting & context",
+   "subcategory": "Prompt patterns",
+   "title": "Use the effort parameter instead of IMPORTANT/MUST/CRITICAL",
+   "tip": "Boosters are now an uncalibrated effort signal: \"be extra careful on every ticket\" added refund-history checks and raised cost about 11%. Control depth with effort, and if work looks shallow try higher effort before adding instructions.",
+   "source_type": "article",
+   "tags": [
+    "harness anti-patterns",
+    "effort"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+   "source_id": "x-2130377920824877172",
+   "related_urls": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://x.com/RLanceMartin/status/2130378291513299171"
+   ],
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130377920824877172-9",
+   "posted_at": "2026-12-08T19:04:11Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-08",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Audit your prompts and harness with /doctor prompt-audit and /claude-api",
+   "tip": "Run claude update, then in a session: /doctor prompt-audit to check CLAUDE.md and skills; /claude-api prompt-audit in a custom harness's working directory to check prompts, tool descriptions or skills; /claude-api harness-audit to check the harness code. On the benchmark with planted anti-patterns, the audits cut cost per ticket about 23% (illustrative). Run evals before and after applying the changes.",
+   "source_type": "article",
+   "tags": [
+    "harness anti-patterns",
+    "/doctor",
+    "prompt-audit",
+    "harness-audit"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+   "source_id": "x-2130377920824877172",
+   "related_urls": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://x.com/RLanceMartin/status/2130378291513299171"
+   ],
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130377920824877172-10",
+   "posted_at": "2026-12-08T19:04:11Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-08",
+   "topic": "Claude API & platform",
+   "subcategory": "Agent harness design",
+   "title": "Give unattended agents a tool to report problems",
+   "tip": "In unattended runs, give Claude a tool to report a missing file, a broken credential or a tool that fails silently; the reports reveal harness problems. /claude-api harness-audit suggests adding one, and uses saved reports as evidence.",
+   "source_type": "article",
+   "tags": [
+    "harness anti-patterns",
+    "harness-audit",
+    "unattended"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+   "source_id": "x-2130377920824877172",
+   "related_urls": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://x.com/RLanceMartin/status/2130378291513299171"
+   ],
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130409867181457653",
+   "posted_at": "2026-12-08T21:11:08Z",
+   "author": "dani_avila7",
+   "date": "2026-12-08",
+   "topic": "Claude API & platform",
+   "subcategory": "Infrastructure as code",
+   "title": "Provision a Managed Agents sandbox and agent with one main.tf",
+   "tip": "Dani Avila's Claude Managed Agents Cookbook has a Terraform notebook: a single main.tf and three commands (terraform init, plan, apply) provision a cloud sandbox and an agent directly in your Claude account. A step-by-step PDF guide, in English and Spanish, is in the repo's docs folder.",
+   "source_type": "post",
+   "tags": [
+    "Terraform",
+    "Managed Agents",
+    "cookbook"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2130409867181457653",
+   "related_urls": [
+    "https://github.com/davila7/claude-managed-agents-cookbook/tree/main/docs",
+    "https://x.com/dani_avila7/status/2130488108630061459"
+   ],
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09",
+   "source_id": "x-2130409867181457653"
+  },
+  {
+   "id": "x-2130342429127581949",
+   "posted_at": "2026-12-08T16:43:09Z",
+   "author": "cjav_dev",
+   "date": "2026-12-08",
+   "topic": "Verification & security",
+   "subcategory": "Security programs",
+   "title": "Scan your own repo with the Claude Security plugin",
+   "tip": "In Claude Code run /plugin install claude-security@claude-plugins-official, then /claude-security scan this repo. It also works from the desktop app.",
+   "source_type": "post",
+   "tags": [
+    "Claude Security",
+    "plugin",
+    "scan"
+   ],
+   "source_url": "https://x.com/cjav_dev/status/2130342429127581949",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09",
+   "source_id": "x-2130342429127581949"
   }
  ],
  "sources": [
@@ -7575,6 +8056,92 @@
    "date": "2026-12-07",
    "added_at": "2026-12-08T04:56:59-07:00",
    "edition": "2026-12-08"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 8: Connected artifacts",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched): prompt for a shop board from calendar and orders (0:04), the Google Calendar and Asana permission prompt, the live board (0:08), and Ship closing Asana tasks (0:14).",
+   "id": "x-2130461708561027292",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2130461708561027292",
+   "date": "2026-12-08",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 8: Advisor tool (Claude Platform)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched; code frames checked): Sonnet 5.5 executor consulting Opus 5.5 at a fork (0:04), the advisor_20260301 tool config in route.py (0:09), and the response.content blocks (0:14).",
+   "id": "x-2130458262973923762",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2130458262973923762",
+   "date": "2026-12-08",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 8: Worktree isolation",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched): isolation: worktree in .claude/agents/refactorer.md (0:04), .worktreeinclude copying .env into each worktree (0:09), three refactorer agents finishing in separate worktrees (0:13).",
+   "id": "x-2130352615968104923",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2130352615968104923",
+   "date": "2026-12-08",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "type": "video",
+   "title": "QuickBooks in Claude",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 24,
+   "summary": "24-second demo (watched): adding the Intuit QuickBooks plugin (0:01), \"Catch up on my books.\" categorizing the bank feed (0:10), clarifying unsure vendors (0:14), and approving 64 transactions plus a bank rule (0:19).",
+   "id": "x-2130290328305565878",
+   "author": "claudeai",
+   "url": "https://x.com/claudeai/status/2130290328305565878",
+   "date": "2026-12-08",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "type": "article",
+   "title": "Unhobbling agent harnesses (claude.dev blog)",
+   "id": "x-2130377920824877172",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+   "date": "2026-12-08",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130409867181457653",
+   "type": "post",
+   "title": null,
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2130409867181457653",
+   "date": "2026-12-08",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
+  },
+  {
+   "id": "x-2130342429127581949",
+   "type": "post",
+   "title": null,
+   "author": "cjav_dev",
+   "url": "https://x.com/cjav_dev/status/2130342429127581949",
+   "date": "2026-12-08",
+   "added_at": "2026-12-09T04:52:56-07:00",
+   "edition": "2026-12-09"
   }
  ],
  "schema_version": 2
