@@ -149,6 +149,14 @@
   {
    "name": "Mobile & Apple Watch",
    "keywords": []
+  },
+  {
+   "name": "Sheets",
+   "keywords": [
+    "claude sheets",
+    "spreadsheet",
+    "formula"
+   ]
   }
  ],
  "Prompting & context": [
