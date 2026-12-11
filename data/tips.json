@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-10T11:49:01.436Z",
+ "last_run": "2026-12-11T11:47:38.499Z",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -213,6 +213,14 @@
    "edition": "2026-12-10",
    "window": "2026-12-09/2026-12-10",
    "tips_added": 22,
+   "sources_added": 9,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11",
+   "window": "2026-12-10/2026-12-11",
+   "tips_added": 24,
    "sources_added": 9,
    "source_summaries_updated": 0
   }
@@ -7135,6 +7143,502 @@
    "added_at": "2026-12-10T04:52:51-07:00",
    "edition": "2026-12-10",
    "source_id": "x-2130728720180593016"
+  },
+  {
+   "id": "x-2131146941052428369",
+   "posted_at": "2026-12-10T22:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-10",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Give a Managed Agent memory with a memory store",
+   "tip": "Claude Managed Agents sessions start blank unless you attach a memory store. It mounts as a plain folder in the sandbox (/mnt/memory in the demo), the agent reads and writes it like any other files, and every change is kept as a version.",
+   "source_type": "video",
+   "tags": [
+    "memory stores",
+    "Managed Agents",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2131146941052428369",
+   "video_timestamp": "0:04",
+   "source_id": "x-2131146941052428369",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131146941052428369-2",
+   "posted_at": "2026-12-10T22:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-10",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Attach one read-only and one read-write store",
+   "tip": "Pass memory stores in resources when you call client.beta.sessions.create: {\"type\": \"memory_store\", \"memory_store_id\": rules.id, \"access\": \"read_only\"} for house rules, and a second store with \"access\": \"read_write\" plus \"instructions\": \"Check before greeting anyone.\" for what the agent should learn and update.",
+   "source_type": "video",
+   "tags": [
+    "memory stores",
+    "resources",
+    "read_only",
+    "read_write"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2131146941052428369",
+   "video_timestamp": "0:08",
+   "source_id": "x-2131146941052428369",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131094093404975407",
+   "posted_at": "2026-12-10T18:30:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-10",
+   "topic": "Prompting & context",
+   "subcategory": "Memory & dreaming",
+   "title": "Open and edit Claude's memory one topic at a time",
+   "tip": "Claude's memory is now a list of separate topics (work and role, deadlines, people and so on) instead of one long summary. Claude updates them mid-conversation, and you can open, edit or delete any single topic.",
+   "source_type": "video",
+   "tags": [
+    "memory",
+    "topics",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2131094093404975407",
+   "video_timestamp": "0:04",
+   "source_id": "x-2131094093404975407",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131094093404975407-2",
+   "posted_at": "2026-12-10T18:30:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-10",
+   "topic": "Prompting & context",
+   "subcategory": "Memory & dreaming",
+   "title": "Correct or drop a memory in passing",
+   "tip": "Just say it in chat: \"Heads up, reopening slipped to the 15th. And skip my memory of the old caterer\" updated the Deadlines topic and deleted the caterer one, and a brand new chat used the new date right away.",
+   "source_type": "video",
+   "tags": [
+    "memory",
+    "edit memory"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2131094093404975407",
+   "video_timestamp": "0:08",
+   "source_id": "x-2131094093404975407",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131086550280880553",
+   "posted_at": "2026-12-10T18:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-10",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Fold up a detour with Summarize from here",
+   "tip": "/compact squashes everything. Instead, open /rewind, pick the message where the detour began and choose Summarize from here (or Summarize up to here for the other side). You can add context such as \"keep the root cause and the fix\"; your opening brief stays word for word.",
+   "source_type": "video",
+   "tags": [
+    "/rewind",
+    "compaction",
+    "context window",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2131086550280880553",
+   "video_timestamp": "0:08",
+   "source_id": "x-2131086550280880553",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131092474659541373",
+   "posted_at": "2026-12-10T18:23:34Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-10",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Have Duet hand work to Claude Code",
+   "tip": "Claude Duet can start new Claude Code sessions and message ones already running, in the cloud or locally through Remote Control. Tell it to hand a bug report over to Claude Code, or ask how your refactor is going.",
+   "source_type": "post",
+   "tags": [
+    "Claude Duet",
+    "Remote Control",
+    "Claude Code"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2131092474659541373",
+   "source_id": "x-2131090969177334183",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131105499487887415",
+   "posted_at": "2026-12-10T19:15:19Z",
+   "author": "bcherny",
+   "date": "2026-12-10",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Talk through your to-do list with Duet on a walk",
+   "tip": "Boris Cherny talks through his to-do list with Duet on walks; by the time he's back Claude has a working PR or the code has landed. From the same thread you can start a Project or a Claude Code session, or check on one running on your computer.",
+   "source_type": "post",
+   "tags": [
+    "Claude Duet",
+    "voice",
+    "Projects"
+   ],
+   "source_url": "https://x.com/bcherny/status/2131105499487887415",
+   "source_id": "x-2131090969177334183",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131121230786814299",
+   "posted_at": "2026-12-10T20:17:50Z",
+   "author": "dani_avila7",
+   "date": "2026-12-10",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Give every Duet channel a clear purpose",
+   "tip": "Pull in things you made in Claude Desktop when you need to carry context into Duet, and think about which channels you create: giving each one a clear purpose (such as a subscription-reviewer channel) keeps sessions focused.",
+   "source_type": "post",
+   "tags": [
+    "Claude Duet",
+    "channels",
+    "context"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2131121230786814299",
+   "source_id": "x-2131090969177334183",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131108642862854295",
+   "posted_at": "2026-12-10T19:27:49Z",
+   "author": "lydiahallie",
+   "date": "2026-12-10",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Duet starts with your memory, skills and connectors",
+   "tip": "Duet sits above your Claude Code projects and sessions and uses what your Claude account already has: memory (\"Small PRs. Write the test first.\"), skills like /triage or /ship, and connectors such as Slack, email, GitHub, Notion, Sentry and more.",
+   "source_type": "video",
+   "tags": [
+    "Claude Duet",
+    "memory",
+    "skills",
+    "connectors"
+   ],
+   "source_url": "https://x.com/lydiahallie/status/2131108642862854295",
+   "video_timestamp": "0:50",
+   "source_id": "x-2131108642862854295",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131108642862854295-2",
+   "posted_at": "2026-12-10T19:27:49Z",
+   "author": "lydiahallie",
+   "date": "2026-12-10",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Split work into channels instead of one chat",
+   "tip": "Tap + New channel to keep a topic's context scoped (socials, email, an event) rather than putting everything in the main Everything chat.",
+   "source_type": "video",
+   "tags": [
+    "Claude Duet",
+    "channels"
+   ],
+   "source_url": "https://x.com/lydiahallie/status/2131108642862854295",
+   "video_timestamp": "1:04",
+   "source_id": "x-2131108642862854295",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131108642862854295-3",
+   "posted_at": "2026-12-10T19:27:49Z",
+   "author": "lydiahallie",
+   "date": "2026-12-10",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Set up a channel that watches for what affects you",
+   "tip": "\"Let me know when anything across the org could affect developers Like rollouts, deprecations, feedback, bugs or incidents\". Duet replies that it will watch Slack and GitHub and link the source every time. If it pings too much or too little, just tell it.",
+   "source_type": "video",
+   "tags": [
+    "Claude Duet",
+    "monitoring",
+    "notifications"
+   ],
+   "source_url": "https://x.com/lydiahallie/status/2131108642862854295",
+   "video_timestamp": "1:33",
+   "source_id": "x-2131108642862854295",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131108642862854295-4",
+   "posted_at": "2026-12-10T19:27:49Z",
+   "author": "lydiahallie",
+   "date": "2026-12-10",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Schedule a daily catch-up",
+   "tip": "Create a scheduled task such as \"Check Slack and tell me what I missed\" set to Every weekday at 9:00 AM.",
+   "source_type": "video",
+   "tags": [
+    "Claude Duet",
+    "scheduled tasks",
+    "Slack"
+   ],
+   "source_url": "https://x.com/lydiahallie/status/2131108642862854295",
+   "video_timestamp": "1:48",
+   "source_id": "x-2131108642862854295",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131108642862854295-5",
+   "posted_at": "2026-12-10T19:27:49Z",
+   "author": "lydiahallie",
+   "date": "2026-12-10",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Let Duet route a bug from email to the right project",
+   "tip": "Duet can see your laptop's Claude Code sessions. When it spots a bug in an email it asks \"Claude wants to send a message to one of your projects\" with the target project and a drafted fix request; choose Allow once or Decline.",
+   "source_type": "video",
+   "tags": [
+    "Claude Duet",
+    "Remote Control",
+    "permissions"
+   ],
+   "source_url": "https://x.com/lydiahallie/status/2131108642862854295",
+   "video_timestamp": "2:10",
+   "source_id": "x-2131108642862854295",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131108642862854295-6",
+   "posted_at": "2026-12-10T19:27:49Z",
+   "author": "lydiahallie",
+   "date": "2026-12-10",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Ask Duet where everything stands",
+   "tip": "\"Where are all my sessions at?\" lists each session with its state (needs you, ready to merge, has a question, running tests). \"What did we decide about search?\" pulls a past decision back up.",
+   "source_type": "video",
+   "tags": [
+    "Claude Duet",
+    "status",
+    "recall"
+   ],
+   "source_url": "https://x.com/lydiahallie/status/2131108642862854295",
+   "video_timestamp": "2:49",
+   "source_id": "x-2131108642862854295",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131108642862854295-7",
+   "posted_at": "2026-12-10T19:27:49Z",
+   "author": "lydiahallie",
+   "date": "2026-12-10",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Clear pending replies before you log off",
+   "tip": "Ask who is waiting on a reply from you, then \"Can you draft all three?\". Edit any draft with Edit draft before you press Send on each.",
+   "source_type": "video",
+   "tags": [
+    "Claude Duet",
+    "email",
+    "drafts"
+   ],
+   "source_url": "https://x.com/lydiahallie/status/2131108642862854295",
+   "video_timestamp": "3:05",
+   "source_id": "x-2131108642862854295",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131108642862854295-8",
+   "posted_at": "2026-12-10T19:27:49Z",
+   "author": "lydiahallie",
+   "date": "2026-12-10",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Start Duet with Slack, email and Remote Control",
+   "tip": "To get started, connect Slack and email, add your projects, and turn on Remote Control so Duet can reach your laptop's sessions; Lydia strongly recommends that toggle.",
+   "source_type": "video",
+   "tags": [
+    "Claude Duet",
+    "setup",
+    "Remote Control"
+   ],
+   "source_url": "https://x.com/lydiahallie/status/2131108642862854295",
+   "video_timestamp": "3:34",
+   "source_id": "x-2131108642862854295",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131114528100237504",
+   "posted_at": "2026-12-10T19:51:12Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-10",
+   "topic": "Claude Code",
+   "subcategory": "PR review & shipping",
+   "title": "Try Claude Approvals in observe mode first",
+   "tip": "Claude Approvals (beta on Team and Enterprise) starts from a policy file such as .claude/approvals.yml that sets which PRs Claude can approve and who signs off (example rule: paths [\"**\"], verdict claude: comments, seats: 2, advisory [claude/code_review]). With mode: observe it only reports what it would decide on real PRs; delete that line to start enforcing.",
+   "source_type": "post",
+   "tags": [
+    "Claude Approvals",
+    "approvals.yml",
+    "observe mode"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2131114528100237504",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11",
+   "source_id": "x-2131114528100237504"
+  },
+  {
+   "id": "x-2131062331207569431",
+   "posted_at": "2026-12-10T16:23:47Z",
+   "author": "claudeai",
+   "date": "2026-12-10",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Follow every Claude launch in one changelog",
+   "tip": "claude.com/changelog lists what's new across the Claude apps, Claude Code and the Claude Platform. Filter by product or launch stage (also feature, surface, model and more), search updates, or subscribe by RSS with Copy link.",
+   "source_type": "post",
+   "tags": [
+    "changelog",
+    "RSS"
+   ],
+   "source_url": "https://x.com/claudeai/status/2131062331207569431",
+   "related_urls": [
+    "https://claude.com/changelog"
+   ],
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11",
+   "source_id": "x-2131062331207569431"
+  },
+  {
+   "id": "x-2131038056245272626",
+   "posted_at": "2026-12-10T14:47:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-10",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Add short-lived gateway headers with customHeadersHelper",
+   "tip": "Claude Code 2.1.341 adds customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token.",
+   "source_type": "post",
+   "tags": [
+    "2.1.341",
+    "customHeadersHelper",
+    "gateway"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2131038056245272626",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11",
+   "source_id": "x-2131038056245272626"
+  },
+  {
+   "id": "x-2131038056245272626-2",
+   "posted_at": "2026-12-10T14:47:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-10",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Raise the background command limit in settings, not the shell",
+   "tip": "Background commands longer than the max timeout (default 600000 ms, max 7200000 ms) are cut off. Raise it with BASH_MAX_TIMEOUT_MS in Claude Code's settings or environment; exporting it inside a shell command has no effect.",
+   "source_type": "post",
+   "tags": [
+    "2.1.341",
+    "BASH_MAX_TIMEOUT_MS",
+    "background"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2131038056245272626",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11",
+   "source_id": "x-2131038056245272626"
+  },
+  {
+   "id": "x-2131038056245272626-3",
+   "posted_at": "2026-12-10T14:47:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-10",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Sandboxed commands no longer see your saved logins",
+   "tip": "Since 2.1.341 sandboxed commands don't read saved SSH, cloud and similar logins by default. Allow one with sandbox.filesystem.allowRead, or all with sandbox.credentials.preset set to \"none\".",
+   "source_type": "post",
+   "tags": [
+    "2.1.341",
+    "sandbox",
+    "credentials"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2131038056245272626",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11",
+   "source_id": "x-2131038056245272626"
+  },
+  {
+   "id": "x-2131038056245272626-4",
+   "posted_at": "2026-12-10T14:47:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-10",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Give feedback straight from plan approval",
+   "tip": "In 2.1.341, if you start typing while \"Yes\" is selected on a plan, your words go to Claude as feedback.",
+   "source_type": "post",
+   "tags": [
+    "2.1.341",
+    "plan mode"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2131038056245272626",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11",
+   "source_id": "x-2131038056245272626"
+  },
+  {
+   "id": "x-2131038056245272626-5",
+   "posted_at": "2026-12-10T14:47:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-10",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Let claude -p continue another account's session",
+   "tip": "claude -p now stops before continuing another account's or API key's session (rolling out). Pass --allow-account-switch or set CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to let it continue. If an MCP provider accepts only one sign-in port, set it with --callback-port.",
+   "source_type": "post",
+   "tags": [
+    "2.1.341",
+    "claude -p",
+    "MCP",
+    "--callback-port"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2131038056245272626",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11",
+   "source_id": "x-2131038056245272626"
+  },
+  {
+   "id": "x-2131268806240600537",
+   "posted_at": "2026-12-11T06:04:15Z",
+   "author": "dani_avila7",
+   "date": "2026-12-10",
+   "topic": "Claude Code",
+   "subcategory": "Remote & mobile access",
+   "title": "Run Claude Code in a Vercel Sandbox from your phone with Rex",
+   "tip": "Connect Rex to a Vercel Sandbox, run Claude Code in it, and shut the sandbox down when you're done, all from your phone.",
+   "source_type": "post",
+   "tags": [
+    "Rex",
+    "Vercel Sandbox",
+    "mobile"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2131268806240600537",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11",
+   "source_id": "x-2131268806240600537"
   }
  ],
  "sources": [
@@ -8743,6 +9247,120 @@
    "date": "2026-12-09",
    "added_at": "2026-12-10T04:52:51-07:00",
    "edition": "2026-12-10"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 10: Memory stores (Claude Platform)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched; code frame checked): memory mounted as a folder with read_only and read_write stores (0:04), the sessions.create resources code (0:08), and a new session reading a regular's file a week later (0:15).",
+   "id": "x-2131146941052428369",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2131146941052428369",
+   "date": "2026-12-10",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 10: Memory as topics",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched): the Your memory topic list (0:04), updating and deleting memories in passing (0:08), and a new chat already using them (0:13).",
+   "id": "x-2131094093404975407",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2131094093404975407",
+   "date": "2026-12-10",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 10: Summarize from here (Claude Code)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched; menu frame checked): a detour filling the context window, /rewind with Summarize from here and an added note (0:08), and the brief kept word for word (0:13).",
+   "id": "x-2131086550280880553",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2131086550280880553",
+   "date": "2026-12-10",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "type": "video",
+   "title": "Claude Duet is out of research preview",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 97,
+   "summary": "97-second launch film (watched): a day with Duet drafting a briefing, a weekly update and meeting moves from short spoken requests. Promo only; tips here come from the Anthropic posts grouped in.",
+   "id": "x-2131090969177334183",
+   "author": "claudeai",
+   "url": "https://x.com/claudeai/status/2131090969177334183",
+   "date": "2026-12-10",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "type": "video",
+   "title": "Lydia Hallie: how I use Claude Duet (vs. Claude Code Projects)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 225,
+   "summary": "3:45 talk with UI mockups (watched): account memory, skills and connectors (0:50), channels (1:04), a watch channel (1:33), scheduled tasks (1:48), laptop sessions and messaging projects (2:10), status and recall questions (2:49), end-of-day drafts (3:05) and setup (3:34).",
+   "id": "x-2131108642862854295",
+   "author": "lydiahallie",
+   "url": "https://x.com/lydiahallie/status/2131108642862854295",
+   "date": "2026-12-10",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code 2.1.341 release card",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 40,
+   "summary": "40-second release card (watched): 90 CLI changes and 1 prompt change, plus the three highlights. Tips come from the changelog thread.",
+   "id": "x-2131038056245272626",
+   "author": "ClaudeCodeLog",
+   "url": "https://x.com/ClaudeCodeLog/status/2131038056245272626",
+   "date": "2026-12-10",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131114528100237504",
+   "type": "post",
+   "title": null,
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2131114528100237504",
+   "date": "2026-12-10",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131062331207569431",
+   "type": "post",
+   "title": null,
+   "author": "claudeai",
+   "url": "https://x.com/claudeai/status/2131062331207569431",
+   "date": "2026-12-10",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
+  },
+  {
+   "id": "x-2131268806240600537",
+   "type": "post",
+   "title": null,
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2131268806240600537",
+   "date": "2026-12-10",
+   "added_at": "2026-12-11T04:51:13-07:00",
+   "edition": "2026-12-11"
   }
  ],
  "schema_version": 2

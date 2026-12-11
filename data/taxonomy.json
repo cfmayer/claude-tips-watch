@@ -157,6 +157,14 @@
     "spreadsheet",
     "formula"
    ]
+  },
+  {
+   "name": "Duet",
+   "keywords": [
+    "claude duet",
+    "duet",
+    "channel"
+   ]
   }
  ],
  "Prompting & context": [
