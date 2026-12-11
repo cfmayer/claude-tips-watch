@@ -112,6 +112,7 @@ def head(title, desc, path, depth):
 def foot(depth):
     pre = "../" * depth
     return f"""<footer class="foot"><div class="wrap">
+<p class="hubl"><a href="https://cfmayer.github.io/ai-clearinghouse/" target="_blank" rel="noopener">Part of the AI Clearinghouse ↗</a></p>
 <p>{TITLE} is compiled from public posts and videos on X and YouTube. Each tip is paraphrased and links to its exact source. Last updated {e(last_run_label)}. <a href="{BASE}feed.xml">Atom feed</a> · <a href="{pre}data/tips.json">tips.json</a></p>
 </div></footer>
 </body></html>
