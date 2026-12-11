@@ -168,7 +168,7 @@ def card(s, place=None):
     ident = f'data-mirror="s-{e(s["id"])}"' if place else f'id="s-{e(s["id"])}"'
     attrs = (f'{ident} class="card{" compact" if compact else ""}{" mirror" if place else ""}" data-type="{e(typ)}" data-author="{e(s["author"])}" '
              f'data-edition="{e(s["edition"])}" data-topic="{e(hm[0])}" data-subcat="{e(hm[0] + "|" + hm[1])}" data-head="{e(head_search)}" data-n="{len(ts)}"')
-    meta = f'<div class="meta"><span class="type {e(typ)}">{e(label)}</span> <span>@{e(s["author"])}</span> <time datetime="{e(date)}">{dlabel(date)}</time> <span class="badge ed" title="Edition that first added this">{e(dlabel(s["edition"], False))} edition</span></div>'
+    meta = f'<div class="meta"><span class="type {e(typ)}">{e(label)}</span> <a class="author" href="https://x.com/{e(s["author"])}" target="_blank" rel="noopener" title="@{e(s["author"])} on X">@{e(s["author"])}</a> <time datetime="{e(date)}">{dlabel(date)}</time> <span class="badge ed" title="Edition that first added this">{e(dlabel(s["edition"], False))} edition</span></div>'
     srcline = f'<p class="src"><a href="{e(s["url"])}" target="_blank" rel="noopener">{link_text} ↗</a>{shared}</p>'
     if compact:
         t = ts[0]
