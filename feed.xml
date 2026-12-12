@@ -5,8 +5,86 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-11T11:47:38.499000+00:00</updated>
+  <updated>2026-12-12T11:56:08.034000+00:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude Code › Releases &amp; changelog: Claude Code 2.1.346 release card</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2131563675374743689"/>
+    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2131563675374743689"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2131563675374743689</id>
+    <published>2026-12-12T01:35:57Z</published>
+    <updated>2026-12-12T04:58:26-07:00</updated>
+    <author><name>@ClaudeCodeLog</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>42-second release card (watched): 83 CLI changes and 2 prompt changes, plus the three highlights. Tips come from the changelog thread.
+• Let sandboxed commands clone or create git repos (macOS): Claude Code 2.1.346 adds sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project.
+• Run npm ci for Claude Code outside the sandbox: The sandbox on macOS and Linux now keeps Claude Code&#x27;s own program read-only. If your project installs Claude Code or the Agent SDK, run npm ci or update that package outside the sandbox.
+• Put system prompts on OpenTelemetry spans: Set OTEL_LOG_SYSTEM_PROMPTS to put custom and appended system prompts on OpenTelemetry trace spans (off by default). Spans now also carry error.type, request settings and tool names, and failed turns get status error, so check dashboards and alerts that count it.
+• Big background MCP results go to a file: Results of background MCP tools over 50,000 characters are now saved to a file to use less context; an MCP tool can raise this limit with anthropic/maxResultSizeChars.
+• claude mcp get now hides secrets: claude mcp get hides secret header and environment values such as Authorization tokens; scripts that read them now get [REDACTED].
+• claude -p exits 1 when a skill&#x27;s prompt can&#x27;t be built: With text or JSON output, claude -p now exits with status 1 (not 0) when a skill or custom command can&#x27;t build its prompt, for example when its shell command fails. Scripts can check the exit code.
+• Bash commands can use your shell aliases and functions: Claude Code&#x27;s Bash commands can now use aliases and functions from your shell profile. (Source: https://x.com/ClaudeCodeLog/status/2131563675374743689)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Caching &amp; cost: Advent of Claude Day 11: Per-message effort (Claude Platform)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2131494241884889199"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2131494241884889199"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2131494241884889199</id>
+    <published>2026-12-11T21:00:03Z</published>
+    <updated>2026-12-12T04:58:26-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>22-second animated clip (watched; code frame checked): high vs low effort in one conversation with the cache kept (0:04), the empty system message with output_config (0:10), and why the cached prefix stays byte-identical (0:15).
+• 0:04 Plan at high effort, do chores at low, keep the cache: Use high effort for planning and review and low for chores like renames, imports and changelogs in the same conversation. Editing the top-level effort setting can change the prefix and miss the prompt cache; one appended per-message effort message keeps the cached prefix byte-identical, so the cache still hits.
+• 0:10 Change effort mid-conversation with an empty system message: To switch effort partway through a conversation, send the beta &quot;mid-conversation-output-config-2026-07-01&quot; and add a message {&quot;role&quot;: &quot;system&quot;, &quot;content&quot;: [], &quot;output_config&quot;: {&quot;effort&quot;: &quot;low&quot;}} right before the user turn it should apply to. The request&#x27;s top-level output_config can stay at &quot;high&quot;. (Source: https://x.com/adocomplete/status/2131494241884889199)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Desktop apps &amp; artifacts: Advent of Claude Day 11: Background computer use</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2131479138028392622"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2131479138028392622"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2131479138028392622</id>
+    <published>2026-12-11T20:00:02Z</published>
+    <updated>2026-12-12T04:58:26-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>22-second animated clip (watched): connector, then browser, then the app (0:04), the per-app Allow prompt (0:09), and Claude filling LabelMaker behind while you write in front (0:13).
+• 0:04 Each app needs its own Allow; screen use comes last: Claude tries a connector first, then a browser, and only uses the app itself when neither works. Before it touches each new app it asks (&quot;Claude wants to use LabelMaker&quot; with Allow / Don&#x27;t allow).
+• 0:13 Let Claude work in a desktop app in the background: On macOS 15 or later, Claude can use your desktop apps from background windows while you keep typing in front; it leaves your pointer and keyboard alone. Example prompt: &quot;Put these 12 names into LabelMaker. Stop before printing&quot; with a names.csv attached. (Source: https://x.com/adocomplete/status/2131479138028392622)</summary>
+  </entry>
+  <entry>
+    <title>Verification &amp; security › Sandboxing: The Claude Code sandbox is a safety net, not a security boundary</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2131464844360716666"/>
+    <link rel="related" href="https://x.com/lydiahallie/status/2131464844360716666"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2131464844360716666</id>
+    <published>2026-12-11T19:03:14Z</published>
+    <updated>2026-12-12T04:58:26-07:00</updated>
+    <author><name>@lydiahallie</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• The Claude Code sandbox is a safety net, not a security boundary: /sandbox only limits where shell commands (npm, git, curl and so on) can write and connect. Read/Edit/Write, MCP servers, hooks, commands allowed to skip the sandbox, web fetch and search, and computer use are not sandboxed. For stronger isolation, run Claude Code in a container or VM. (Source: https://x.com/lydiahallie/status/2131464844360716666)</summary>
+  </entry>
+  <entry>
+    <title>Verification &amp; security › Verification: Advent of Claude Day 11: Computer use in the Claude Code CLI</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2131464039876444447"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2131464039876444447"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2131464039876444447</id>
+    <published>2026-12-11T19:00:02Z</published>
+    <updated>2026-12-12T04:58:26-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>22-second animated clip (watched; terminal frame checked): build and launch prompt with the control permission (0:04), Claude driving the app&#x27;s controls and finding a crash (0:08), and the fix plus relaunch (0:14).
+• 0:04 Have Claude Code launch and click through the app it built: Computer use in the Claude Code CLI lets the same session that wrote your app run it and check what only shows on screen. Prompt &quot;Build SnowGlobe, launch it and click through every tab&quot;; after xcodebuild it asks &quot;Let Claude control SnowGlobe?&quot; (Allow for this session), drives the controls, finds the crash, fixes it and relaunches to confirm. (Source: https://x.com/adocomplete/status/2131464039876444447)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Managed Agents: Audit a Managed Agents account for orphaned resources</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2131446809339814240"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2131446809339814240"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2131446809339814240</id>
+    <published>2026-12-11T17:51:34Z</published>
+    <updated>2026-12-12T04:58:26-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-12"/>
+    <summary>• Audit a Managed Agents account for orphaned resources: dani_avila7&#x27;s cma-orphaned-resources skill audits your Claude Managed Agents account read-only for duplicate agents, environments and files, sessions pointing at deleted or archived resources, sessions idle for 30+ days, archived agents with active sessions and unused resources. It checks dependencies and writes a Markdown report with proposed cleanup; nothing is archived or deleted without your approval. Install: npx claude-code-templates@latest --skill development/cma-orphaned-resources (Source: https://x.com/dani_avila7/status/2131446809339814240)</summary>
+  </entry>
   <entry>
     <title>Claude Code › Remote &amp; mobile access: Run Claude Code in a Vercel Sandbox from your phone with Rex</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2131268806240600537"/>
@@ -723,88 +801,5 @@
     <summary>26-second animated clip (watched): /remote-control in the terminal (0:08), the session continues on the phone (0:11), tests run, and an Allow git push? prompt is approved from the phone (0:17).
 • 0:08 Type /remote-control to carry a local Claude Code session to your phone: Run /remote-control in a session; it reports &quot;Continue here, on your phone, or at claude.ai/code&quot;. The same session continues in the Claude app or browser while your files, MCP servers and tools stay on your machine.
 • 0:17 Approve permission prompts from your phone during Remote Control: When Claude needs a decision (the demo asks &quot;Allow git push?&quot;), the Remote Control session shows Allow and Deny buttons on the phone, so a run that tests and pushes can keep going while you&#x27;re away from the desk. (Source: https://x.com/adocomplete/status/2128536225141371041)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Desktop apps &amp; artifacts: Artifact desktop apps on Ubuntu and Debian</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128521769292317172"/>
-    <link rel="related" href="https://x.com/felixrieseberg/status/2128521769292317172"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128521769292317172</id>
-    <published>2026-12-03T16:08:30Z</published>
-    <updated>2026-12-04T04:54:06-07:00</updated>
-    <author><name>@felixrieseberg</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>• Install artifact desktop apps on Ubuntu and Debian too: Artifacts installed as cross-platform desktop apps (Install as app) are now supported on Ubuntu and Debian, not just Mac and Windows. (Source: https://x.com/felixrieseberg/status/2128521769292317172)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Mobile &amp; Apple Watch: Claude for Apple Watch</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128507514912407674"/>
-    <link rel="related" href="https://x.com/claudeai/status/2128507514912407674"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128507514912407674</id>
-    <published>2026-12-03T15:11:51Z</published>
-    <updated>2026-12-04T04:54:06-07:00</updated>
-    <author><name>@claudeai</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>8-second promo (watched): the watch app cycling through Talking, Listening and Thinking states, with mic and end buttons; no setup steps shown.
-• Talk to Claude from your Apple Watch: Claude is on Apple Watch on all plans: start a voice conversation from your wrist or continue a recent one. Update the Claude app on your iPhone to get it. (Source: https://x.com/claudeai/status/2128507514912407674)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › CLIs &amp; SDKs: Which Anthropic tool should you use, and when? ant, claude -p or the Agent SDK</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128302951923929180"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2128302951923929180"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128302951923929180</id>
-    <published>2026-12-03T01:39:00Z</published>
-    <updated>2026-12-03T04:55:11-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-03"/>
-    <summary>• Pick ant, claude -p or the Agent SDK with three questions: If your script already has all the context and knows what to ask, use ant (the Claude API CLI): cheapest and most predictable. If Claude needs to search, read or run things in a repo, use claude -p with explicit tools and permissions. If the task lives inside an app and you need to control every step from code, use the Claude Agent SDK.
-• Call the Claude API from the shell with ant: ant is the official Claude API CLI: install with brew install anthropics/tap/ant and sign in with ant auth login (OAuth against the Console, no API key). Every API resource is a subcommand (ant messages create, ant models list, ant files upload), a path prefixed with @ inlines the file, and --transform filters the response without jq, e.g. ant models list --transform id --raw-output. ant never opens files on its own: it&#x27;s one API call.
-• Give an @file its own content block in ant: The @ prefix only expands when the path is the whole field value; inside a sentence it is sent as literal text. Put the file in its own content block.
-• Restrict claude -p with --tools, not --allowedTools: --allowedTools only pre-approves the tools you name; it doesn&#x27;t remove the rest (dani_avila7&#x27;s run used Bash anyway under auto mode). To really restrict a headless run, use --tools &quot;Read,Grep,Glob&quot; (removes every built-in tool you don&#x27;t name), add --strict-mcp-config because MCP tools stay, and pass --permission-mode default so it doesn&#x27;t inherit the mode from your settings. Changing the tool list also changes the prompt prefix: that run wrote over 10x as much to the prompt cache and cost USD 2.10 instead of 0.21.
-• Use claude -p --bare in CI on code you don&#x27;t control: claude -p loads the repo&#x27;s hooks and MCP servers without the trust dialog. In CI on untrusted code, use --bare: it skips the repo&#x27;s hooks, skills, MCP servers and CLAUDE.md, and needs an API key (ANTHROPIC_API_KEY). The article notes the docs say --bare will become the default for -p.
-• In the Agent SDK, canUseTool only sees calls that would ask for permission: The Agent SDK&#x27;s canUseTool callback only fires when a tool would ask for permission, so Read and even a read-only ls | grep never reached it. To see or block every call, use a PreToolUse hook, or pass tools: [&#x27;Read&#x27;, &#x27;Grep&#x27;, &#x27;Glob&#x27;] so the other tools don&#x27;t exist. The SDK bundles its own Claude Code binary rather than using the claude in your terminal. (Source: https://x.com/dani_avila7/status/2128302951923929180)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: Claude Code 2.1.335 release highlights (unofficial changelog)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128285587295600651"/>
-    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2128285587295600651"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128285587295600651</id>
-    <published>2026-12-03T00:30:00Z</published>
-    <updated>2026-12-03T04:55:11-07:00</updated>
-    <author><name>@ClaudeCodeLog</name></author>
-    <category term="edition-2026-12-03"/>
-    <summary>36-second animated release card (watched): 2.1.335 with 36 flag, 125 CLI and 1 prompt change; highlights: claude mcp add --web (0:15) and org gateway sign-in via /login over SSH or headless Linux (0:21). Details in the thread.
-• Use claude mcp add --web to register a remote MCP server as a claude.ai connector: Claude Code 2.1.335 adds claude mcp add --web, which adds a remote MCP server as a claude.ai connector from your terminal, on paid plans.
-• Finish an org gateway sign-in with /login over SSH or on headless Linux: From 2.1.335, signing in to your organization&#x27;s gateway through its identity provider can be finished from /login, over SSH or on Linux with no display.
-• Run /claude-api harness-audit to find agent code written for older models: 2.1.335 adds /claude-api harness-audit, which looks for agent harness code written for older models (loop limits, sub-agents, context management, injected reminders, session-start code) and proposes fixes as a diff.
-• Tab-complete arguments for /model, /effort, /mcp and more: 2.1.335 adds Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments. In these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row.
-• Click a file path in a reply to open the file beside the chat: In fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see that file beside the chat at the line named (2.1.335).
-• Use the new Interrupt hook event to react when a turn is stopped: 2.1.335 adds an Interrupt hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it.
-• Open the desktop app from Linux with /desktop or claude --desktop: 2.1.335 adds /desktop and claude --desktop on Linux desktops. (Source: https://x.com/ClaudeCodeLog/status/2128285587295600651)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Caching &amp; cost: Advent of Claude Day 2: Cache diagnostics</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128281460390195571"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2128281460390195571"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128281460390195571</id>
-    <published>2026-12-03T00:13:36Z</published>
-    <updated>2026-12-03T04:55:11-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-03"/>
-    <summary>26-second animated clip (watched): a chat bot&#x27;s turn 3 misses the cache; passing diagnostics with the previous message id returns model_changed (0:08-0:14), and pinning the model restores the cache read (0:17).
-• 0:08 Pass the previous response id in diagnostics to find out why the prompt cache missed: When a turn suddenly reads nothing from the prompt cache, add diagnostics={&quot;previous_message_id&quot;: r2.id} (the id of the previous response) to the request. The API compares the two requests (model, system, tools, messages) and names the first thing that changed; in the demo it returned model_changed with about 41,850 input tokens missed.
-• 0:17 Keep the model fixed across turns so a router doesn&#x27;t break the cache: In the demo a router (model=pick_model(question)) swapped Opus for Haiku on turn 3, so the whole prompt was written to the cache again. Pinning one model in client.messages.create brought turn 3 back to a cache read (40,980 tokens) with diagnostics: None. (Source: https://x.com/adocomplete/status/2128281460390195571)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Skills: Advent of Claude Day 2: Record a skill in Cowork</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128204195820175467"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2128204195820175467"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128204195820175467</id>
-    <published>2026-12-02T19:06:35Z</published>
-    <updated>2026-12-03T04:55:11-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-03"/>
-    <summary>26-second animated clip (watched): in Cowork, + &gt; Record a skill (0:04), record the task with voice (0:09), review and Save the proposed skill (0:14), reuse it on a new spreadsheet the next week (0:19).
-• 0:04 Record a skill in Cowork by doing the task once while you talk it through: In Cowork on the Mac, click + in the message box and pick Record a skill, choose your microphone and click Start recording. Do the job on screen while narrating the rules (the demo says &quot;skip anything handmade&quot; and &quot;always end in .50&quot;); Claude captures the screen, clicks, typing and voice, then click Done.
-• 0:14 Check the rules Claude proposes from the recording, then Save and reuse the skill: After recording, Claude shows a New skill from recording card listing the rules it understood (sort by arrival date, skip handmade items, round up to .50); click Save. In a later session just attach the new file and ask, and the saved skill applies the same rules. (Source: https://x.com/adocomplete/status/2128204195820175467)</summary>
   </entry>
 </feed>

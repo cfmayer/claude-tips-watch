@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-11T11:47:38.499Z",
+ "last_run": "2026-12-12T11:56:08.034Z",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -222,6 +222,14 @@
    "window": "2026-12-10/2026-12-11",
    "tips_added": 24,
    "sources_added": 9,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12",
+   "window": "2026-12-11/2026-12-12",
+   "tips_added": 14,
+   "sources_added": 6,
    "source_summaries_updated": 0
   }
  ],
@@ -7639,6 +7647,299 @@
    "added_at": "2026-12-11T04:51:13-07:00",
    "edition": "2026-12-11",
    "source_id": "x-2131268806240600537"
+  },
+  {
+   "id": "x-2131494241884889199",
+   "posted_at": "2026-12-11T21:00:03Z",
+   "author": "adocomplete",
+   "date": "2026-12-11",
+   "topic": "Claude API & platform",
+   "subcategory": "Caching & cost",
+   "title": "Change effort mid-conversation with an empty system message",
+   "tip": "To switch effort partway through a conversation, send the beta \"mid-conversation-output-config-2026-07-01\" and add a message {\"role\": \"system\", \"content\": [], \"output_config\": {\"effort\": \"low\"}} right before the user turn it should apply to. The request's top-level output_config can stay at \"high\".",
+   "source_type": "video",
+   "tags": [
+    "effort",
+    "output_config",
+    "beta",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2131494241884889199",
+   "video_timestamp": "0:10",
+   "source_id": "x-2131494241884889199",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131494241884889199-2",
+   "posted_at": "2026-12-11T21:00:03Z",
+   "author": "adocomplete",
+   "date": "2026-12-11",
+   "topic": "Claude API & platform",
+   "subcategory": "Caching & cost",
+   "title": "Plan at high effort, do chores at low, keep the cache",
+   "tip": "Use high effort for planning and review and low for chores like renames, imports and changelogs in the same conversation. Editing the top-level effort setting can change the prefix and miss the prompt cache; one appended per-message effort message keeps the cached prefix byte-identical, so the cache still hits.",
+   "source_type": "video",
+   "tags": [
+    "effort",
+    "prompt caching",
+    "cost"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2131494241884889199",
+   "video_timestamp": "0:04",
+   "source_id": "x-2131494241884889199",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131479138028392622",
+   "posted_at": "2026-12-11T20:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-11",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Let Claude work in a desktop app in the background",
+   "tip": "On macOS 15 or later, Claude can use your desktop apps from background windows while you keep typing in front; it leaves your pointer and keyboard alone. Example prompt: \"Put these 12 names into LabelMaker. Stop before printing\" with a names.csv attached.",
+   "source_type": "video",
+   "tags": [
+    "computer use",
+    "background",
+    "macOS",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2131479138028392622",
+   "video_timestamp": "0:13",
+   "source_id": "x-2131479138028392622",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131479138028392622-2",
+   "posted_at": "2026-12-11T20:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-11",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Each app needs its own Allow; screen use comes last",
+   "tip": "Claude tries a connector first, then a browser, and only uses the app itself when neither works. Before it touches each new app it asks (\"Claude wants to use LabelMaker\" with Allow / Don't allow).",
+   "source_type": "video",
+   "tags": [
+    "computer use",
+    "permissions",
+    "connectors"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2131479138028392622",
+   "video_timestamp": "0:04",
+   "source_id": "x-2131479138028392622",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131464039876444447",
+   "posted_at": "2026-12-11T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-11",
+   "topic": "Verification & security",
+   "subcategory": "Verification",
+   "title": "Have Claude Code launch and click through the app it built",
+   "tip": "Computer use in the Claude Code CLI lets the same session that wrote your app run it and check what only shows on screen. Prompt \"Build SnowGlobe, launch it and click through every tab\"; after xcodebuild it asks \"Let Claude control SnowGlobe?\" (Allow for this session), drives the controls, finds the crash, fixes it and relaunches to confirm.",
+   "source_type": "video",
+   "tags": [
+    "computer use",
+    "Claude Code CLI",
+    "Swift",
+    "testing",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2131464039876444447",
+   "video_timestamp": "0:04",
+   "source_id": "x-2131464039876444447",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131464844360716666",
+   "posted_at": "2026-12-11T19:03:14Z",
+   "author": "lydiahallie",
+   "date": "2026-12-11",
+   "topic": "Verification & security",
+   "subcategory": "Sandboxing",
+   "title": "The Claude Code sandbox is a safety net, not a security boundary",
+   "tip": "/sandbox only limits where shell commands (npm, git, curl and so on) can write and connect. Read/Edit/Write, MCP servers, hooks, commands allowed to skip the sandbox, web fetch and search, and computer use are not sandboxed. For stronger isolation, run Claude Code in a container or VM.",
+   "source_type": "post",
+   "tags": [
+    "sandbox",
+    "security",
+    "containers"
+   ],
+   "source_url": "https://x.com/lydiahallie/status/2131464844360716666",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131464844360716666"
+  },
+  {
+   "id": "x-2131563675374743689",
+   "posted_at": "2026-12-12T01:35:57Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-11",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Let sandboxed commands clone or create git repos (macOS)",
+   "tip": "Claude Code 2.1.346 adds sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project.",
+   "source_type": "post",
+   "tags": [
+    "sandbox",
+    "settings",
+    "git",
+    "2.1.346"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2131563675374743689",
+   "source_id": "x-2131563675374743689",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131563687781507575",
+   "posted_at": "2026-12-12T01:36:00Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-11",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Run npm ci for Claude Code outside the sandbox",
+   "tip": "The sandbox on macOS and Linux now keeps Claude Code's own program read-only. If your project installs Claude Code or the Agent SDK, run npm ci or update that package outside the sandbox.",
+   "source_type": "post",
+   "tags": [
+    "sandbox",
+    "Agent SDK",
+    "npm",
+    "2.1.346"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2131563687781507575",
+   "source_id": "x-2131563675374743689",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131563687781507575-2",
+   "posted_at": "2026-12-12T01:36:00Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-11",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Put system prompts on OpenTelemetry spans",
+   "tip": "Set OTEL_LOG_SYSTEM_PROMPTS to put custom and appended system prompts on OpenTelemetry trace spans (off by default). Spans now also carry error.type, request settings and tool names, and failed turns get status error, so check dashboards and alerts that count it.",
+   "source_type": "post",
+   "tags": [
+    "OpenTelemetry",
+    "observability",
+    "2.1.346"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2131563687781507575",
+   "source_id": "x-2131563675374743689",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131563687781507575-3",
+   "posted_at": "2026-12-12T01:36:00Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-11",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Big background MCP results go to a file",
+   "tip": "Results of background MCP tools over 50,000 characters are now saved to a file to use less context; an MCP tool can raise this limit with anthropic/maxResultSizeChars.",
+   "source_type": "post",
+   "tags": [
+    "MCP",
+    "context window",
+    "2.1.346"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2131563687781507575",
+   "source_id": "x-2131563675374743689",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131563687781507575-4",
+   "posted_at": "2026-12-12T01:36:00Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-11",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "claude mcp get now hides secrets",
+   "tip": "claude mcp get hides secret header and environment values such as Authorization tokens; scripts that read them now get [REDACTED].",
+   "source_type": "post",
+   "tags": [
+    "MCP",
+    "secrets",
+    "2.1.346"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2131563687781507575",
+   "source_id": "x-2131563675374743689",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131563687781507575-5",
+   "posted_at": "2026-12-12T01:36:00Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-11",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "claude -p exits 1 when a skill's prompt can't be built",
+   "tip": "With text or JSON output, claude -p now exits with status 1 (not 0) when a skill or custom command can't build its prompt, for example when its shell command fails. Scripts can check the exit code.",
+   "source_type": "post",
+   "tags": [
+    "claude -p",
+    "skills",
+    "scripting",
+    "2.1.346"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2131563687781507575",
+   "source_id": "x-2131563675374743689",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131563718131486736",
+   "posted_at": "2026-12-12T01:36:07Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-11",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Bash commands can use your shell aliases and functions",
+   "tip": "Claude Code's Bash commands can now use aliases and functions from your shell profile.",
+   "source_type": "post",
+   "tags": [
+    "Bash",
+    "shell profile",
+    "2.1.346"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2131563718131486736",
+   "source_id": "x-2131563675374743689",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131446809339814240",
+   "posted_at": "2026-12-11T17:51:34Z",
+   "author": "dani_avila7",
+   "date": "2026-12-11",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Audit a Managed Agents account for orphaned resources",
+   "tip": "dani_avila7's cma-orphaned-resources skill audits your Claude Managed Agents account read-only for duplicate agents, environments and files, sessions pointing at deleted or archived resources, sessions idle for 30+ days, archived agents with active sessions and unused resources. It checks dependencies and writes a Markdown report with proposed cleanup; nothing is archived or deleted without your approval. Install: npx claude-code-templates@latest --skill development/cma-orphaned-resources",
+   "source_type": "post",
+   "tags": [
+    "Managed Agents",
+    "skills",
+    "cleanup",
+    "claude-code-templates"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2131446809339814240",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12",
+   "source_id": "x-2131446809339814240"
   }
  ],
  "sources": [
@@ -9361,6 +9662,82 @@
    "date": "2026-12-10",
    "added_at": "2026-12-11T04:51:13-07:00",
    "edition": "2026-12-11"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 11: Per-message effort (Claude Platform)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched; code frame checked): high vs low effort in one conversation with the cache kept (0:04), the empty system message with output_config (0:10), and why the cached prefix stays byte-identical (0:15).",
+   "id": "x-2131494241884889199",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2131494241884889199",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 11: Background computer use",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched): connector, then browser, then the app (0:04), the per-app Allow prompt (0:09), and Claude filling LabelMaker behind while you write in front (0:13).",
+   "id": "x-2131479138028392622",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2131479138028392622",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 11: Computer use in the Claude Code CLI",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched; terminal frame checked): build and launch prompt with the control permission (0:04), Claude driving the app's controls and finding a crash (0:08), and the fix plus relaunch (0:14).",
+   "id": "x-2131464039876444447",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2131464039876444447",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code 2.1.346 release card",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 42,
+   "summary": "42-second release card (watched): 83 CLI changes and 2 prompt changes, plus the three highlights. Tips come from the changelog thread.",
+   "id": "x-2131563675374743689",
+   "author": "ClaudeCodeLog",
+   "url": "https://x.com/ClaudeCodeLog/status/2131563675374743689",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131464844360716666",
+   "type": "post",
+   "title": null,
+   "author": "lydiahallie",
+   "url": "https://x.com/lydiahallie/status/2131464844360716666",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
+  },
+  {
+   "id": "x-2131446809339814240",
+   "type": "post",
+   "title": null,
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2131446809339814240",
+   "date": "2026-12-11",
+   "added_at": "2026-12-12T04:58:26-07:00",
+   "edition": "2026-12-12"
   }
  ],
  "schema_version": 2
