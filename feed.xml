@@ -5,8 +5,72 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-13T11:55:04.455000+00:00</updated>
+  <updated>2026-12-14T11:51:32.750000+00:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude Code › Desktop, themes &amp; simulators: Claude Console viewer mod for Claude Code (/console)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132225370208215478"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2132225370208215478"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132225370208215478</id>
+    <published>2026-12-13T21:25:17Z</published>
+    <updated>2026-12-14T04:53:26-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>20-second screen recording (watched): running /console (0:00), the Claude Console side panel with Agents, Sessions, Deployments, Environments, Memory, Credential vaults, Files and Skills (0:03), and expanding a session, an agent and a file (0:07 to 0:19). A follow-up post&#x27;s screenshot (checked) shows the ant auth login prompt when signed out.
+• /console needs the ant CLI signed in: The /console mod reads the Console through the ant CLI, so install ant and sign in with ant auth login. If you&#x27;re signed out, the panel says so; run ! ant auth login from the prompt (it opens your browser), then press check again.
+• 0:00 Browse Claude Console from a Claude Code side panel: dani_avila7&#x27;s console-viewer mod adds /console, which opens a side panel listing your Claude Managed Agents resources: Agents, Sessions, Deployments, Environments, Memory, Credential vaults, Files and Skills. Expand an item to see details such as a session&#x27;s agent, environment and token counts, without leaving Claude Code. Install: npx claude-code-templates@latest --mod ui/console-viewer (Source: https://x.com/dani_avila7/status/2132225370208215478)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Duet: Connect 1Password to Claude Duet</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132299466191622260"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2132299466191622260"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132299466191622260</id>
+    <published>2026-12-14T02:19:43Z</published>
+    <updated>2026-12-14T04:53:26-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>11-second screen recording (watched): Settings &gt; Plugins (0:00), scrolling to the bottom bar and clicking Credentials (0:07), and 1Password shown as Connected (0:08).
+• 0:07 Connect 1Password to Claude Duet: In Claude Duet, go to Settings &gt; Plugins, scroll to the bottom and click Credentials, then connect your 1Password account. Duet can then reach your accounts through 1Password; the Credentials dialog shows 1Password as Connected. (Source: https://x.com/dani_avila7/status/2132299466191622260)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Skills: Advent of Claude Day 13: Skills in the API (Claude Platform)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132219006992142626"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2132219006992142626"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132219006992142626</id>
+    <published>2026-12-13T21:00:00Z</published>
+    <updated>2026-12-14T04:53:26-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>21-second animated clip (watched; code frame checked): a Messages request with the pptx skill in container and the code_execution tool (0:04), running deck.py and downloading gingerbread.pptx (0:09), and the four-slide deck (0:13).
+• 0:04 Load Agent Skills right in a Messages API request: Pass skills in the request&#x27;s container: for a prebuilt one use {&quot;type&quot;: &quot;anthropic&quot;, &quot;skill_id&quot;: &quot;pptx&quot;, &quot;version&quot;: &quot;latest&quot;}, and add the code_execution tool (the demo uses type &quot;code_execution_20250825&quot; with model &quot;claude-opus-5-5&quot;). Prebuilt skills cover pptx, xlsx, docx and pdf, and skills you upload yourself load the same way.
+• 0:09 Get a real file back from a skill call: Ask for the document in plain words (the demo prompt is &quot;4 slides: gingerbread economics&quot;). The response comes back with a file_id you can download, here gingerbread.pptx, a real four-slide deck. (Source: https://x.com/adocomplete/status/2132219006992142626)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Mobile &amp; Apple Watch: Advent of Claude Day 13: Phone app actions</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132203906965086649"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2132203906965086649"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132203906965086649</id>
+    <published>2026-12-13T20:00:00Z</published>
+    <updated>2026-12-14T04:53:26-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>21-second animated clip (watched): a location and map request with a one-time permission (0:03), booking a calendar slot and a reminder (0:09), and a drafted text waiting for you to tap Send (0:14).
+• 0:03 Chain phone apps in one request: On your phone, one request can have Claude use your location and the map to find somewhere nearby, check your calendar for a free slot, add a reminder and draft a text. In the demo, &quot;Winter market near me, open now, walkable&quot; is followed by &quot;Book an hour there when I am free, remind me to bring cash&quot;.
+• 0:05 Phone actions ask permission and leave sending to you: Claude asks for each permission (such as Location, &quot;allowed once&quot;) the first time it needs it. A drafted message waits with Send and Edit buttons, so nothing goes out until you tap Send yourself. (Source: https://x.com/adocomplete/status/2132203906965086649)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Commands &amp; settings: Advent of Claude Day 13: /btw side questions (Claude Code)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132188811513770397"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2132188811513770397"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132188811513770397</id>
+    <published>2026-12-13T19:00:01Z</published>
+    <updated>2026-12-14T04:53:26-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-14"/>
+    <summary>21-second animated clip (watched; terminal frame checked): typing /btw mid-task (0:04), the answer overlay with f fork, c copy, Esc dismiss while work continues (0:09), and forking the question into its own agent (0:14).
+• 0:04 Ask a side question with /btw without interrupting Claude: While Claude Code is busy, type /btw and your question. The answer pops up in a separate overlay from what Claude already knows, the main job keeps running, and the exchange leaves no trace in the conversation history. Press c to copy the answer or Esc to dismiss it.
+• 0:14 Press f to fork a /btw answer into its own agent: In the /btw overlay, press f to turn the side question into its own agent. In the demo the fork checks for unused toppings while the main agent finishes the migration, and the fork reports two orphans it found. (Source: https://x.com/adocomplete/status/2132188811513770397)</summary>
+  </entry>
   <entry>
     <title>Claude apps › Duet: Pin an artifact to the Claude Duet tab bar</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2131918280977703328"/>
@@ -723,80 +787,5 @@
 • Send a running skill to the background, or keep it in the chat: In Desktop, cloud and Remote Control sessions a running skill now has Run in background, so it continues without blocking (not on third-party providers). Put background: false in a skill&#x27;s frontmatter to keep it in the conversation.
 • Check built_in in hooks to spot Claude Desktop&#x27;s own MCP servers: Since 2.1.337 the MCP server details passed to hooks include built_in, which Claude Desktop sets on its own servers, some of which run commands or control the computer. A hook can use it to treat those servers differently.
 • 0:15 Install a plugin straight from a git address: In terminal Claude Code 2.1.337, /plugin install accepts a git@, https:// or owner/repo address and installs and activates the plugin in one step, ready to use right away. (Source: https://x.com/ClaudeCodeLog/status/2128938020690645469)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Desktop, themes &amp; simulators: Claude Code desktop app: recent improvements</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128934718662172914"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2128934718662172914"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128934718662172914</id>
-    <published>2026-12-04T19:29:25Z</published>
-    <updated>2026-12-05T04:57:42-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>Five short screen recordings in the thread (all watched): Instructions Draft for me, Memory edit and settings.json editor (20 s); /goal card, steering a subagent and a Needs your input question (17 s); Changes pane image compare and side chat (16 s); shortcut remapping and browser mini view (20 s); a No folder session and a cloud session with No repository (18 s). Timestamps are per clip.
-• 0:01 Let Claude draft your project instructions in the desktop app: In the Claude Code desktop app, click Add next to Instructions in the Environment panel, then Draft for me. Claude proposes lines from the folder&#x27;s files (the demo pulls &quot;Run make test before you commit&quot; from the Makefile and a rule from README.md) and asks you to check each line. Add your own lines and Save: new sessions use them, and /compact applies them to the current one. Paid plans, local folders.
-• 0:01 Set a /goal and read the card that says why it isn&#x27;t met yet: Type /goal followed by a done condition (the demo: /goal Every winter constellation has a label). Claude keeps working until the condition is met, and a Goal card in the desktop app shows the turn count and the last check of what is still missing. Paid plans, local sessions.
-• 0:01 Remap desktop shortcuts, starting from Cmd+/: Press Cmd+/ (Ctrl+/ on Windows) to see every shortcut. In Keyboard shortcuts, click the pencil next to one and press the new keys (the demo sets Toggle browser to Option+Cmd+B); Esc cancels and Delete removes it.
-• 0:01 Start a session with No folder for quick one-off files: In a new session pick No folder in the folder menu. Folderless sessions now preview the pages, images and PDFs Claude makes; the demo asks for a full-moon countdown and gets a live full-moon.html preview.
-• 0:02 Compare before and after images in the Changes pane: When an image changes in a local session, click the change counter (+1 -1) to open Changes, then open the image. Side by side, Swipe, Onion skin and Difference views let you check what Claude changed; Difference highlights only the changed pixels, which helps with visual regression tests.
-• 0:07 Message a running subagent to steer it: Click a running background task and type in its Message this agent box; the demo tells the agent &quot;Use the Latin names&quot; and it adjusts mid-run. Paid plans, local sessions.
-• 0:07 Shrink the browser, terminal or side chat to a corner mini view: The browser, terminal and side chats can shrink to a mini view in the corner, so you can keep an eye on a running app while you keep chatting.
-• 0:08 Fix a saved memory from the desktop app: Open Memory in the Environment panel to see what Claude saved for the project (stored under ~/.claude/projects/&lt;project&gt;/memory/ and shared with other sessions in that folder, including the terminal). Pick one, click Edit, correct it and Save.
-• 0:08 Start a cloud session without picking a repo: In a new session open the environment menu, choose a Cloud environment (Default in the demo) and leave the repository as No repository. The demo has it write winter-stars.md and shows the rendered file.
-• 0:09 Paste a screenshot into a side chat to ask about it: Open a side chat (the speech-bubble-with-plus icon), paste or drop a screenshot or file into it, and ask your question there. The demo pastes the new checkout screen and asks whether the fee is per ticket.
-• 0:10 Jump to the next session that needs you with Cmd+Shift+J: Press Cmd+Shift+J (Ctrl+Shift+J on Windows) in the desktop app to go straight to the next session waiting on you, such as one showing a Needs your input question.
-• 0:14 Edit settings.json without leaving the desktop app: Settings &gt; Code &gt; Local development has an Edit button next to settings.json that opens ~/.claude/settings.json, the same file the terminal uses. The demo raises cleanupPeriodDays from 30 to 90; after saving, the app notes some settings apply to new sessions only. (Source: https://x.com/ClaudeDevs/status/2128934718662172914)</summary>
-  </entry>
-  <entry>
-    <title>Prompting &amp; context › Prompt patterns: The slop machine is a great editor (writing with Claude)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128930123604959707"/>
-    <link rel="related" href="https://x.com/felixrieseberg/status/2128930123604959707"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128930123604959707</id>
-    <published>2026-12-04T19:11:09Z</published>
-    <updated>2026-12-05T04:57:42-07:00</updated>
-    <author><name>@felixrieseberg</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>• Use Claude as a thinking partner before it writes anything: Start with: &quot;I want to write about [topic], but I don&#x27;t know exactly what I&#x27;m trying to say. Help me understand my own thoughts, beliefs, and opinions... challenge me the way a skeptical reader would. Make sure we pin down who the audience is... For now, don&#x27;t write any prose for me. Here&#x27;s what I&#x27;m thinking: [word salad]&quot;. A dictated stream of consciousness is fine.
-• Ask for three or four structures before any prose: Prompt: &quot;Propose three to four structure options for this piece, each built on a different approach, like an inverted pyramid, a narrative, or problem and solution. For each one, give me a one-line outline per section and tell me what the reader should know or feel at the end of it. Don&#x27;t write any prose yet.&quot;
-• Have a fresh session edit your draft as a first reader: Write the throwaway draft yourself, then give it to a new session that didn&#x27;t help write it and ask it to read like a first reader: Where did you get lost? What do you think I&#x27;m claiming? Which paragraph would you skip? Where is the grammar odd, metaphors overused, or the flow bad? Have it flag every hedge and every &quot;very&quot;.
-• Ask for five better variations of a weak passage: When a sentence or paragraph doesn&#x27;t flow, ask &quot;I don&#x27;t like the flow here, can you give me five variations that are better?&quot; and pick or blend, rather than having Claude rewrite the whole piece. (Source: https://x.com/felixrieseberg/status/2128930123604959707)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Hooks &amp; guardrails: Advent of Claude Day 4: Prompt hooks</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128928382641750119"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2128928382641750119"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128928382641750119</id>
-    <published>2026-12-04T19:04:14Z</published>
-    <updated>2026-12-05T04:57:42-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-05"/>
-    <summary>22-second animated clip (watched): settings.json with a type: prompt PreToolUse hook (0:04), the tool call, small model, verdict, Claude-again flow (0:10), and a blocked DROP TABLE rerouted to a scratch database (0:14).
-• 0:04 Write a hook as one plain-English rule with type: prompt: A hook doesn&#x27;t have to be a shell script. In .claude/settings.json the demo adds a PreToolUse hook with matcher &quot;Bash&quot; and {&quot;type&quot;: &quot;prompt&quot;, &quot;continueOnBlock&quot;: true, &quot;prompt&quot;: &quot;Block deleting shared data. $ARGUMENTS&quot;}. A small model reads each matching tool call and returns a verdict (ok: false) with a reason.
-• 0:10 Let the block reason steer Claude to a safer route: With the prompt hook from the demo (continueOnBlock: true), the reason goes back to Claude. When psql -c &quot;DROP TABLE wish_list&quot; is blocked as shared data, Claude replies that it will use a scratch copy, creates wish_scratch, seeds it and runs the migrations there. (Source: https://x.com/adocomplete/status/2128928382641750119)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Skills: post-quantum-cryptography-check skill</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128702277955314020"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2128702277955314020"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128702277955314020</id>
-    <published>2026-12-04T04:05:47Z</published>
-    <updated>2026-12-04T04:54:06-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>• Audit your project&#x27;s post-quantum TLS readiness with a read-only skill: Install with npx claude-code-templates@latest --skill security/post-quantum-cryptography-check. It discovers your project&#x27;s public domains, APIs and MCP endpoints, rates each host 0 to 4, tests real post-quantum TLS negotiation (X25519MLKEM768), checks TLS, certificates, DNSSEC, HSTS and CSP, and recommends what to change for the next level. (Source: https://x.com/dani_avila7/status/2128702277955314020)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Infrastructure as code: Anthropic Terraform provider (public beta)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2128621163396088106"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2128621163396088106"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2128621163396088106</id>
-    <published>2026-12-03T22:43:27Z</published>
-    <updated>2026-12-04T04:54:06-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-04"/>
-    <summary>20-second animated clip (watched): main.tf with workspace, member and agent resources (0:00), terraform apply plan (0:04-0:06), the three resources created (0:09-0:12), provider source anthropics/anthropic (0:17).
-• See Terraform examples in the Claude Managed Agents Cookbook: dani_avila7 is adding Terraform examples for the new provider to his Claude Managed Agents Cookbook on GitHub.
-• 0:00 Manage workspaces, members and Managed Agents with the Anthropic Terraform provider: The provider (public beta) is set with source = &quot;anthropics/anthropic&quot;. The demo&#x27;s main.tf declares anthropic_workspace, anthropic_workspace_member (workspace_id, user_id, workspace_role = &quot;workspace_developer&quot;) and anthropic_beta_agent (name, model = { id = &quot;claude-opus-5-5&quot; }, system, tools = [{ agent_toolset_20260401 = {} }]); the workspace resources use provider = anthropic.admin.
-• 0:06 Review agent changes with terraform plan and create everything in one apply: Version agent definitions alongside the rest of your infrastructure and review each change with terraform plan; in the demo one terraform apply created the workspace, the member and the agent (3 added, 0 changed, 0 destroyed). (Source: https://x.com/ClaudeDevs/status/2128621163396088106)</summary>
   </entry>
 </feed>

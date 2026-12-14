@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-13T11:55:04.455+00:00",
+ "last_run": "2026-12-14T11:51:32.750+00:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -237,6 +237,14 @@
    "edition": "2026-12-13",
    "window": "2026-12-12/2026-12-13",
    "tips_added": 10,
+   "sources_added": 5,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14",
+   "window": "2026-12-13/2026-12-14",
+   "tips_added": 9,
    "sources_added": 5,
    "source_summaries_updated": 0
   }
@@ -8162,6 +8170,203 @@
    "source_id": "x-2131854440462156087",
    "added_at": "2026-12-13T04:57:08-07:00",
    "edition": "2026-12-13"
+  },
+  {
+   "id": "x-2132219006992142626",
+   "posted_at": "2026-12-13T21:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-13",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Load Agent Skills right in a Messages API request",
+   "tip": "Pass skills in the request's container: for a prebuilt one use {\"type\": \"anthropic\", \"skill_id\": \"pptx\", \"version\": \"latest\"}, and add the code_execution tool (the demo uses type \"code_execution_20250825\" with model \"claude-opus-5-5\"). Prebuilt skills cover pptx, xlsx, docx and pdf, and skills you upload yourself load the same way.",
+   "source_type": "video",
+   "tags": [
+    "Agent Skills",
+    "Messages API",
+    "pptx",
+    "code execution",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132219006992142626",
+   "video_timestamp": "0:04",
+   "source_id": "x-2132219006992142626",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
+  },
+  {
+   "id": "x-2132219006992142626-2",
+   "posted_at": "2026-12-13T21:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-13",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Get a real file back from a skill call",
+   "tip": "Ask for the document in plain words (the demo prompt is \"4 slides: gingerbread economics\"). The response comes back with a file_id you can download, here gingerbread.pptx, a real four-slide deck.",
+   "source_type": "video",
+   "tags": [
+    "Agent Skills",
+    "Files",
+    "pptx",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132219006992142626",
+   "video_timestamp": "0:09",
+   "source_id": "x-2132219006992142626",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
+  },
+  {
+   "id": "x-2132203906965086649",
+   "posted_at": "2026-12-13T20:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-13",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Chain phone apps in one request",
+   "tip": "On your phone, one request can have Claude use your location and the map to find somewhere nearby, check your calendar for a free slot, add a reminder and draft a text. In the demo, \"Winter market near me, open now, walkable\" is followed by \"Book an hour there when I am free, remind me to bring cash\".",
+   "source_type": "video",
+   "tags": [
+    "phone app actions",
+    "calendar",
+    "reminders",
+    "maps",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132203906965086649",
+   "video_timestamp": "0:03",
+   "source_id": "x-2132203906965086649",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
+  },
+  {
+   "id": "x-2132203906965086649-2",
+   "posted_at": "2026-12-13T20:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-13",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Phone actions ask permission and leave sending to you",
+   "tip": "Claude asks for each permission (such as Location, \"allowed once\") the first time it needs it. A drafted message waits with Send and Edit buttons, so nothing goes out until you tap Send yourself.",
+   "source_type": "video",
+   "tags": [
+    "phone app actions",
+    "permissions",
+    "messages",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132203906965086649",
+   "video_timestamp": "0:05",
+   "source_id": "x-2132203906965086649",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
+  },
+  {
+   "id": "x-2132188811513770397",
+   "posted_at": "2026-12-13T19:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-13",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Ask a side question with /btw without interrupting Claude",
+   "tip": "While Claude Code is busy, type /btw and your question. The answer pops up in a separate overlay from what Claude already knows, the main job keeps running, and the exchange leaves no trace in the conversation history. Press c to copy the answer or Esc to dismiss it.",
+   "source_type": "video",
+   "tags": [
+    "/btw",
+    "side questions",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132188811513770397",
+   "video_timestamp": "0:04",
+   "source_id": "x-2132188811513770397",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
+  },
+  {
+   "id": "x-2132188811513770397-2",
+   "posted_at": "2026-12-13T19:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-13",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Press f to fork a /btw answer into its own agent",
+   "tip": "In the /btw overlay, press f to turn the side question into its own agent. In the demo the fork checks for unused toppings while the main agent finishes the migration, and the fork reports two orphans it found.",
+   "source_type": "video",
+   "tags": [
+    "/btw",
+    "fork",
+    "parallel agents",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132188811513770397",
+   "video_timestamp": "0:14",
+   "source_id": "x-2132188811513770397",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
+  },
+  {
+   "id": "x-2132225370208215478",
+   "posted_at": "2026-12-13T21:25:17Z",
+   "author": "dani_avila7",
+   "date": "2026-12-13",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Browse Claude Console from a Claude Code side panel",
+   "tip": "dani_avila7's console-viewer mod adds /console, which opens a side panel listing your Claude Managed Agents resources: Agents, Sessions, Deployments, Environments, Memory, Credential vaults, Files and Skills. Expand an item to see details such as a session's agent, environment and token counts, without leaving Claude Code. Install: npx claude-code-templates@latest --mod ui/console-viewer",
+   "source_type": "video",
+   "tags": [
+    "mods",
+    "/console",
+    "Managed Agents",
+    "claude-code-templates"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2132225370208215478",
+   "video_timestamp": "0:00",
+   "source_id": "x-2132225370208215478",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
+  },
+  {
+   "id": "x-2132318725441487359",
+   "posted_at": "2026-12-14T03:36:15Z",
+   "author": "dani_avila7",
+   "date": "2026-12-13",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "/console needs the ant CLI signed in",
+   "tip": "The /console mod reads the Console through the ant CLI, so install ant and sign in with ant auth login. If you're signed out, the panel says so; run ! ant auth login from the prompt (it opens your browser), then press check again.",
+   "source_type": "post",
+   "tags": [
+    "mods",
+    "/console",
+    "ant CLI",
+    "auth"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2132318725441487359",
+   "source_id": "x-2132225370208215478",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
+  },
+  {
+   "id": "x-2132299466191622260",
+   "posted_at": "2026-12-14T02:19:43Z",
+   "author": "dani_avila7",
+   "date": "2026-12-13",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Connect 1Password to Claude Duet",
+   "tip": "In Claude Duet, go to Settings > Plugins, scroll to the bottom and click Credentials, then connect your 1Password account. Duet can then reach your accounts through 1Password; the Credentials dialog shows 1Password as Connected.",
+   "source_type": "video",
+   "tags": [
+    "Duet",
+    "1Password",
+    "credentials"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2132299466191622260",
+   "video_timestamp": "0:07",
+   "source_id": "x-2132299466191622260",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
   }
  ],
  "sources": [
@@ -10030,6 +10235,76 @@
    "date": "2026-12-12",
    "added_at": "2026-12-13T04:57:08-07:00",
    "edition": "2026-12-13"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 13: Skills in the API (Claude Platform)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched; code frame checked): a Messages request with the pptx skill in container and the code_execution tool (0:04), running deck.py and downloading gingerbread.pptx (0:09), and the four-slide deck (0:13).",
+   "id": "x-2132219006992142626",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2132219006992142626",
+   "date": "2026-12-13",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 13: Phone app actions",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched): a location and map request with a one-time permission (0:03), booking a calendar slot and a reminder (0:09), and a drafted text waiting for you to tap Send (0:14).",
+   "id": "x-2132203906965086649",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2132203906965086649",
+   "date": "2026-12-13",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 13: /btw side questions (Claude Code)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched; terminal frame checked): typing /btw mid-task (0:04), the answer overlay with f fork, c copy, Esc dismiss while work continues (0:09), and forking the question into its own agent (0:14).",
+   "id": "x-2132188811513770397",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2132188811513770397",
+   "date": "2026-12-13",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
+  },
+  {
+   "type": "video",
+   "title": "Claude Console viewer mod for Claude Code (/console)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 20,
+   "summary": "20-second screen recording (watched): running /console (0:00), the Claude Console side panel with Agents, Sessions, Deployments, Environments, Memory, Credential vaults, Files and Skills (0:03), and expanding a session, an agent and a file (0:07 to 0:19). A follow-up post's screenshot (checked) shows the ant auth login prompt when signed out.",
+   "id": "x-2132225370208215478",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2132225370208215478",
+   "date": "2026-12-13",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
+  },
+  {
+   "type": "video",
+   "title": "Connect 1Password to Claude Duet",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 11,
+   "summary": "11-second screen recording (watched): Settings > Plugins (0:00), scrolling to the bottom bar and clicking Credentials (0:07), and 1Password shown as Connected (0:08).",
+   "id": "x-2132299466191622260",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2132299466191622260",
+   "date": "2026-12-13",
+   "added_at": "2026-12-14T04:53:26-07:00",
+   "edition": "2026-12-14"
   }
  ],
  "schema_version": 2
