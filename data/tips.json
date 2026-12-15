@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-14T11:51:32.750+00:00",
+ "last_run": "2026-12-15T11:54:54.000+00:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -246,6 +246,14 @@
    "window": "2026-12-13/2026-12-14",
    "tips_added": 9,
    "sources_added": 5,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15",
+   "window": "2026-12-14/2026-12-15",
+   "tips_added": 28,
+   "sources_added": 11,
    "source_summaries_updated": 0
   }
  ],
@@ -8367,6 +8375,595 @@
    "source_id": "x-2132299466191622260",
    "added_at": "2026-12-14T04:53:26-07:00",
    "edition": "2026-12-14"
+  },
+  {
+   "id": "x-2132635379463537078",
+   "posted_at": "2026-12-15T00:34:31Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-14",
+   "topic": "Claude Code",
+   "subcategory": "PR review & shipping",
+   "title": "Test /code-review on your own past PRs with /eval-builder",
+   "tip": "Run /eval-builder in Claude Code. It scans your git history for fixes and reverts, traces them back to the pull requests that caused the bugs, keeps the clear cases and picks similar healthy PRs as a control group, then asks \"Run /code-review on all 20?\" before reviewing them.",
+   "source_type": "video",
+   "tags": [
+    "/eval-builder",
+    "/code-review",
+    "evals"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+   "video_timestamp": "0:00",
+   "source_id": "x-2132635379463537078",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132635379463537078-2",
+   "posted_at": "2026-12-15T00:34:31Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-14",
+   "topic": "Claude Code",
+   "subcategory": "PR review & shipping",
+   "title": "Read /eval-builder results as recall and noise",
+   "tip": "The report marks each bug PR Caught or Missed and each healthy PR Quiet or Noise, then sums it up as Recall (the demo shows 8 of 10 findings caught) and Noise (comments per healthy PR). Use the two numbers to compare review setups.",
+   "source_type": "video",
+   "tags": [
+    "/eval-builder",
+    "/code-review",
+    "recall"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+   "video_timestamp": "0:07",
+   "source_id": "x-2132635379463537078",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132569146609070149",
+   "posted_at": "2026-12-14T20:11:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-14",
+   "topic": "Claude Code",
+   "subcategory": "PR review & shipping",
+   "title": "Check whether a REVIEW.md change actually helps",
+   "tip": "/eval-builder (beta on paid Claude plans, Claude Code 2.1.347) is meant for testing /code-review on your past pull requests to see if a change to REVIEW.md improves it: run it before and after the edit.",
+   "source_type": "post",
+   "tags": [
+    "/eval-builder",
+    "REVIEW.md",
+    "2.1.347"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132569146609070149",
+   "source_id": "x-2132635379463537078",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132581406031388906",
+   "posted_at": "2026-12-14T21:00:03Z",
+   "author": "adocomplete",
+   "date": "2026-12-14",
+   "topic": "Claude API & platform",
+   "subcategory": "Agent harness design",
+   "title": "Compact a long conversation in the background",
+   "tip": "Don't pause a long agent to compact. Record sent = len(history), then submit client.beta.messages.create in an executor with betas=[\"compact-2026-09-04\"], compaction={\"type\": \"summarize\"} and a copy of the history, and keep the conversation going while the summary is written.",
+   "source_type": "video",
+   "tags": [
+    "compaction",
+    "Messages API",
+    "beta",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132581406031388906",
+   "video_timestamp": "0:08",
+   "source_id": "x-2132581406031388906",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132581406031388906-2",
+   "posted_at": "2026-12-14T21:00:03Z",
+   "author": "adocomplete",
+   "date": "2026-12-14",
+   "topic": "Claude API & platform",
+   "subcategory": "Agent harness design",
+   "title": "Swap the old messages for the summary when it lands",
+   "tip": "When pending.done() and the result's stop_reason is \"compaction\", replace history[:sent] with one assistant message holding summary.content. Messages sent while the summary was running stay as they are, so the history shrinks (8 messages to 4 in the demo) without losing recent turns.",
+   "source_type": "video",
+   "tags": [
+    "compaction",
+    "context management",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132581406031388906",
+   "video_timestamp": "0:14",
+   "source_id": "x-2132581406031388906",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132566299725451375",
+   "posted_at": "2026-12-14T20:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-14",
+   "topic": "Claude apps",
+   "subcategory": "Meetings",
+   "title": "Bring Claude into a Google Meet call and ask for a doc",
+   "tip": "Add Claude to a Google Meet call and it joins as a participant everyone can see, transcribing the call. Say \"Claude, make a doc\" (the demo asks for \"a doc for the stall plan\") and a live doc fills in as you talk; Claude also answers in the Meet chat and writes up notes and action items.",
+   "source_type": "video",
+   "tags": [
+    "Claude Meetings",
+    "Google Meet",
+    "notes",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132566299725451375",
+   "video_timestamp": "0:04",
+   "source_id": "x-2132566299725451375",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132566299725451375-2",
+   "posted_at": "2026-12-14T20:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-14",
+   "topic": "Claude apps",
+   "subcategory": "Meetings",
+   "title": "Ask about a meeting later from any chat",
+   "tip": "After the call, ask about it in a new chat, for example \"Who owns permits for the winter fair, and by when?\". Claude answers with the meeting attached as context.",
+   "source_type": "video",
+   "tags": [
+    "Claude Meetings",
+    "follow-up",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132566299725451375",
+   "video_timestamp": "0:14",
+   "source_id": "x-2132566299725451375",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132551198972739675",
+   "posted_at": "2026-12-14T19:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-14",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Message another Claude Code session by name",
+   "tip": "When one session finishes something another needs, tell it with @: \"Let @api-worker know the schema migration finished\". Claude writes the message and delivers it with the SendMessage tool, even while the other session is mid-task (the demo runs two sessions in two worktrees).",
+   "source_type": "video",
+   "tags": [
+    "cross-session messaging",
+    "SendMessage",
+    "worktrees",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132551198972739675",
+   "video_timestamp": "0:04",
+   "source_id": "x-2132551198972739675",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132551198972739675-2",
+   "posted_at": "2026-12-14T19:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-14",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Let the other session act and reply on its own",
+   "tip": "The receiving session gets the note as \"Message from @db-worker: ...\" and acts on it (here it runs git rebase main). Its answer comes back to the first session the same way, so the two can coordinate without you relaying.",
+   "source_type": "video",
+   "tags": [
+    "cross-session messaging",
+    "coordination",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132551198972739675",
+   "video_timestamp": "0:08",
+   "source_id": "x-2132551198972739675",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132534213522149429",
+   "posted_at": "2026-12-14T17:52:31Z",
+   "author": "claudeai",
+   "date": "2026-12-14",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Ask Claude to build a Home Screen widget",
+   "tip": "Describe the widget you want in the Claude app, for example \"Make a widget with my next meeting, what I need to know, and a join button\" or a retro pickleball scoreboard. Widgets can pull from an app you connect and stay up to date. In beta on iOS and Android.",
+   "source_type": "video",
+   "tags": [
+    "widgets",
+    "Home Screen",
+    "beta"
+   ],
+   "source_url": "https://x.com/claudeai/status/2132534213522149429",
+   "video_timestamp": "0:02",
+   "source_id": "x-2132534213522149429",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132534213522149429-2",
+   "posted_at": "2026-12-14T17:52:31Z",
+   "author": "claudeai",
+   "date": "2026-12-14",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Put your Claude widget on the iPhone Home Screen",
+   "tip": "Long-press the Home Screen, tap +, choose Claude and swipe to the Widgets type (\"Ask Claude to build one.\"), tap Add Widget, then tap the placed widget, tap Choose next to Widget and pick the one Claude built.",
+   "source_type": "video",
+   "tags": [
+    "widgets",
+    "iOS",
+    "Home Screen"
+   ],
+   "source_url": "https://x.com/claudeai/status/2132534213522149429",
+   "video_timestamp": "0:10",
+   "source_id": "x-2132534213522149429",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132543405255479584",
+   "posted_at": "2026-12-14T18:29:03Z",
+   "author": "felixrieseberg",
+   "date": "2026-12-14",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Use widgets as micro apps",
+   "tip": "felixrieseberg uses custom Claude widgets as little micro apps on his home screen.",
+   "source_type": "post",
+   "tags": [
+    "widgets"
+   ],
+   "source_url": "https://x.com/felixrieseberg/status/2132543405255479584",
+   "source_id": "x-2132534213522149429",
+   "credit": "felixrieseberg",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132682281697640750",
+   "posted_at": "2026-12-15T03:40:53Z",
+   "author": "dani_avila7",
+   "date": "2026-12-14",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Build a widget on live data from a connected service",
+   "tip": "dani_avila7 built a GitHub pull-request widget for his repo with a single prompt in Claude: open and merged counts, total, closed and merge rate. It refreshes with live data from GitHub (watch it reload at 0:01).",
+   "source_type": "video",
+   "tags": [
+    "widgets",
+    "GitHub",
+    "live data"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2132682281697640750",
+   "video_timestamp": "0:01",
+   "source_id": "x-2132647150781862168",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132701009130455191",
+   "posted_at": "2026-12-15T04:55:18Z",
+   "author": "dani_avila7",
+   "date": "2026-12-14",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Make a widget that counts down to your next routine",
+   "tip": "A widget can show when your Claude routines run next: dani_avila7's shows the next routine with a live countdown and lists each routine with its time and schedule (every day, every Monday).",
+   "source_type": "post",
+   "tags": [
+    "widgets",
+    "routines"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2132701009130455191",
+   "source_id": "x-2132647150781862168",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132513194094846332",
+   "posted_at": "2026-12-14T16:29:00Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-14",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Background auto-compact, and how to turn it off",
+   "tip": "In local Claude Code sessions auto-compact now starts in the background: Claude writes the summary before your context fills, so it's usually ready when you need it. It can use slightly more of your plan; turn it off in /config.",
+   "source_type": "post",
+   "tags": [
+    "auto-compact",
+    "/config",
+    "context"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132513194094846332"
+  },
+  {
+   "id": "x-2132569146609070149-2",
+   "posted_at": "2026-12-14T20:11:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-14",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Claude Code now refuses rm on your home folder or whole disk",
+   "tip": "From 2.1.347, on macOS, Linux and WSL, Claude Code refuses to rm your home folder, the whole disk or a top-level system folder, even inside a script. The check doesn't apply on self-hosted runners or with a temporary config folder.",
+   "source_type": "post",
+   "tags": [
+    "rm",
+    "safety",
+    "2.1.347"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132569146609070149",
+   "source_id": "x-2132569132830765070",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132569146609070149-3",
+   "posted_at": "2026-12-14T20:11:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-14",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Allow an action auto mode blocked with ctrl+x",
+   "tip": "When auto mode blocks an action and Claude stops without it, Claude Code 2.1.347 offers to allow it. For a terminal command press ctrl+x y to always allow it or ctrl+x o to allow it once.",
+   "source_type": "post",
+   "tags": [
+    "auto mode",
+    "permissions",
+    "2.1.347"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132569146609070149",
+   "source_id": "x-2132569132830765070",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132569146609070149-4",
+   "posted_at": "2026-12-14T20:11:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-14",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Move a session to Claude Desktop with /desktop",
+   "tip": "/desktop and claude --desktop now work for people signed in with an API key or a Console account. /desktop asks before it copies your session to Claude Desktop.",
+   "source_type": "post",
+   "tags": [
+    "/desktop",
+    "Claude Desktop",
+    "2.1.347"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132569146609070149",
+   "source_id": "x-2132569132830765070",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132569146609070149-5",
+   "posted_at": "2026-12-14T20:11:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-14",
+   "topic": "Claude API & platform",
+   "subcategory": "Auth & billing",
+   "title": "Company sign-in for Claude Code without an apiKeyHelper",
+   "tip": "Set inferenceIdpOidc and ANTHROPIC_BASE_URL in managed settings and people sign in to Claude Code through your identity provider, with no apiKeyHelper script (2.1.347).",
+   "source_type": "post",
+   "tags": [
+    "managed settings",
+    "SSO",
+    "OIDC",
+    "2.1.347"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132569146609070149",
+   "source_id": "x-2132569132830765070",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132569146609070149-6",
+   "posted_at": "2026-12-14T20:11:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-14",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Turn off MCP tasks with one environment variable",
+   "tip": "Claude Code 2.1.347 runs MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and on Bedrock, Vertex and Foundry. Set CLAUDE_CODE_DISABLE_MCP_TASKS=1 to turn them off.",
+   "source_type": "post",
+   "tags": [
+    "MCP tasks",
+    "environment variables",
+    "2.1.347"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132569146609070149",
+   "source_id": "x-2132569132830765070",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132569146609070149-7",
+   "posted_at": "2026-12-14T20:11:20Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-14",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Clear authentication before re-authenticating an MCP server",
+   "tip": "In /mcp, choose Clear authentication first if you want the old token revoked; Re-authenticate on its own no longer signs you out of some servers (fixed in 2.1.347).",
+   "source_type": "post",
+   "tags": [
+    "/mcp",
+    "OAuth",
+    "2.1.347"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132569146609070149",
+   "source_id": "x-2132569132830765070",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132616929240309832",
+   "posted_at": "2026-12-14T23:21:12Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-14",
+   "topic": "Verification & security",
+   "subcategory": "Verification",
+   "title": "Run a chaos loop against staging with Claude Code",
+   "tip": "Leave a Claude Code session running a loop: pick a failure scenario, run the load harness, read the telemetry, propose a fix, ship it to staging, repeat. Have Claude write a load script that throws ten times your real traffic at the staging copy and breaks things on purpose: kill an instance, stall the database, deploy in the middle of a spike.",
+   "source_type": "article",
+   "tags": [
+    "chaos testing",
+    "load testing",
+    "staging"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132616929240309832",
+   "source_id": "x-2132616929240309832",
+   "related_urls": [
+    "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
+   ],
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132616929240309832-2",
+   "posted_at": "2026-12-14T23:21:12Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-14",
+   "topic": "Verification & security",
+   "subcategory": "Verification",
+   "title": "Give Claude your telemetry through an MCP server",
+   "tip": "Most observability providers have an MCP server; connect it so Claude can read telemetry each iteration (the Claude Docs team used the Datadog MCP). Have Claude add whatever telemetry it finds missing as it goes, such as every database query reporting its name and rows scanned versus rows returned.",
+   "source_type": "article",
+   "tags": [
+    "observability",
+    "MCP",
+    "Datadog"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132616929240309832",
+   "source_id": "x-2132616929240309832",
+   "related_urls": [
+    "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
+   ],
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132616929240309832-3",
+   "posted_at": "2026-12-14T23:21:12Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-14",
+   "topic": "Verification & security",
+   "subcategory": "Verification",
+   "title": "Hand Claude your invariants and your approval line up front",
+   "tip": "Before the loop starts, write down your most important technical invariants (the team's were: docs open almost instantly, and an acknowledged edit is never lost). Also say which decisions need you, such as schema or storage changes: for anything hard to undo Claude stops with a few options and a recommendation, and it deploys easy-to-undo fixes to staging itself.",
+   "source_type": "article",
+   "tags": [
+    "invariants",
+    "approvals",
+    "human in the loop"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132616929240309832",
+   "source_id": "x-2132616929240309832",
+   "related_urls": [
+    "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
+   ],
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132616929240309832-4",
+   "posted_at": "2026-12-14T23:21:12Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-14",
+   "topic": "Verification & security",
+   "subcategory": "Verification",
+   "title": "Pick a stack Claude can measure",
+   "tip": "Lean toward whatever Claude can measure most easily so each number traces back to your code. The team chose Rust with no garbage collector and as few dependencies as possible, vendoring the ones they needed.",
+   "source_type": "article",
+   "tags": [
+    "Rust",
+    "dependencies",
+    "legibility"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132616929240309832",
+   "source_id": "x-2132616929240309832",
+   "related_urls": [
+    "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
+   ],
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132616929240309832-5",
+   "posted_at": "2026-12-14T23:21:12Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-14",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Subagents",
+   "title": "Use a coordinator with subagents, or just one agent",
+   "tip": "The loop ran as a coordinator session that handed most work to subagents (about 11 at a time in the busiest week, 30 at peak). If that burns too many tokens per hour, a single agent should also work well. The author's rough, untested estimate for a two-week push on a small-team stack is $3,000 to $10,000 at list price.",
+   "source_type": "article",
+   "tags": [
+    "coordinator",
+    "subagents",
+    "cost"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132616929240309832",
+   "source_id": "x-2132616929240309832",
+   "related_urls": [
+    "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
+   ],
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132577231407091966",
+   "posted_at": "2026-12-14T20:43:27Z",
+   "author": "dani_avila7",
+   "date": "2026-12-14",
+   "topic": "Claude Code",
+   "subcategory": "Remote & mobile access",
+   "title": "Ask Claude Code to drive Rex panes in plain words",
+   "tip": "With Rex, paste your commands and add \"Open a new pane and run these commands\": Claude Code writes a script that runs rex split -d right and rex send -p <pane> -c <command>, so you don't need to remember the keyboard shortcuts.",
+   "source_type": "video",
+   "tags": [
+    "Rex",
+    "terminal panes",
+    "natural language"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2132577231407091966",
+   "video_timestamp": "0:05",
+   "source_id": "x-2132577231407091966",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132555607840362626",
+   "posted_at": "2026-12-14T19:17:32Z",
+   "author": "dani_avila7",
+   "date": "2026-12-14",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Projects",
+   "title": "Let Claude create the environment a session needs",
+   "tip": "When a session needs network access it lacks, Claude can offer a \"Create new environment?\" card listing the domains to allow (huggingface.co in the example) and the repositories, so you skip setting one up in Settings. Click Create environment: the session moves to it if it can, keeping its machine and files but no longer using network secrets saved on the old environment.",
+   "source_type": "post",
+   "tags": [
+    "environments",
+    "network access",
+    "cloud sessions"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2132555607840362626",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15",
+   "source_id": "x-2132555607840362626"
   }
  ],
  "sources": [
@@ -10305,6 +10902,148 @@
    "date": "2026-12-13",
    "added_at": "2026-12-14T04:53:26-07:00",
    "edition": "2026-12-14"
+  },
+  {
+   "type": "video",
+   "title": "/eval-builder: build a code review eval from your past PRs",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 15,
+   "summary": "15-second sped-up terminal demo (watched): running /eval-builder and its history scan of fixes and reverts (0:00), the prompt to run /code-review on 20 PRs (0:05), the Caught/Missed and Quiet/Noise results (0:07), and the Recall and Noise totals (0:11).",
+   "id": "x-2132635379463537078",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 14: Background compaction (Claude Platform)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched; code frames checked): the chat continuing while messages 1-5 are summarized (0:04), loop.py submitting the compaction request with the compact-2026-09-04 beta (0:08), and swapping history[:sent] for the summary block, 8 messages down to 4 (0:14).",
+   "id": "x-2132581406031388906",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2132581406031388906",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 14: Claude Meetings",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second illustrated clip (watched): Claude joining and transcribing the Meet call, asked for a doc in the chat (0:04), the live doc filling in (0:09), and a later chat question about the meeting (0:14). The clip shows mock-ups, not setup steps.",
+   "id": "x-2132566299725451375",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2132566299725451375",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 14: Cross-session messaging (Claude Code)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched; terminal frames checked): db-worker sending SendMessage(@api-worker) after a migration (0:04), api-worker receiving it and rebasing (0:08), and the reply arriving back (0:14).",
+   "id": "x-2132551198972739675",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2132551198972739675",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Introducing Claude widgets (beta)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 43,
+   "summary": "43-second demo (watched): prompting for a next-meeting widget (0:02), adding it on iOS through + > Claude > Widgets > Add Widget and picking it (0:10 to 0:20), and more example widgets.",
+   "id": "x-2132534213522149429",
+   "author": "claudeai",
+   "url": "https://x.com/claudeai/status/2132534213522149429",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Vibecoding a GitHub PR widget in Claude",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 24,
+   "summary": "24-second screen recording (watched): the Claude widget gallery and sizes (0:00), Add Widget (0:08), Choose > CCT Pull Requests (0:15) and Done (0:19). A 3-second follow-up clip (watched) shows the widget refreshing live; a later screenshot (checked) shows a routines countdown widget.",
+   "id": "x-2132647150781862168",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2132647150781862168",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code + Rex: open panes in plain words",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 11,
+   "summary": "11-second screen recording (watched): pasting release commands with \"Open a new pane and run these commands\" (0:00), Claude Code's rex split/send script (0:05), and the new pane running them (0:08).",
+   "id": "x-2132577231407091966",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2132577231407091966",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code 2.1.347 release card",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 42,
+   "summary": "42-second release card (watched): 109 CLI changes and 1 prompt change, plus the three highlights. Tips come from the changelog thread.",
+   "id": "x-2132569132830765070",
+   "author": "ClaudeCodeLog",
+   "url": "https://x.com/ClaudeCodeLog/status/2132569132830765070",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "type": "article",
+   "title": "Using a \"chaos loop\" to harden the Claude Docs launch (claude.dev blog)",
+   "id": "x-2132616929240309832",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2132616929240309832",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132513194094846332",
+   "type": "post",
+   "title": null,
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
+  },
+  {
+   "id": "x-2132555607840362626",
+   "type": "post",
+   "title": null,
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2132555607840362626",
+   "date": "2026-12-14",
+   "added_at": "2026-12-15T04:58:56-07:00",
+   "edition": "2026-12-15"
   }
  ],
  "schema_version": 2
