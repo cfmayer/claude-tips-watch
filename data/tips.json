@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-15T11:54:54.000+00:00",
+ "last_run": "2026-12-16T11:54:07.434Z",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -254,6 +254,14 @@
    "window": "2026-12-14/2026-12-15",
    "tips_added": 28,
    "sources_added": 11,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16",
+   "window": "2026-12-15/2026-12-16",
+   "tips_added": 30,
+   "sources_added": 12,
    "source_summaries_updated": 0
   }
  ],
@@ -8964,6 +8972,628 @@
    "added_at": "2026-12-15T04:58:56-07:00",
    "edition": "2026-12-15",
    "source_id": "x-2132555607840362626"
+  },
+  {
+   "id": "x-2132951643415367772",
+   "posted_at": "2026-12-15T21:31:14Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-15",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Talk to Claude Code out loud",
+   "tip": "Click the sound wave button (tooltip \"Talk to Claude\") at the right of the input box and say what you want to build or change. Claude answers out loud and passes the work to your session; you can answer its follow-up questions by voice too. In beta for Pro, Max, Ultra and Team plans on desktop and web.",
+   "source_type": "video",
+   "tags": [
+    "voice",
+    "beta",
+    "desktop",
+    "web"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+   "video_timestamp": "0:00",
+   "source_id": "x-2132951643415367772",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132951643415367772-2",
+   "posted_at": "2026-12-15T21:31:14Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-15",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Check what Claude did during a voice session",
+   "tip": "While you talk, Claude's work still shows as expandable blocks in the chat. In the demo, opening \"Time the product page\" shows the curl timing command it ran (2.36 s to first byte), and opening \"Edited page.tsx\" shows the diff; after the change the same check reads 0.044 s.",
+   "source_type": "video",
+   "tags": [
+    "voice",
+    "diffs"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+   "video_timestamp": "0:08",
+   "source_id": "x-2132951643415367772",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132943793838293284",
+   "posted_at": "2026-12-15T21:00:03Z",
+   "author": "adocomplete",
+   "date": "2026-12-15",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Turn on workflow runs for a Managed Agent",
+   "tip": "For jobs too big for one conversation, create the agent with multiagent={\"type\": \"multiagent_20261001\", \"workflow\": \"enabled\"} and tell it in the system prompt when to start a workflow run (the demo: \"For more than a few, start a workflow run: an agent per letter, then a second check\"). The demo agent uses model claude-opus-5-5 and the agent_toolset_20260401 tool.",
+   "source_type": "video",
+   "tags": [
+    "workflow runs",
+    "multiagent",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132943793838293284",
+   "video_timestamp": "0:10",
+   "source_id": "x-2132943793838293284",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132943793838293284-2",
+   "posted_at": "2026-12-15T21:00:03Z",
+   "author": "adocomplete",
+   "date": "2026-12-15",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "What a workflow run does",
+   "tip": "The agent writes a program that runs the other agents: the server runs it in the background, phase by phase, with up to 64 agents at once (for example one reader per letter, then a checker), streams events such as workflow_run.created and phase_started, and returns one combined answer.",
+   "source_type": "video",
+   "tags": [
+    "workflow runs",
+    "parallel agents",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132943793838293284",
+   "video_timestamp": "0:04",
+   "source_id": "x-2132943793838293284",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928688584785928",
+   "posted_at": "2026-12-15T20:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-15",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Compare a set of pages with a Claude tab group in Chrome",
+   "tip": "Drag the pages you want into Claude's tab group in Chrome, then ask one question in the side panel, such as \"Compare all of these with fees included. Which have a sauna?\". Claude visits every tab in the group, fills in what's missing and answers across all of them.",
+   "source_type": "video",
+   "tags": [
+    "Claude in Chrome",
+    "tab groups",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132928688584785928",
+   "video_timestamp": "0:02",
+   "source_id": "x-2132928688584785928",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132928688584785928-2",
+   "posted_at": "2026-12-15T20:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-15",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Pick a Chrome session up on your phone",
+   "tip": "The same Claude in Chrome conversation can be continued in the Claude phone app, for example to ask for a follow-up message once the comparison is done.",
+   "source_type": "video",
+   "tags": [
+    "Claude in Chrome",
+    "mobile",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132928688584785928",
+   "video_timestamp": "0:15",
+   "source_id": "x-2132928688584785928",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132913592563269919",
+   "posted_at": "2026-12-15T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-15",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Write auto mode rules in plain English",
+   "tip": "In ~/.claude/settings.json, add an autoMode object: \"environment\" lists context the classifier can trust, written in prose (keep \"$defaults\" and add lines like \"Trusted buckets: s3://toy-catalog\"), and \"hard_deny\" lists red lines (\"Never touch the naughty list in prod\"). Keep permissions.ask for commands that should always ask, such as \"Bash(git push *)\".",
+   "source_type": "video",
+   "tags": [
+    "auto mode",
+    "settings.json",
+    "hard_deny",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132913592563269919",
+   "video_timestamp": "0:04",
+   "source_id": "x-2132913592563269919",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132913592563269919-2",
+   "posted_at": "2026-12-15T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-15",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Know auto mode's four rule tiers",
+   "tip": "hard_deny always blocks; soft_deny blocks unless you clearly asked for the action; allow makes exceptions to soft_deny; and your exact words also count as a yes, though vague requests like \"clean up\" don't.",
+   "source_type": "video",
+   "tags": [
+    "auto mode",
+    "soft_deny",
+    "allow",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132913592563269919",
+   "video_timestamp": "0:16",
+   "source_id": "x-2132913592563269919",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132911536733602047",
+   "posted_at": "2026-12-15T18:51:52Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-15",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Hide secrets on screen with Broadcast mode",
+   "tip": "Before streaming or recording, open Settings (⌘,) > Desktop app and turn on Broadcast mode (beta). It hides email addresses, payment and billing settings, IPs, recent logins and API keys on screen, including keys pasted into chat. It may not catch everything, and your name and coarse location aren't hidden.",
+   "source_type": "video",
+   "tags": [
+    "broadcast mode",
+    "privacy",
+    "desktop app",
+    "beta"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132911536733602047",
+   "video_timestamp": "0:02",
+   "source_id": "x-2132911536733602047",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132891939620225367",
+   "posted_at": "2026-12-15T17:34:00Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-15",
+   "topic": "Verification & security",
+   "subcategory": "Evals & hill climbing",
+   "title": "Hill climb a prompt with an eval",
+   "tip": "An eval scores your prompt on a set of inputs; hill climbing is a loop where Claude edits the prompt, reruns the eval and keeps the change only if the score goes up (\"Hill climb that score for 3 rounds. Keep any prompt change that raises it.\"). The video drives this with the claude-api skill: /claude-api build-eval and /claude-api hillclimb.",
+   "source_type": "video",
+   "tags": [
+    "evals",
+    "hill climbing",
+    "/claude-api"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132891939620225367",
+   "video_timestamp": "0:07",
+   "source_id": "x-2132891939620225367",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132891939620225367-2",
+   "posted_at": "2026-12-15T17:34:00Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-15",
+   "topic": "Verification & security",
+   "subcategory": "Evals & hill climbing",
+   "title": "Watch for the eval improving while production gets worse",
+   "tip": "A higher eval score doesn't prove a better product: in the demo the climbed prompt scored higher but buried the answer in long replies. If the eval doesn't measure what matters, optimizing it makes the real output worse.",
+   "source_type": "video",
+   "tags": [
+    "evals",
+    "proxy metrics"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132891939620225367",
+   "video_timestamp": "1:19",
+   "source_id": "x-2132891939620225367",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132891939620225367-3",
+   "posted_at": "2026-12-15T17:34:00Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-15",
+   "topic": "Verification & security",
+   "subcategory": "Evals & hill climbing",
+   "title": "Replace vague grader checks with specific ones",
+   "tip": "Read the graded replies and look for grades you disagree with. Swap fuzzy criteria like \"thorough and helpful\" for concrete ones, for example \"leads with what the customer needs\".",
+   "source_type": "video",
+   "tags": [
+    "evals",
+    "graders"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132891939620225367",
+   "video_timestamp": "1:48",
+   "source_id": "x-2132891939620225367",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132891939620225367-4",
+   "posted_at": "2026-12-15T17:34:00Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-15",
+   "topic": "Verification & security",
+   "subcategory": "Evals & hill climbing",
+   "title": "Build eval inputs from real conversations",
+   "tip": "Made-up, happy-path questions miss real edge cases. Run /claude-api build-eval and pick past production conversations as inputs; in the demo Claude offers all 119 past support chats with personal details removed instead of the 25 hand-written questions.",
+   "source_type": "video",
+   "tags": [
+    "evals",
+    "real inputs",
+    "PII"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132891939620225367",
+   "video_timestamp": "2:32",
+   "source_id": "x-2132891939620225367",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132891939620225367-5",
+   "posted_at": "2026-12-15T17:34:00Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-15",
+   "topic": "Verification & security",
+   "subcategory": "Evals & hill climbing",
+   "title": "Measure your eval's noise before trusting a gain",
+   "tip": "Ask \"How noisy is this eval? Run it 5 times with nothing changed.\" The demo's runs landed between 68% and 72%. Only keep a prompt change if it beats that gap, or a lucky run can lock in a bad edit.",
+   "source_type": "video",
+   "tags": [
+    "evals",
+    "noise",
+    "variance"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132891939620225367",
+   "video_timestamp": "3:11",
+   "source_id": "x-2132891939620225367",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132891939620225367-6",
+   "posted_at": "2026-12-15T17:34:00Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-15",
+   "topic": "Verification & security",
+   "subcategory": "Evals & hill climbing",
+   "title": "Split inputs into train and test to catch overfitting",
+   "tip": "Hill climb on a train set only but score both. If the train score rises while the test score drops or stays flat, undo the change. In the demo, /claude-api hillclimb proposes this split before it starts.",
+   "source_type": "video",
+   "tags": [
+    "evals",
+    "overfitting",
+    "train/test"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132891939620225367",
+   "video_timestamp": "3:43",
+   "source_id": "x-2132891939620225367",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132891939620225367-7",
+   "posted_at": "2026-12-15T17:34:00Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-15",
+   "topic": "Verification & security",
+   "subcategory": "Evals & hill climbing",
+   "title": "Optimize cost or latency with a quality floor",
+   "tip": "When quality is good enough, the hillclimb can target cost per request, latency or a move to another model. Pick one goal and set a floor: test score minus the noise gap (85% minus 4 points = 81% in the demo), and reject any change that falls below it.",
+   "source_type": "video",
+   "tags": [
+    "evals",
+    "cost",
+    "latency"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2132891939620225367",
+   "video_timestamp": "4:35",
+   "source_id": "x-2132891939620225367",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2133058521092792437",
+   "posted_at": "2026-12-16T04:35:56Z",
+   "author": "dani_avila7",
+   "date": "2026-12-15",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Add a few house rules to Claude Duet",
+   "tip": "In Claude Duet open Settings > Rules and add rules. dani_avila7's three: \"Claude won't do this: work on a task in a channel when it belongs to another channel\", \"Claude won't do this: bring up something I already handled or told you to ignore\", and \"Claude usually doesn't ask: add each email that needs something from me to my Tasks list\". Safety checks come before your rules; to reword one, tell Claude.",
+   "source_type": "post",
+   "tags": [
+    "Duet",
+    "rules"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2133058521092792437",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2133058521092792437"
+  },
+  {
+   "id": "x-2133042994576318583",
+   "posted_at": "2026-12-16T03:34:14Z",
+   "author": "dani_avila7",
+   "date": "2026-12-15",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "/buddy is back until Jan 3",
+   "tip": "Run /buddy in the latest Claude Code to get a terminal pet; this time there are 26 species, and you keep your old buddy if you had one in April. It sits above the status bar, and clicking it changes its face and sends up hearts and emoticons.",
+   "source_type": "video",
+   "tags": [
+    "/buddy",
+    "fun"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2133042994576318583",
+   "video_timestamp": "0:00",
+   "source_id": "x-2133042994576318583",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132970520526426183",
+   "posted_at": "2026-12-15T22:46:15Z",
+   "author": "dani_avila7",
+   "date": "2026-12-15",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Try MCP Events in Claude Code",
+   "tip": "Start Claude Code with CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1 claude to turn on MCP Events (public beta). Your agent can then subscribe to events from an MCP server instead of only calling its tools, for example to learn that new versions of skills, subagents, hooks or MCP servers are available.",
+   "source_type": "video",
+   "tags": [
+    "MCP Events",
+    "environment variable",
+    "beta"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2132970520526426183",
+   "video_timestamp": "0:00",
+   "source_id": "x-2132970520526426183",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132933995763511721",
+   "posted_at": "2026-12-15T20:21:07Z",
+   "author": "claudeai",
+   "date": "2026-12-15",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Claim a Claude username to share artifacts",
+   "tip": "Max users in supported regions can now claim a Claude username and profile, share the artifacts they make, and see what others are building on Explore.",
+   "source_type": "post",
+   "tags": [
+    "username",
+    "profile",
+    "Explore"
+   ],
+   "source_url": "https://x.com/claudeai/status/2132933995763511721",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2132933995763511721"
+  },
+  {
+   "id": "x-2132901815448744129",
+   "posted_at": "2026-12-15T18:13:14Z",
+   "author": "adocomplete",
+   "date": "2026-12-15",
+   "topic": "Claude apps",
+   "subcategory": "Chat & permissions",
+   "title": "Let Auto pick the model in Claude Enterprise",
+   "tip": "Model routing is now available in Claude Enterprise: Auto (beta) reads your first message and picks Haiku, Sonnet or Opus for the task. Admins turn it on for the whole organization or by role.",
+   "source_type": "post",
+   "tags": [
+    "Auto",
+    "model routing",
+    "Enterprise",
+    "admins"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2132901815448744129",
+   "related_urls": [
+    "https://claude.com/resources/articles/auto-model-router"
+   ],
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16",
+   "source_id": "x-2132901815448744129"
+  },
+  {
+   "id": "x-2132935862727930006",
+   "posted_at": "2026-12-15T20:28:32Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-15",
+   "topic": "Claude Code",
+   "subcategory": "PR review & shipping",
+   "title": "Show nits again in /code-review",
+   "tip": "On Opus 5.5 and Fable below max effort, /code-review in the terminal and cloud now looks for missed bugs and hides minor findings and bugs that predate the change. Pass --include-nits or --include-pre-existing to see them (Claude Code 2.1.348).",
+   "source_type": "post",
+   "tags": [
+    "/code-review",
+    "--include-nits",
+    "2.1.348"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132935862727930006",
+   "source_id": "x-2132935849792663923",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132935862727930006-2",
+   "posted_at": "2026-12-15T20:28:32Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-15",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Read prompt attachments in UserPromptSubmit hooks",
+   "tip": "UserPromptSubmit hooks now receive the images and documents sent with the prompt, with a file path for each image (2.1.348).",
+   "source_type": "post",
+   "tags": [
+    "hooks",
+    "UserPromptSubmit",
+    "2.1.348"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132935862727930006",
+   "source_id": "x-2132935849792663923",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132935862727930006-3",
+   "posted_at": "2026-12-15T20:28:32Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-15",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Select text and open links in fullscreen mode",
+   "tip": "In fullscreen mode, press Shift+Left at an empty prompt to get a cursor for selecting text, and Ctrl+] to open the link under it (2.1.348).",
+   "source_type": "post",
+   "tags": [
+    "fullscreen",
+    "shortcuts",
+    "2.1.348"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132935862727930006",
+   "source_id": "x-2132935849792663923",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132935862727930006-4",
+   "posted_at": "2026-12-15T20:28:32Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-15",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Recover a damaged ~/.claude.json in claude -p",
+   "tip": "Set CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP and claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting (2.1.348).",
+   "source_type": "post",
+   "tags": [
+    "claude -p",
+    "config",
+    "2.1.348"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132935862727930006",
+   "source_id": "x-2132935849792663923",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132935862727930006-5",
+   "posted_at": "2026-12-15T20:28:32Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-15",
+   "topic": "Claude Code",
+   "subcategory": "Hooks & guardrails",
+   "title": "Allow a blocked piped command for the whole session",
+   "tip": "When auto mode blocks a command, commands with pipes or && can now be allowed for the session, not just once (2.1.348).",
+   "source_type": "post",
+   "tags": [
+    "auto mode",
+    "permissions",
+    "2.1.348"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132935862727930006",
+   "source_id": "x-2132935849792663923",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132935862727930006-6",
+   "posted_at": "2026-12-15T20:28:32Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-15",
+   "topic": "Prompting & context",
+   "subcategory": "Memory & dreaming",
+   "title": "Put strict rules in CLAUDE.md, not MEMORY.md",
+   "tip": "Auto memory's MEMORY.md is no longer presented to Claude as instructions it must follow exactly, so keep rules that must hold in CLAUDE.md (2.1.348).",
+   "source_type": "post",
+   "tags": [
+    "auto memory",
+    "MEMORY.md",
+    "CLAUDE.md",
+    "2.1.348"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132935862727930006",
+   "source_id": "x-2132935849792663923",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132935862727930006-7",
+   "posted_at": "2026-12-15T20:28:32Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-15",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Keep plugin names out of OpenTelemetry data",
+   "tip": "When you're signed in to Claude, OpenTelemetry cost, token and API request data now names third-party plugins and their skills. Set OTEL_LOG_TOOL_DETAILS=0 to leave those names out (2.1.348).",
+   "source_type": "post",
+   "tags": [
+    "OpenTelemetry",
+    "plugins",
+    "2.1.348"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132935862727930006",
+   "source_id": "x-2132935849792663923",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132935862727930006-8",
+   "posted_at": "2026-12-15T20:28:32Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-15",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Find lost marketplace edits in the plugins trash",
+   "tip": "Plugin marketplace updates no longer delete your own unpushed changes in the marketplace's folder: they go to ~/.claude/plugins/.trash for a while (2.1.348).",
+   "source_type": "post",
+   "tags": [
+    "plugins",
+    "marketplace",
+    "2.1.348"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132935862727930006",
+   "source_id": "x-2132935849792663923",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132935879186379067",
+   "posted_at": "2026-12-15T20:28:36Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-15",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Subagents",
+   "title": "Pass functions, not promises, to parallel() in workflows",
+   "tip": "The Workflow tool description now spells it out: parallel() takes functions, not promises, so map each item to () => agent(...) and await parallel(...) on that array. 2.1.348 also fixes workflows failing with \"parallel() expects an array of functions, not promises\".",
+   "source_type": "post",
+   "tags": [
+    "workflows",
+    "parallel()",
+    "2.1.348"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2132935879186379067",
+   "source_id": "x-2132935849792663923",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
   }
  ],
  "sources": [
@@ -11044,6 +11674,162 @@
    "date": "2026-12-14",
    "added_at": "2026-12-15T04:58:56-07:00",
    "edition": "2026-12-15"
+  },
+  {
+   "type": "video",
+   "title": "Voice conversations with Claude Code (beta)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 26,
+   "summary": "26-second demo (watched; terminal and diff frames checked): starting a voice call with the sound wave button (0:00), the spoken request and Claude's spoken reply (0:02), the timing command block (0:08), voice approval (0:14), the edited files and page.tsx diff (0:17), and the re-timed page (0:22).",
+   "id": "x-2132951643415367772",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 15: Workflow runs (Claude Platform)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched; code frame checked): the mail-room agent writing a workflow that runs readers and a checker (0:04), workshop.py creating the agent with multiagent workflow enabled (0:10), and the combined result, labeled an illustrative run (0:14).",
+   "id": "x-2132943793838293284",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2132943793838293284",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 15: Tab groups in Chrome",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched): three cabin tabs dragged into Claude's tab group (0:02), one comparison question in the side panel (0:04), Claude reading all 3 tabs and filling the table, and the session picked up on a phone (0:15).",
+   "id": "x-2132928688584785928",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2132928688584785928",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 15: Auto mode rules in prose (Claude Code)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 23,
+   "summary": "23-second animated clip (watched; settings.json and terminal frames checked): the autoMode environment and hard_deny entries (0:04), a run where routine commands pass, a prod delete is blocked and git push asks first (0:10), and the four rule tiers (0:16).",
+   "id": "x-2132913592563269919",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2132913592563269919",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "title": "Broadcast mode in the Claude desktop app (beta)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 13,
+   "summary": "13-second demo (watched): opening Settings (0:02), the Desktop app tab (0:05), the Broadcast mode toggle and its description (0:07), and keys and billing hidden afterwards (0:10).",
+   "id": "x-2132911536733602047",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2132911536733602047",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "title": "Build evals and hill climb on them with Claude Code",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 358,
+   "summary": "6-minute explainer (watched): what evals and hill climbing are and how a climbed score can hurt production (0:00 to 1:47), then five problems and fixes: vague checks (1:48), made-up inputs (2:32), noise (3:11), overfitting (3:43) and trade-offs (4:35), demonstrated with /claude-api build-eval and /claude-api hillclimb in Claude Code.",
+   "id": "x-2132891939620225367",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2132891939620225367",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "title": "/buddy is back in Claude Code",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 17,
+   "summary": "17-second clip (watched): an octopus buddy above the status bar reacting to clicks with faces, hearts and emoticons. The 26-species detail comes from the announcement adocomplete and ClaudeDevs quoted.",
+   "id": "x-2133042994576318583",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2133042994576318583",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "title": "MCP Events in Claude Code (public beta)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 8,
+   "summary": "8-second terminal clip (watched): launching Claude Code with CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1 claude (0:00).",
+   "id": "x-2132970520526426183",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2132970520526426183",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code 2.1.348 release card",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 41,
+   "summary": "41-second release card (watched): 104 CLI changes and 2 prompt changes, plus the three highlights. Tips come from the changelog thread.",
+   "id": "x-2132935849792663923",
+   "author": "ClaudeCodeLog",
+   "url": "https://x.com/ClaudeCodeLog/status/2132935849792663923",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2133058521092792437",
+   "type": "post",
+   "title": null,
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2133058521092792437",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132933995763511721",
+   "type": "post",
+   "title": null,
+   "author": "claudeai",
+   "url": "https://x.com/claudeai/status/2132933995763511721",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
+  },
+  {
+   "id": "x-2132901815448744129",
+   "type": "post",
+   "title": null,
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2132901815448744129",
+   "date": "2026-12-15",
+   "added_at": "2026-12-16T04:58:05-07:00",
+   "edition": "2026-12-16"
   }
  ],
  "schema_version": 2
