@@ -165,6 +165,10 @@
     "duet",
     "channel"
    ]
+  },
+  {
+   "name": "Microsoft 365 add-ins",
+   "keywords": []
   }
  ],
  "Prompting & context": [
@@ -259,6 +263,10 @@
     "harness",
     "anti-pattern"
    ]
+  },
+  {
+   "name": "Observability & tracing",
+   "keywords": []
   }
  ],
  "Verification & security": [
