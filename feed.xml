@@ -5,8 +5,106 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-18T11:52:37.923000+00:00</updated>
+  <updated>2026-12-19T11:52:56.097000+00:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude Code › PR review &amp; shipping: Fan out parallel worktree agents with a master prompt and repo UI skills</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeDevs/status/2134051927558324657"/>
+    <link rel="related" href="https://x.com/ClaudeDevs/status/2134051927558324657"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeDevs/status/2134051927558324657</id>
+    <published>2026-12-18T22:23:22Z</published>
+    <updated>2026-12-19T04:58:47-07:00</updated>
+    <author><name>@ClaudeDevs</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• 1:00 Fan out parallel worktree agents with a master prompt and repo UI skills: Use a setup script to spin up isolated git worktrees (recording paths and base SHAs in a workspace.json), then launch parallel Opus 5.5 implementation subagents with a master prompt giving each its worktree path, feature brief, stacked draft-PR target branch, and repo-specific skills (such as an arc-frontend skill enforcing local components and APIs).
+• 1:19 Run a fix-until-clean self-review skill for up to three rounds: When building multiple features in parallel, have Claude review and repair its own diffs before you look at them. Define a fix-until-clean skill that sends each diff to an independent reviewer subagent, reproduces findings with a failing test, fixes them, and re-reviews for up to three rounds—with a final rule to report unresolved blockers rather than claiming done.
+• 3:08 Trigger reviews with @claude review in GitHub PRs and fixes from Slack: Comment @claude review directly on a GitHub PR thread to kick off an automated review, or mention @Claude inside a Slack thread (for example, &quot;@Claude can you root cause and fix&quot;) to have Claude investigate and implement scoped changes while requiring your review before posting. (Source: https://x.com/ClaudeDevs/status/2134051927558324657)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Skills: Distribute skills via MCP servers now that Skills over MCP is GA in 2.1.353+</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134049289131147427"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2134049289131147427"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134049289131147427</id>
+    <published>2026-12-18T22:12:53Z</published>
+    <updated>2026-12-19T04:58:47-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• Distribute skills via MCP servers now that Skills over MCP is GA in 2.1.353+: With Skills over MCP generally available in Claude Code v2.1.353+, teams can host SKILL.md content on an MCP server instead of distributing local .claude/skills folders; connected users automatically get the server&#x27;s skills in their slash menu and stay up to date without cloning repos. (Source: https://x.com/dani_avila7/status/2134049289131147427)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Tool use: Call remote MCP servers directly from the Messages API with MCP connector</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134030956227117190"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2134030956227117190"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134030956227117190</id>
+    <published>2026-12-18T21:00:02Z</published>
+    <updated>2026-12-19T04:58:47-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• 0:05 Call remote MCP servers directly from the Messages API with MCP connector: You don&#x27;t need to run an MCP client to call a remote MCP server from the Messages API. Pass betas=[&quot;mcp-client-2025-11-20&quot;], an mcp_servers entry with the remote url and authorization_token, and a tools entry of type &quot;mcp_toolset&quot; using default_config: {&quot;enabled&quot;: False} plus configs to allowlist only specific tools; the API connects, executes the allowed tools, and returns the answer in a single request. (Source: https://x.com/adocomplete/status/2134030956227117190)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Commands &amp; settings: Fullscreen thumbnails, hover URL tooltips, and display env toggles in 2.1.353</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeCodeLog/status/2134029944489419182"/>
+    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2134029944489419182"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeCodeLog/status/2134029944489419182</id>
+    <published>2026-12-18T20:56:01Z</published>
+    <updated>2026-12-19T04:58:47-07:00</updated>
+    <author><name>@ClaudeCodeLog</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• Fullscreen thumbnails, hover URL tooltips, and display env toggles in 2.1.353: Fullscreen mode in Ghostty and kitty adds clickable image thumbnails (CLAUDE_CODE_IMAGE_THUMBNAILS=0 to disable), hover link tooltips, dialog dimming (CLAUDE_CODE_DIM_BEHIND_DIALOGS=0), and U+ codes for invisible characters (CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS=0). Use /config to toggle &quot;Show previews in local notifications&quot; or &quot;Reduce motion&quot;.
+• Hook precedence, onFailure: continue for mcp_tool hooks, and instant sandbox rule removal: User-level disableAllHooks, disableSkillShellExecution, and &quot;skipWebFetchPreflight&quot;: false now override .claude/settings.json (while settings.local.json still wins). Set &quot;onFailure&quot;: &quot;continue&quot; on mcp_tool hooks if you want actions to proceed when the server drops. Deleting a sandbox site&#x27;s &quot;always allow&quot; rule in /permissions now takes effect immediately with no restart, and auto mode sees your permissions.deny and autoMode deny rules on every provider.
+• Use claude doctor to diagnose Chrome policy blocks and sandbox conflicts: claude doctor now adds a Claude in Chrome section that names the org policy key when disabled, and warns on macOS/Linux about Windows-style sandbox paths in your settings or a managed sandbox.enabled: false overriding your local sandbox config.
+• Call app-only MCP tools in Mods with { asApp: true } and install plugins in VSCode: In Claude Code Mods, pass { asApp: true } to $.mcp.call to invoke MCP tools marked _meta.ui.visibility: [&quot;app&quot;] that stay hidden from the model. In VSCode, run /plugin install &lt;plugin&gt;@&lt;marketplace&gt; or --marketplace &lt;source&gt; to open the install step directly.
+• Use with-network-secrets in cloud setup scripts and --hide-token-from-sandbox on self-hosted runners: Prefix commands in Claude Code on the web setup scripts with with-network-secrets to use environment network secrets (such as private package registries), and pass --hide-token-from-sandbox on non-Windows self-hosted runners so sandboxed Bash commands get a stand-in session token. Cloud sessions also drop DSA / original Diffie-Hellman servers on or after Jan 4, 2027.
+• Bash blocks find with -prune and -delete; claude-code-guide adds Claude Ship docs: On macOS and Linux, the Bash tool now refuses find commands that combine -prune and -delete to prevent deleting files inside pruned directories. In the system prompt, claude-code-guide adds Claude Ship (Code Review, PR Steward, Claude Approvals) as a sixth domain and fetches Ship docs before answering; Code Review admin settings also add a per-PR cost CSV export.
+• 0:15 Claude Code 2.1.353: Skills over MCP GA, ctrl+x d deny shortcut, and earlier_results JSON: Skills from MCP servers are now generally available. Press ctrl+x d to deny a blocked site or command and move on to the next prompt, and read earlier_results in claude -p --output-format json to capture earlier turns&#x27; answers when background work triggers another turn. (Source: https://x.com/ClaudeCodeLog/status/2134029944489419182)</summary>
+  </entry>
+  <entry>
+    <title>Projects &amp; cloud sessions › Projects: Approve Project permissions in the coordinator as Auto mode blocks ~40% less</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeDevs/status/2134024457635373324"/>
+    <link rel="related" href="https://x.com/ClaudeDevs/status/2134024459103388134"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeDevs/status/2134024457635373324</id>
+    <published>2026-12-18T20:34:13Z</published>
+    <updated>2026-12-19T04:58:47-07:00</updated>
+    <author><name>@ClaudeDevs</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• 0:01 Approve Project permissions in the coordinator as Auto mode blocks ~40% less: Auto mode in Claude Code Projects now blocks about 40% less often than in early December—letting safe installs, cleanups, and test runs proceed hands-off while still pausing on destructive steps. When a thread does need permission, you can approve it directly in the coordinator view; use /feedback when Claude asks unnecessarily.
+• 0:01 Start a voice call with a Project to delegate parallel threads: Start a live call inside a Claude Code Project and ask for anything you would type. Claude splits work into parallel threads and executes while you keep talking, reporting back as tasks finish and asking before actions like merging.
+• 0:06 Projects expand to 50 GB storage with thread keyboard shortcuts and iOS Home Screen launch: Projects on Max, Ultra, Team, and Enterprise now get 50 GB of storage each (up from 10 GB) with more reliable local computer threads. In the web UI, use Option+Down/Up (⌥↓/⌥↑) to cycle threads and Option+J (⌥J) to jump back to chat; on iPhone, use the iOS Shortcuts app&#x27;s Open Project action to pin a project to your Home Screen; and macOS notifications now show the project icon, thread name, and exact prompt. (Source: https://x.com/ClaudeDevs/status/2134024459103388134)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Desktop apps &amp; artifacts: Claim a claude.ai/u/&lt;username&gt; profile to share and remix artifacts</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134015847635329130"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2134015847635329130"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134015847635329130</id>
+    <published>2026-12-18T20:00:00Z</published>
+    <updated>2026-12-19T04:58:47-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• 0:08 Claim a claude.ai/u/&lt;username&gt; profile to share and remix artifacts: Claim a username (available on Pro accounts as well) to create a profile page at claude.ai/u/&lt;username&gt; for sharing artifacts you&#x27;ve built. Check spelling carefully before creating it—you can&#x27;t change the handle yourself. Profiles default to Private; fill the grid with artifacts, toggle to Public when ready, and visitors can take an editable copy without changing your original. (Source: https://x.com/adocomplete/status/2134015847635329130)</summary>
+  </entry>
+  <entry>
+    <title>Projects &amp; cloud sessions › Long-running cloud sessions: Start background cloud sessions with claude --cloud and pull them home with --teleport</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134000753387659407"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2134000753387659407"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134000753387659407</id>
+    <published>2026-12-18T19:00:02Z</published>
+    <updated>2026-12-19T04:58:47-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• 0:14 Start background cloud sessions with claude --cloud and pull them home with --teleport: Run claude --cloud from your terminal to launch full asynchronous Claude Code sessions in the cloud, monitor or steer them from mobile, then run claude --teleport locally to pick a session from the interactive menu and bring its branch and conversation straight back into your local terminal. (Source: https://x.com/adocomplete/status/2134000753387659407)</summary>
+  </entry>
+  <entry>
+    <title>Prompting &amp; context › CLAUDE.md &amp; instructions: Structure repo instructions in 3 levels: @AGENTS.md, routing table, and SKILL.md</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133997517679231028"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2133997517679231028"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133997517679231028</id>
+    <published>2026-12-18T18:47:10Z</published>
+    <updated>2026-12-19T04:58:47-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-19"/>
+    <summary>• Structure repo instructions in 3 levels: @AGENTS.md, routing table, and SKILL.md: Following Anthropic&#x27;s Rattle repo pattern, keep CLAUDE.md to a single line (@AGENTS.md), keep AGENTS.md short with general rules plus a file-type routing table pointing to skills/*/SKILL.md, and store detailed domain instructions in those SKILL.md files so ~500 lines stay out of context until a task actually touches matching files. (Source: https://x.com/dani_avila7/status/2133997517679231028)</summary>
+  </entry>
   <entry>
     <title>Prompting &amp; context › CLAUDE.md &amp; instructions: Cut down CLAUDE.md and SKILL.md files on Opus 5.5</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133796114457403698"/>
@@ -676,108 +774,5 @@
     <author><name>@ClaudeDevs</name></author>
     <category term="edition-2026-12-15"/>
     <summary>• Background auto-compact, and how to turn it off: In local Claude Code sessions auto-compact now starts in the background: Claude writes the summary before your context fills, so it&#x27;s usually ready when you need it. It can use slightly more of your plan; turn it off in /config. (Source: https://x.com/ClaudeDevs/status/2132513194094846332)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Desktop, themes &amp; simulators: Claude Console viewer mod for Claude Code (/console)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132225370208215478"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2132225370208215478"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132225370208215478</id>
-    <published>2026-12-13T21:25:17Z</published>
-    <updated>2026-12-14T04:53:26-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>20-second screen recording (watched): running /console (0:00), the Claude Console side panel with Agents, Sessions, Deployments, Environments, Memory, Credential vaults, Files and Skills (0:03), and expanding a session, an agent and a file (0:07 to 0:19). A follow-up post&#x27;s screenshot (checked) shows the ant auth login prompt when signed out.
-• /console needs the ant CLI signed in: The /console mod reads the Console through the ant CLI, so install ant and sign in with ant auth login. If you&#x27;re signed out, the panel says so; run ! ant auth login from the prompt (it opens your browser), then press check again.
-• 0:00 Browse Claude Console from a Claude Code side panel: dani_avila7&#x27;s console-viewer mod adds /console, which opens a side panel listing your Claude Managed Agents resources: Agents, Sessions, Deployments, Environments, Memory, Credential vaults, Files and Skills. Expand an item to see details such as a session&#x27;s agent, environment and token counts, without leaving Claude Code. Install: npx claude-code-templates@latest --mod ui/console-viewer (Source: https://x.com/dani_avila7/status/2132225370208215478)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Duet: Connect 1Password to Claude Duet</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132299466191622260"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2132299466191622260"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132299466191622260</id>
-    <published>2026-12-14T02:19:43Z</published>
-    <updated>2026-12-14T04:53:26-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>11-second screen recording (watched): Settings &gt; Plugins (0:00), scrolling to the bottom bar and clicking Credentials (0:07), and 1Password shown as Connected (0:08).
-• 0:07 Connect 1Password to Claude Duet: In Claude Duet, go to Settings &gt; Plugins, scroll to the bottom and click Credentials, then connect your 1Password account. Duet can then reach your accounts through 1Password; the Credentials dialog shows 1Password as Connected. (Source: https://x.com/dani_avila7/status/2132299466191622260)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Skills: Advent of Claude Day 13: Skills in the API (Claude Platform)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132219006992142626"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2132219006992142626"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132219006992142626</id>
-    <published>2026-12-13T21:00:00Z</published>
-    <updated>2026-12-14T04:53:26-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>21-second animated clip (watched; code frame checked): a Messages request with the pptx skill in container and the code_execution tool (0:04), running deck.py and downloading gingerbread.pptx (0:09), and the four-slide deck (0:13).
-• 0:04 Load Agent Skills right in a Messages API request: Pass skills in the request&#x27;s container: for a prebuilt one use {&quot;type&quot;: &quot;anthropic&quot;, &quot;skill_id&quot;: &quot;pptx&quot;, &quot;version&quot;: &quot;latest&quot;}, and add the code_execution tool (the demo uses type &quot;code_execution_20250825&quot; with model &quot;claude-opus-5-5&quot;). Prebuilt skills cover pptx, xlsx, docx and pdf, and skills you upload yourself load the same way.
-• 0:09 Get a real file back from a skill call: Ask for the document in plain words (the demo prompt is &quot;4 slides: gingerbread economics&quot;). The response comes back with a file_id you can download, here gingerbread.pptx, a real four-slide deck. (Source: https://x.com/adocomplete/status/2132219006992142626)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Mobile &amp; Apple Watch: Advent of Claude Day 13: Phone app actions</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132203906965086649"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2132203906965086649"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132203906965086649</id>
-    <published>2026-12-13T20:00:00Z</published>
-    <updated>2026-12-14T04:53:26-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>21-second animated clip (watched): a location and map request with a one-time permission (0:03), booking a calendar slot and a reminder (0:09), and a drafted text waiting for you to tap Send (0:14).
-• 0:03 Chain phone apps in one request: On your phone, one request can have Claude use your location and the map to find somewhere nearby, check your calendar for a free slot, add a reminder and draft a text. In the demo, &quot;Winter market near me, open now, walkable&quot; is followed by &quot;Book an hour there when I am free, remind me to bring cash&quot;.
-• 0:05 Phone actions ask permission and leave sending to you: Claude asks for each permission (such as Location, &quot;allowed once&quot;) the first time it needs it. A drafted message waits with Send and Edit buttons, so nothing goes out until you tap Send yourself. (Source: https://x.com/adocomplete/status/2132203906965086649)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: Advent of Claude Day 13: /btw side questions (Claude Code)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132188811513770397"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2132188811513770397"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132188811513770397</id>
-    <published>2026-12-13T19:00:01Z</published>
-    <updated>2026-12-14T04:53:26-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-14"/>
-    <summary>21-second animated clip (watched; terminal frame checked): typing /btw mid-task (0:04), the answer overlay with f fork, c copy, Esc dismiss while work continues (0:09), and forking the question into its own agent (0:14).
-• 0:04 Ask a side question with /btw without interrupting Claude: While Claude Code is busy, type /btw and your question. The answer pops up in a separate overlay from what Claude already knows, the main job keeps running, and the exchange leaves no trace in the conversation history. Press c to copy the answer or Esc to dismiss it.
-• 0:14 Press f to fork a /btw answer into its own agent: In the /btw overlay, press f to turn the side question into its own agent. In the demo the fork checks for unused toppings while the main agent finishes the migration, and the fork reports two orphans it found. (Source: https://x.com/adocomplete/status/2132188811513770397)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Duet: Pin an artifact to the Claude Duet tab bar</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2131918280977703328"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2131918280977703328"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2131918280977703328</id>
-    <published>2026-12-13T01:05:01Z</published>
-    <updated>2026-12-13T04:57:08-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>20-second screen recording (watched): the ••• menu&#x27;s &quot;Add to tab bar&quot; (0:04), opening the pinned artifact from the bottom bar (0:08), and &quot;Remove from tab bar&quot; (0:15).
-• 0:03 Pin an artifact to Duet&#x27;s bottom bar: In Claude Duet, open an artifact, tap the ••• menu at the top right and choose &quot;Add to tab bar&quot;. It gets its own icon in the bottom bar, so one tap opens it from anywhere. Use &quot;Remove from tab bar&quot; on that icon to unpin it. (Source: https://x.com/dani_avila7/status/2131918280977703328)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Desktop, themes &amp; simulators: Claude Code Wrapped 2026 mod</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2131854440462156087"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2131854440462156087"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2131854440462156087</id>
-    <published>2026-12-12T20:51:21Z</published>
-    <updated>2026-12-13T04:57:08-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>34-second screen recording (watched): running /wrapped (0:00) and clicking through the 13 stats slides (0:02 on). A follow-up post&#x27;s 33-second clip (also watched) shows the same slides plus the Esc/Enter close hints.
-• Open Wrapped in the side pane: /wrapped opens full screen by default; run /wrapped side to open it in the side pane instead.
-• 0:00 See your Claude Code year with the Wrapped mod: dani_avila7&#x27;s Claude Code Wrapped 2026 mod shows your year&#x27;s stats (sessions, messages, tool calls, active days, favorite models, tokens, top tools and projects, streaks) as a slideshow built only from local data, so results depend on which machine you run it on. Install: npx claude-code-templates@latest --mod ui/wrapped, then run /wrapped. Click or press → for the next slide, ← to go back, Esc to close. (Source: https://x.com/dani_avila7/status/2131854440462156087)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Tool use: Advent of Claude Day 12: Browser toolset (Claude Platform)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2131856619063628096"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2131856619063628096"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2131856619063628096</id>
-    <published>2026-12-12T21:00:00Z</published>
-    <updated>2026-12-13T04:57:08-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-13"/>
-    <summary>21-second animated clip (watched; code frame checked): passing a browser subclass in tools to the tool runner (0:03), Claude reading, finding and clicking on a timetable page (0:08), and a URL policy blocking an off-limits host (0:14).
-• 0:03 Hand Claude a browser by passing it in tools: The Python and TypeScript SDKs ship a browser toolset class: subclass it with your own driver, then pass the instance in tools to client.beta.messages.tool_runner (the demo uses tools=[browser] with model &quot;claude-opus-5-5&quot;). The runner handles the tool loop, so you just iterate over the messages it yields.
-• 0:08 Claude reads, finds and clicks on the page for you: With the browser toolset in place, Claude works the page with actions such as read_page, find and left_click. In the demo it compares fares in a timetable and answers with the cheapest train without booking it, as the prompt asked.
-• 0:14 Fence the browser in with a URL policy: Give your browser a url_policy to allow or block hosts. In the demo, navigating to the allowed timetable site succeeds, a jump to an off-limits domain is blocked as &quot;not on an allowed host&quot;, and Claude goes back to the allowed page. (Source: https://x.com/adocomplete/status/2131856619063628096)</summary>
   </entry>
 </feed>

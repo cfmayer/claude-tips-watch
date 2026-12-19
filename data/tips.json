@@ -8,7 +8,7 @@
     "keep_rule": "Claude and Anthropic-tooling",
     "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
   },
-  "last_run": "2026-12-18T11:52:37.923Z",
+  "last_run": "2026-12-19T11:52:56.097Z",
   "window": {
     "start": "2026-11-12",
     "end": "2026-11-19"
@@ -278,6 +278,14 @@
       "window": "2026-12-17/2026-12-18",
       "tips_added": 26,
       "sources_added": 13,
+      "source_summaries_updated": 0
+    },
+    {
+      "at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19",
+      "window": "2026-12-18/2026-12-19",
+      "tips_added": 18,
+      "sources_added": 8,
       "source_summaries_updated": 0
     }
   ],
@@ -10855,6 +10863,425 @@
       "video_timestamp": "0:20",
       "added_at": "2026-12-18T04:58:48-07:00",
       "edition": "2026-12-18"
+    },
+    {
+      "id": "x-2134051927558324657",
+      "posted_at": "2026-12-18T22:23:22Z",
+      "author": "ClaudeDevs",
+      "date": "2026-12-18",
+      "topic": "Claude Code",
+      "subcategory": "PR review & shipping",
+      "title": "Run a fix-until-clean self-review skill for up to three rounds",
+      "tip": "When building multiple features in parallel, have Claude review and repair its own diffs before you look at them. Define a fix-until-clean skill that sends each diff to an independent reviewer subagent, reproduces findings with a failing test, fixes them, and re-reviews for up to three rounds—with a final rule to report unresolved blockers rather than claiming done.",
+      "credit": "Amy at @DecagonAI",
+      "source_type": "video",
+      "source_url": "https://x.com/ClaudeDevs/status/2134051927558324657",
+      "source_id": "https://x.com/ClaudeDevs/status/2134051927558324657",
+      "tags": [
+        "skill",
+        "code review",
+        "subagents",
+        "fix-until-clean",
+        "video"
+      ],
+      "video_timestamp": "1:19",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134051927558324657-2",
+      "posted_at": "2026-12-18T22:23:22Z",
+      "author": "ClaudeDevs",
+      "date": "2026-12-18",
+      "topic": "Subagents, skills & plugins",
+      "subcategory": "Subagents",
+      "title": "Fan out parallel worktree agents with a master prompt and repo UI skills",
+      "tip": "Use a setup script to spin up isolated git worktrees (recording paths and base SHAs in a workspace.json), then launch parallel Opus 5.5 implementation subagents with a master prompt giving each its worktree path, feature brief, stacked draft-PR target branch, and repo-specific skills (such as an arc-frontend skill enforcing local components and APIs).",
+      "credit": "Amy at @DecagonAI",
+      "source_type": "video",
+      "source_url": "https://x.com/ClaudeDevs/status/2134051927558324657",
+      "source_id": "https://x.com/ClaudeDevs/status/2134051927558324657",
+      "tags": [
+        "worktrees",
+        "parallel",
+        "subagents",
+        "skills",
+        "video"
+      ],
+      "video_timestamp": "1:00",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134051927558324657-3",
+      "posted_at": "2026-12-18T22:23:22Z",
+      "author": "ClaudeDevs",
+      "date": "2026-12-18",
+      "topic": "Claude Code",
+      "subcategory": "PR review & shipping",
+      "title": "Trigger reviews with @claude review in GitHub PRs and fixes from Slack",
+      "tip": "Comment @claude review directly on a GitHub PR thread to kick off an automated review, or mention @Claude inside a Slack thread (for example, \"@Claude can you root cause and fix\") to have Claude investigate and implement scoped changes while requiring your review before posting.",
+      "credit": "Amy at @DecagonAI",
+      "source_type": "video",
+      "source_url": "https://x.com/ClaudeDevs/status/2134051927558324657",
+      "source_id": "https://x.com/ClaudeDevs/status/2134051927558324657",
+      "tags": [
+        "github",
+        "slack",
+        "code review",
+        "video"
+      ],
+      "video_timestamp": "3:08",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134030956227117190",
+      "posted_at": "2026-12-18T21:00:02Z",
+      "author": "adocomplete",
+      "date": "2026-12-18",
+      "topic": "Claude API & platform",
+      "subcategory": "Tool use",
+      "title": "Call remote MCP servers directly from the Messages API with MCP connector",
+      "tip": "You don't need to run an MCP client to call a remote MCP server from the Messages API. Pass betas=[\"mcp-client-2025-11-20\"], an mcp_servers entry with the remote url and authorization_token, and a tools entry of type \"mcp_toolset\" using default_config: {\"enabled\": False} plus configs to allowlist only specific tools; the API connects, executes the allowed tools, and returns the answer in a single request.",
+      "source_type": "video",
+      "source_url": "https://x.com/adocomplete/status/2134030956227117190",
+      "tags": [
+        "mcp",
+        "messages api",
+        "toolset",
+        "allowlist",
+        "video"
+      ],
+      "video_timestamp": "0:05",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19",
+      "source_id": "x-2134030956227117190"
+    },
+    {
+      "id": "x-2134015847635329130",
+      "posted_at": "2026-12-18T20:00:00Z",
+      "author": "adocomplete",
+      "date": "2026-12-18",
+      "topic": "Claude apps",
+      "subcategory": "Desktop apps & artifacts",
+      "title": "Claim a claude.ai/u/<username> profile to share and remix artifacts",
+      "tip": "Claim a username (available on Pro accounts as well) to create a profile page at claude.ai/u/<username> for sharing artifacts you've built. Check spelling carefully before creating it—you can't change the handle yourself. Profiles default to Private; fill the grid with artifacts, toggle to Public when ready, and visitors can take an editable copy without changing your original.",
+      "source_type": "video",
+      "source_url": "https://x.com/adocomplete/status/2134015847635329130",
+      "related_urls": [
+        "https://x.com/adocomplete/status/2134026848464236644"
+      ],
+      "tags": [
+        "profiles",
+        "artifacts",
+        "remix",
+        "pro",
+        "video"
+      ],
+      "video_timestamp": "0:08",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19",
+      "source_id": "x-2134015847635329130"
+    },
+    {
+      "id": "x-2134000753387659407",
+      "posted_at": "2026-12-18T19:00:02Z",
+      "author": "adocomplete",
+      "date": "2026-12-18",
+      "topic": "Projects & cloud sessions",
+      "subcategory": "Long-running cloud sessions",
+      "title": "Start background cloud sessions with claude --cloud and pull them home with --teleport",
+      "tip": "Run claude --cloud from your terminal to launch full asynchronous Claude Code sessions in the cloud, monitor or steer them from mobile, then run claude --teleport locally to pick a session from the interactive menu and bring its branch and conversation straight back into your local terminal.",
+      "source_type": "video",
+      "source_url": "https://x.com/adocomplete/status/2134000753387659407",
+      "tags": [
+        "cloud",
+        "teleport",
+        "cli",
+        "mobile",
+        "video"
+      ],
+      "video_timestamp": "0:14",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19",
+      "source_id": "x-2134000753387659407"
+    },
+    {
+      "id": "x-2134024457635373324",
+      "posted_at": "2026-12-18T20:34:13Z",
+      "author": "ClaudeDevs",
+      "date": "2026-12-18",
+      "topic": "Projects & cloud sessions",
+      "subcategory": "Projects",
+      "title": "Approve Project permissions in the coordinator as Auto mode blocks ~40% less",
+      "tip": "Auto mode in Claude Code Projects now blocks about 40% less often than in early December—letting safe installs, cleanups, and test runs proceed hands-off while still pausing on destructive steps. When a thread does need permission, you can approve it directly in the coordinator view; use /feedback when Claude asks unnecessarily.",
+      "source_type": "video",
+      "source_url": "https://x.com/ClaudeDevs/status/2134024459103388134",
+      "source_id": "https://x.com/ClaudeDevs/status/2134024457635373324",
+      "tags": [
+        "projects",
+        "auto mode",
+        "coordinator",
+        "permissions",
+        "video"
+      ],
+      "video_timestamp": "0:01",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134024457635373324-2",
+      "posted_at": "2026-12-18T20:34:13Z",
+      "author": "ClaudeDevs",
+      "date": "2026-12-18",
+      "topic": "Projects & cloud sessions",
+      "subcategory": "Projects",
+      "title": "Start a voice call with a Project to delegate parallel threads",
+      "tip": "Start a live call inside a Claude Code Project and ask for anything you would type. Claude splits work into parallel threads and executes while you keep talking, reporting back as tasks finish and asking before actions like merging.",
+      "source_type": "video",
+      "source_url": "https://x.com/ClaudeDevs/status/2134024460596638018",
+      "source_id": "https://x.com/ClaudeDevs/status/2134024457635373324",
+      "tags": [
+        "projects",
+        "voice",
+        "parallel",
+        "video"
+      ],
+      "video_timestamp": "0:01",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134024457635373324-3",
+      "posted_at": "2026-12-18T20:34:13Z",
+      "author": "ClaudeDevs",
+      "date": "2026-12-18",
+      "topic": "Projects & cloud sessions",
+      "subcategory": "Projects",
+      "title": "Projects expand to 50 GB storage with thread keyboard shortcuts and iOS Home Screen launch",
+      "tip": "Projects on Max, Ultra, Team, and Enterprise now get 50 GB of storage each (up from 10 GB) with more reliable local computer threads. In the web UI, use Option+Down/Up (⌥↓/⌥↑) to cycle threads and Option+J (⌥J) to jump back to chat; on iPhone, use the iOS Shortcuts app's Open Project action to pin a project to your Home Screen; and macOS notifications now show the project icon, thread name, and exact prompt.",
+      "source_type": "video",
+      "source_url": "https://x.com/ClaudeDevs/status/2134024463645888513",
+      "source_id": "https://x.com/ClaudeDevs/status/2134024457635373324",
+      "related_urls": [
+        "https://x.com/ClaudeDevs/status/2134024462140101030"
+      ],
+      "tags": [
+        "projects",
+        "storage",
+        "shortcuts",
+        "ios",
+        "notifications",
+        "video"
+      ],
+      "video_timestamp": "0:06",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2133997517679231028",
+      "posted_at": "2026-12-18T18:47:10Z",
+      "author": "dani_avila7",
+      "date": "2026-12-18",
+      "topic": "Prompting & context",
+      "subcategory": "CLAUDE.md & instructions",
+      "title": "Structure repo instructions in 3 levels: @AGENTS.md, routing table, and SKILL.md",
+      "tip": "Following Anthropic's Rattle repo pattern, keep CLAUDE.md to a single line (@AGENTS.md), keep AGENTS.md short with general rules plus a file-type routing table pointing to skills/*/SKILL.md, and store detailed domain instructions in those SKILL.md files so ~500 lines stay out of context until a task actually touches matching files.",
+      "source_type": "post",
+      "source_url": "https://x.com/dani_avila7/status/2133997517679231028",
+      "related_urls": [
+        "https://github.com/anthropics/rattle/tree/main"
+      ],
+      "tags": [
+        "CLAUDE.md",
+        "AGENTS.md",
+        "skills",
+        "context"
+      ],
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19",
+      "source_id": "x-2133997517679231028"
+    },
+    {
+      "id": "x-2134049289131147427",
+      "posted_at": "2026-12-18T22:12:53Z",
+      "author": "dani_avila7",
+      "date": "2026-12-18",
+      "topic": "Subagents, skills & plugins",
+      "subcategory": "Skills",
+      "title": "Distribute skills via MCP servers now that Skills over MCP is GA in 2.1.353+",
+      "tip": "With Skills over MCP generally available in Claude Code v2.1.353+, teams can host SKILL.md content on an MCP server instead of distributing local .claude/skills folders; connected users automatically get the server's skills in their slash menu and stay up to date without cloning repos.",
+      "source_type": "article",
+      "source_url": "https://x.com/dani_avila7/status/2134049289131147427",
+      "related_urls": [
+        "https://medium.com/@dan.avila7/claude-code-can-now-get-skills-from-an-mcp-server-heres-how-to-use-them-0854aa81e124"
+      ],
+      "tags": [
+        "skills",
+        "mcp",
+        "distribution",
+        "2.1.353"
+      ],
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19",
+      "source_id": "x-2134049289131147427"
+    },
+    {
+      "id": "x-2134029944489419182",
+      "posted_at": "2026-12-18T20:56:01Z",
+      "author": "ClaudeCodeLog",
+      "date": "2026-12-18",
+      "topic": "Claude Code",
+      "subcategory": "Releases & changelog",
+      "title": "Claude Code 2.1.353: Skills over MCP GA, ctrl+x d deny shortcut, and earlier_results JSON",
+      "tip": "Skills from MCP servers are now generally available. Press ctrl+x d to deny a blocked site or command and move on to the next prompt, and read earlier_results in claude -p --output-format json to capture earlier turns' answers when background work triggers another turn.",
+      "source_type": "video",
+      "source_url": "https://x.com/ClaudeCodeLog/status/2134029944489419182",
+      "source_id": "https://x.com/ClaudeCodeLog/status/2134029944489419182",
+      "related_urls": [
+        "https://github.com/marckrenn/claude-code-changelog/releases/tag/v2.1.353"
+      ],
+      "tags": [
+        "2.1.353",
+        "mcp",
+        "shortcuts",
+        "json",
+        "video"
+      ],
+      "video_timestamp": "0:15",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134029944489419182-2",
+      "posted_at": "2026-12-18T20:56:05Z",
+      "author": "ClaudeCodeLog",
+      "date": "2026-12-18",
+      "topic": "Claude Code",
+      "subcategory": "Commands & settings",
+      "title": "Fullscreen thumbnails, hover URL tooltips, and display env toggles in 2.1.353",
+      "tip": "Fullscreen mode in Ghostty and kitty adds clickable image thumbnails (CLAUDE_CODE_IMAGE_THUMBNAILS=0 to disable), hover link tooltips, dialog dimming (CLAUDE_CODE_DIM_BEHIND_DIALOGS=0), and U+ codes for invisible characters (CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS=0). Use /config to toggle \"Show previews in local notifications\" or \"Reduce motion\".",
+      "source_type": "post",
+      "source_url": "https://x.com/ClaudeCodeLog/status/2134029959777640716",
+      "source_id": "https://x.com/ClaudeCodeLog/status/2134029944489419182",
+      "tags": [
+        "2.1.353",
+        "terminal",
+        "env vars",
+        "config"
+      ],
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134029944489419182-3",
+      "posted_at": "2026-12-18T20:56:05Z",
+      "author": "ClaudeCodeLog",
+      "date": "2026-12-18",
+      "topic": "Claude Code",
+      "subcategory": "Hooks & guardrails",
+      "title": "Hook precedence, onFailure: continue for mcp_tool hooks, and instant sandbox rule removal",
+      "tip": "User-level disableAllHooks, disableSkillShellExecution, and \"skipWebFetchPreflight\": false now override .claude/settings.json (while settings.local.json still wins). Set \"onFailure\": \"continue\" on mcp_tool hooks if you want actions to proceed when the server drops. Deleting a sandbox site's \"always allow\" rule in /permissions now takes effect immediately with no restart, and auto mode sees your permissions.deny and autoMode deny rules on every provider.",
+      "source_type": "post",
+      "source_url": "https://x.com/ClaudeCodeLog/status/2134029959777640716",
+      "source_id": "https://x.com/ClaudeCodeLog/status/2134029944489419182",
+      "tags": [
+        "2.1.353",
+        "hooks",
+        "sandbox",
+        "permissions",
+        "auto mode"
+      ],
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134029944489419182-4",
+      "posted_at": "2026-12-18T20:56:05Z",
+      "author": "ClaudeCodeLog",
+      "date": "2026-12-18",
+      "topic": "Claude Code",
+      "subcategory": "Commands & settings",
+      "title": "Use claude doctor to diagnose Chrome policy blocks and sandbox conflicts",
+      "tip": "claude doctor now adds a Claude in Chrome section that names the org policy key when disabled, and warns on macOS/Linux about Windows-style sandbox paths in your settings or a managed sandbox.enabled: false overriding your local sandbox config.",
+      "source_type": "post",
+      "source_url": "https://x.com/ClaudeCodeLog/status/2134029959777640716",
+      "source_id": "https://x.com/ClaudeCodeLog/status/2134029944489419182",
+      "tags": [
+        "2.1.353",
+        "doctor",
+        "sandbox",
+        "chrome"
+      ],
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134029944489419182-5",
+      "posted_at": "2026-12-18T20:56:05Z",
+      "author": "ClaudeCodeLog",
+      "date": "2026-12-18",
+      "topic": "Claude Code",
+      "subcategory": "Desktop, themes & simulators",
+      "title": "Call app-only MCP tools in Mods with { asApp: true } and install plugins in VSCode",
+      "tip": "In Claude Code Mods, pass { asApp: true } to $.mcp.call to invoke MCP tools marked _meta.ui.visibility: [\"app\"] that stay hidden from the model. In VSCode, run /plugin install <plugin>@<marketplace> or --marketplace <source> to open the install step directly.",
+      "source_type": "post",
+      "source_url": "https://x.com/ClaudeCodeLog/status/2134029959777640716",
+      "source_id": "https://x.com/ClaudeCodeLog/status/2134029944489419182",
+      "tags": [
+        "2.1.353",
+        "mods",
+        "mcp",
+        "vscode",
+        "plugins"
+      ],
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134029944489419182-6",
+      "posted_at": "2026-12-18T20:56:05Z",
+      "author": "ClaudeCodeLog",
+      "date": "2026-12-18",
+      "topic": "Projects & cloud sessions",
+      "subcategory": "Long-running cloud sessions",
+      "title": "Use with-network-secrets in cloud setup scripts and --hide-token-from-sandbox on self-hosted runners",
+      "tip": "Prefix commands in Claude Code on the web setup scripts with with-network-secrets to use environment network secrets (such as private package registries), and pass --hide-token-from-sandbox on non-Windows self-hosted runners so sandboxed Bash commands get a stand-in session token. Cloud sessions also drop DSA / original Diffie-Hellman servers on or after Jan 4, 2027.",
+      "source_type": "post",
+      "source_url": "https://x.com/ClaudeCodeLog/status/2134029959777640716",
+      "source_id": "https://x.com/ClaudeCodeLog/status/2134029944489419182",
+      "tags": [
+        "2.1.353",
+        "cloud",
+        "secrets",
+        "self-hosted",
+        "sandbox"
+      ],
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134029944489419182-7",
+      "posted_at": "2026-12-18T20:56:11Z",
+      "author": "ClaudeCodeLog",
+      "date": "2026-12-18",
+      "topic": "Verification & security",
+      "subcategory": "Sandboxing",
+      "title": "Bash blocks find with -prune and -delete; claude-code-guide adds Claude Ship docs",
+      "tip": "On macOS and Linux, the Bash tool now refuses find commands that combine -prune and -delete to prevent deleting files inside pruned directories. In the system prompt, claude-code-guide adds Claude Ship (Code Review, PR Steward, Claude Approvals) as a sixth domain and fetches Ship docs before answering; Code Review admin settings also add a per-PR cost CSV export.",
+      "source_type": "post",
+      "source_url": "https://x.com/ClaudeCodeLog/status/2134029984679239912",
+      "source_id": "https://x.com/ClaudeCodeLog/status/2134029944489419182",
+      "tags": [
+        "2.1.353",
+        "bash",
+        "safety",
+        "claude ship",
+        "code review"
+      ],
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
     }
   ],
   "sources": [
@@ -13445,6 +13872,86 @@
       "date": "2026-12-17",
       "added_at": "2026-12-18T04:58:48-07:00",
       "edition": "2026-12-18"
+    },
+    {
+      "id": "https://x.com/ClaudeDevs/status/2134051927558324657",
+      "type": "video",
+      "title": null,
+      "author": "ClaudeDevs",
+      "url": "https://x.com/ClaudeDevs/status/2134051927558324657",
+      "date": "2026-12-18",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134030956227117190",
+      "type": "video",
+      "title": null,
+      "author": "adocomplete",
+      "url": "https://x.com/adocomplete/status/2134030956227117190",
+      "date": "2026-12-18",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134015847635329130",
+      "type": "video",
+      "title": null,
+      "author": "adocomplete",
+      "url": "https://x.com/adocomplete/status/2134015847635329130",
+      "date": "2026-12-18",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134000753387659407",
+      "type": "video",
+      "title": null,
+      "author": "adocomplete",
+      "url": "https://x.com/adocomplete/status/2134000753387659407",
+      "date": "2026-12-18",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "https://x.com/ClaudeDevs/status/2134024457635373324",
+      "type": "video",
+      "title": null,
+      "author": "ClaudeDevs",
+      "url": "https://x.com/ClaudeDevs/status/2134024459103388134",
+      "date": "2026-12-18",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2133997517679231028",
+      "type": "post",
+      "title": null,
+      "author": "dani_avila7",
+      "url": "https://x.com/dani_avila7/status/2133997517679231028",
+      "date": "2026-12-18",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "x-2134049289131147427",
+      "type": "article",
+      "title": null,
+      "author": "dani_avila7",
+      "url": "https://x.com/dani_avila7/status/2134049289131147427",
+      "date": "2026-12-18",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
+    },
+    {
+      "id": "https://x.com/ClaudeCodeLog/status/2134029944489419182",
+      "type": "video",
+      "title": null,
+      "author": "ClaudeCodeLog",
+      "url": "https://x.com/ClaudeCodeLog/status/2134029944489419182",
+      "date": "2026-12-18",
+      "added_at": "2026-12-19T04:58:47-07:00",
+      "edition": "2026-12-19"
     }
   ],
   "schema_version": 2
