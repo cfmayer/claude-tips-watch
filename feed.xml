@@ -5,8 +5,70 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-19T11:52:56.097000+00:00</updated>
+  <updated>2026-12-20T04:54:57-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude API &amp; platform › Tool use: Advent of Claude Day 19: Citations (Claude Platform)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134393336354181303"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2134393336354181303"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134393336354181303</id>
+    <published>2026-12-19T21:00:01Z</published>
+    <updated>2026-12-20T04:54:57-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-20"/>
+    <summary>22-second animated clip (watched): a rules question answered with &quot;See page 14&quot; (0:03), a Messages API call with a PDF document and citations enabled (0:08), the returned page_location citation for pages 14 to 15 (0:11), and the cited line highlighted on page 14 (0:14). Thread replies add how to enable citations and three gotchas.
+• Turn on citations in a document block: Add citations: {enabled: true} to a document block in the Messages API. You get page ranges for PDFs, character ranges for text and block indexes for custom content. The API parses the pointers, so they always point at something you sent, and cited_text isn&#x27;t billed as output.
+• Watch for three citation gotchas: Page ends are exclusive, so page 14 comes back as 14 to 15. Scans with no text can&#x27;t be cited. Citations plus structured outputs returns a 400. Citations are generally available on every active model.
+• 0:11 Read the page range and quoted text from each citation: With citations enabled, the response carries citation objects such as type &quot;page_location&quot; with cited_text, document_index, document_title, start_page_number and end_page_number, which you can use to link an answer back to the cited page. (Source: https://x.com/adocomplete/status/2134393336354181303)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Desktop apps &amp; artifacts: Advent of Claude Day 19: Design systems in Claude</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134378240152141890"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2134378240152141890"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134378240152141890</id>
+    <published>2026-12-19T20:00:01Z</published>
+    <updated>2026-12-20T04:54:57-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-20"/>
+    <summary>22-second animated clip (watched): logo.svg, a deck and fonts.zip become a design system of colors, type and components (0:04), a gift card poster built with the system (0:08), and a checkout phone screen in the same colors, type and Primary Button (0:14). Thread replies add /design-sync and the move from the standalone Claude Design site.
+• Two ways to create a design system: a chat prompt or /design-sync: In a chat, say &quot;Build a design system from this deck and these fonts.&quot; In Claude Code, /design-sync reads your React components and tokens. Feed it finished pages: they teach it more than a palette does.
+• Move a design system off the old standalone Claude Design site: Claude Design is built into Claude now, and the standalone site closed December 14. If you left a design system there, move it from the Artifacts page soon. It is in beta on Pro, Max, Ultra and Team; on Enterprise, an owner has to turn it on.
+• 0:04 Build a design system from the brand files you already have: Attach your logo, fonts, a deck or a repo and ask Claude to build a design system, for example with logo.svg, a deck and fonts.zip. In the demo Claude lists the colors, type families and components (button, card, tag) it found. After that, new designs and decks pick up your colors, type and components, and Claude checks its work against them first.
+• 0:14 Ask for the next design in a different format and keep the brand: Once the design system exists, ask for new pieces such as &quot;A poster for our gift cards. Cosy, no reindeer&quot; and then &quot;Now as a phone screen for checkout&quot;. Claude answers that it used the same colors and type and your Primary Button. (Source: https://x.com/adocomplete/status/2134378240152141890)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Auth &amp; billing: How I added Sign in with Claude to my app (and how you can too)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134370996287123952"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2134370996287123952"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134370996287123952</id>
+    <published>2026-12-19T19:31:14Z</published>
+    <updated>2026-12-20T04:54:57-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-20"/>
+    <summary>Step-by-step guide to adding a &quot;Continue with Claude&quot; button with Claude Console, Cloudflare DNS and Clerk: creating the OAuth app, client secret, domain verification, Clerk custom provider and scopes, Debug-tab testing, legal and button rules, review, and setup traps.
+• Set up Sign in with Claude as an OpenID Connect provider: Sign in with Claude is plain OpenID Connect, with Anthropic as the identity provider: the user authorizes on claude.com and your app gets an ID token with their email and name. Create the OAuth app in Claude Console (platform.claude.com, not claude.ai) under OAuth apps, and tick &quot;Sign in with Claude for individuals&quot; first, or the rest of the form doesn&#x27;t appear. Use the Confidential client type when login runs on a server; with Clerk the redirect URI is https://clerk.yourdomain.com/v1/oauth_callback.
+• Add the openid, email and profile scopes, and leave the connection disabled while testing: In Clerk, add Claude as a custom provider with discovery endpoint https://identity.anthropic.com/users/.well-known/openid-configuration and PKCE on (Anthropic requires S256). Scopes are empty by default: add openid, email and profile, or Clerk doesn&#x27;t get the email and can&#x27;t create the account. Don&#x27;t enable the connection while the OAuth app is in Testing, because only listed test users can sign in.
+• Test the sign-in with Clerk&#x27;s Debug tab before enabling it: Add Clerk&#x27;s debug redirect https://dapi.clerk.com/v1/oauth_debug/callback in Claude Console, then use the connection&#x27;s Debug tab and New test run to do a full test sign-in without turning it on for users. Remove that debug redirect once you&#x27;re done testing.
+• Avoid the Sign in with Claude setup traps: The token endpoint accepts client_secret_post, private_key_jwt or none, not HTTP Basic. The sub is pairwise, so the same user gets a different sub in each OAuth app; pick one app and stick with it. Testing allows at most 10 test users. The ID token is signed with ES256, and if your library only supports RS256 you can switch it in Claude Console. The domain-verification TXT record is per organization, so don&#x27;t add a duplicate if you already verified for the connector directory. Test on a dev instance first.
+• Meet the legal and button rules before submitting for review: Anthropic&#x27;s Linked Identity Terms ask for a privacy policy covering the email and name you get from Claude, showing your terms and privacy policy before account creation, deleting that data when the user closes the account or asks, not implying Anthropic endorses you, and offering another sign-in besides Claude. The button can only change size and light or dark variant, must use an approved phrase such as &quot;Continue with Claude&quot;, and keeps the logo orange. Then submit the app for review in Claude Console and enable the connection only after approval. (Source: https://x.com/dani_avila7/status/2134370996287123952)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Desktop, themes &amp; simulators: Advent of Claude Day 19: iOS Simulator pane (Claude Code)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134363140020162891"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2134363140020162891"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134363140020162891</id>
+    <published>2026-12-19T19:00:01Z</published>
+    <updated>2026-12-20T04:54:57-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-20"/>
+    <summary>22-second animated clip (watched): &quot;Run it on the iPhone SE simulator&quot; builds and launches the app (0:04), Claude taps &quot;Add gift&quot; and a screenshot shows the Save button cut off (0:09 to 0:11), then VStack becomes ScrollView, the app rebuilds and Save is tapped (0:14 to 0:17). Thread replies add how it drives the simulator, &quot;verify it&quot;, Cmd+R recording, test accounts and requirements.
+• Let Claude drive the simulator without taking over your screen: The iOS Simulator pane drives Apple&#x27;s simulator directly, so your other windows are left alone. You can still tap, swipe and rotate the same device while Claude works.
+• Say &quot;verify it&quot; after a fix, and record the pane with Cmd+R: After Claude makes a fix, say &quot;verify it&quot; so it checks the change on the simulator. Cmd+R in the pane saves a screen recording.
+• Use a test account in the simulator Claude screenshots: Screenshots from the iOS Simulator pane go to Anthropic, so sign the app in with a test account rather than a real one.
+• Check the iOS Simulator pane requirements before trying it: The iOS Simulator pane is a public beta in Claude Desktop on macOS for Pro, Max, Ultra, Team and Enterprise. It needs Xcode and works in local sessions only.
+• 0:04 Run your iOS app in a simulator pane beside the chat: In Claude Code on desktop, ask Claude to run your iOS app, for example &quot;Run it on the iPhone SE simulator. Does the gift list still fit?&quot;, and a live simulator opens beside the chat. Claude builds it, installs it, taps through it and checks its own work while you watch the same screen.
+• 0:11 Have Claude screenshot the running app to catch layout bugs: Claude taps through the app and reads the screen: in the demo it taps &quot;Add gift&quot;, takes a screenshot, and reports &quot;The Save button is cut off on iPhone SE.&quot; It then changes VStack { rows } to ScrollView { rows }, rebuilds with xcodebuild, and taps Save on the rebuilt app. (Source: https://x.com/adocomplete/status/2134363140020162891)</summary>
+  </entry>
   <entry>
     <title>Claude Code › PR review &amp; shipping: Fan out parallel worktree agents with a master prompt and repo UI skills</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeDevs/status/2134051927558324657"/>
@@ -725,54 +787,5 @@
     <summary>21-second illustrated clip (watched): Claude joining and transcribing the Meet call, asked for a doc in the chat (0:04), the live doc filling in (0:09), and a later chat question about the meeting (0:14). The clip shows mock-ups, not setup steps.
 • 0:04 Bring Claude into a Google Meet call and ask for a doc: Add Claude to a Google Meet call and it joins as a participant everyone can see, transcribing the call. Say &quot;Claude, make a doc&quot; (the demo asks for &quot;a doc for the stall plan&quot;) and a live doc fills in as you talk; Claude also answers in the Meet chat and writes up notes and action items.
 • 0:14 Ask about a meeting later from any chat: After the call, ask about it in a new chat, for example &quot;Who owns permits for the winter fair, and by when?&quot;. Claude answers with the meeting attached as context. (Source: https://x.com/adocomplete/status/2132566299725451375)</summary>
-  </entry>
-  <entry>
-    <title>Projects &amp; cloud sessions › Projects: Let Claude create the environment a session needs</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132555607840362626"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2132555607840362626"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132555607840362626</id>
-    <published>2026-12-14T19:17:32Z</published>
-    <updated>2026-12-15T04:58:56-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>• Let Claude create the environment a session needs: When a session needs network access it lacks, Claude can offer a &quot;Create new environment?&quot; card listing the domains to allow (huggingface.co in the example) and the repositories, so you skip setting one up in Settings. Click Create environment: the session moves to it if it can, keeping its machine and files but no longer using network secrets saved on the old environment. (Source: https://x.com/dani_avila7/status/2132555607840362626)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: Advent of Claude Day 14: Cross-session messaging (Claude Code)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132551198972739675"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2132551198972739675"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132551198972739675</id>
-    <published>2026-12-14T19:00:01Z</published>
-    <updated>2026-12-15T04:58:56-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>21-second animated clip (watched; terminal frames checked): db-worker sending SendMessage(@api-worker) after a migration (0:04), api-worker receiving it and rebasing (0:08), and the reply arriving back (0:14).
-• 0:04 Message another Claude Code session by name: When one session finishes something another needs, tell it with @: &quot;Let @api-worker know the schema migration finished&quot;. Claude writes the message and delivers it with the SendMessage tool, even while the other session is mid-task (the demo runs two sessions in two worktrees).
-• 0:08 Let the other session act and reply on its own: The receiving session gets the note as &quot;Message from @db-worker: ...&quot; and acts on it (here it runs git rebase main). Its answer comes back to the first session the same way, so the two can coordinate without you relaying. (Source: https://x.com/adocomplete/status/2132551198972739675)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Mobile &amp; Apple Watch: Introducing Claude widgets (beta)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132534213522149429"/>
-    <link rel="related" href="https://x.com/claudeai/status/2132534213522149429"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132534213522149429</id>
-    <published>2026-12-14T17:52:31Z</published>
-    <updated>2026-12-15T04:58:56-07:00</updated>
-    <author><name>@claudeai</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>43-second demo (watched): prompting for a next-meeting widget (0:02), adding it on iOS through + &gt; Claude &gt; Widgets &gt; Add Widget and picking it (0:10 to 0:20), and more example widgets.
-• Use widgets as micro apps: felixrieseberg uses custom Claude widgets as little micro apps on his home screen.
-• 0:02 Ask Claude to build a Home Screen widget: Describe the widget you want in the Claude app, for example &quot;Make a widget with my next meeting, what I need to know, and a join button&quot; or a retro pickleball scoreboard. Widgets can pull from an app you connect and stay up to date. In beta on iOS and Android.
-• 0:10 Put your Claude widget on the iPhone Home Screen: Long-press the Home Screen, tap +, choose Claude and swipe to the Widgets type (&quot;Ask Claude to build one.&quot;), tap Add Widget, then tap the placed widget, tap Choose next to Widget and pick the one Claude built. (Source: https://x.com/claudeai/status/2132534213522149429)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: Background auto-compact, and how to turn it off</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132513194094846332"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2132513194094846332"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132513194094846332</id>
-    <published>2026-12-14T16:29:00Z</published>
-    <updated>2026-12-15T04:58:56-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>• Background auto-compact, and how to turn it off: In local Claude Code sessions auto-compact now starts in the background: Claude writes the summary before your context fills, so it&#x27;s usually ready when you need it. It can use slightly more of your plan; turn it off in /config. (Source: https://x.com/ClaudeDevs/status/2132513194094846332)</summary>
   </entry>
 </feed>
