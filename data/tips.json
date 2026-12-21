@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-20T04:54:57-07:00",
+ "last_run": "2026-12-21T04:48:50-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -294,6 +294,14 @@
    "window": "2026-12-19/2026-12-20",
    "tips_added": 18,
    "sources_added": 4,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21",
+   "window": "2026-12-20/2026-12-21",
+   "tips_added": 13,
+   "sources_added": 5,
    "source_summaries_updated": 0
   }
  ],
@@ -11675,6 +11683,286 @@
    "added_at": "2026-12-20T04:54:57-07:00",
    "edition": "2026-12-20",
    "source_id": "x-2134370996287123952"
+  },
+  {
+   "id": "x-2134725529911918787",
+   "posted_at": "2026-12-20T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-20",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Open Claude Code from a link with the repo and prompt already set",
+   "tip": "A claude-cli:// link opens Claude Code. In the demo a team wiki page lists cleanup tasks, each a claude-cli:// link; clicking \"Explain the router\" builds claude-cli://open?repo=mina/sleigh&q= plus the URL-encoded prompt, and Claude Code opens in ~/code/sleigh showing \"Prompt from an external link\" with the prompt typed and waiting.",
+   "source_type": "video",
+   "tags": [
+    "deep links",
+    "claude-cli://",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2134725529911918787",
+   "video_timestamp": "0:04",
+   "source_id": "x-2134725529911918787",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134725530293580046",
+   "posted_at": "2026-12-20T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-20",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Know the three claude-cli://open parameters",
+   "tip": "claude-cli://open takes q (the prompt, URL-encoded, up to 5,000 characters), repo (a GitHub owner/name, which opens the clone you used last) and cwd (an absolute path, which wins if you pass both). Nothing is sent until you press Enter.",
+   "source_type": "post",
+   "tags": [
+    "deep links",
+    "claude-cli://",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2134725530293580046",
+   "source_id": "x-2134725529911918787",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134725530603905430",
+   "posted_at": "2026-12-20T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-20",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Put deep links in runbooks and dashboards, not GitHub Markdown",
+   "tip": "Good places for a Claude Code deep link: a runbook step, a CI failure message, or a \"tour this codebase\" link for new hires. GitHub strips custom schemes from Markdown, so use a wiki or dashboard instead. Send one message in an interactive claude session first to register the handler.",
+   "source_type": "post",
+   "tags": [
+    "deep links",
+    "runbook",
+    "onboarding",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2134725530603905430",
+   "source_id": "x-2134725529911918787",
+   "related_urls": [
+    "https://code.claude.com/docs/en/deep-links"
+   ],
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134740624335405351",
+   "posted_at": "2026-12-20T20:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-20",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Pick hands-free or push-to-talk in voice mode, and talk over Claude to stop it",
+   "tip": "Voice mode starts with the model family you last used in text (Fable isn't available in voice). Switching between typing and talking keeps the context. Hands-free listens for natural pauses, push-to-talk works better in a noisy room, and talking over Claude stops it.",
+   "source_type": "post",
+   "tags": [
+    "voice mode",
+    "hands-free",
+    "push-to-talk",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2134740624335405351",
+   "source_id": "x-2134740623962075402",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134740623962075402",
+   "posted_at": "2026-12-20T20:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-20",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Hand voice mode a task, keep talking, and review the result later",
+   "tip": "With hands-free on, asking \"What is left on my list before the Sunday market?\" makes Claude check Google Calendar, and \"Make a price card for the buns, and draft Omar a note about the till\" starts the work while the conversation continues. Later, on desktop, the price-card.pdf and the \"Draft to Omar\" with a Review button are waiting in the same conversation.",
+   "source_type": "video",
+   "tags": [
+    "voice mode",
+    "tasks",
+    "connected tools",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2134740623962075402",
+   "video_timestamp": "0:09",
+   "source_id": "x-2134740623962075402",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134740624620568912",
+   "posted_at": "2026-12-20T20:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-20",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Check which plans get voice tasks and live translation",
+   "tip": "Voice is on all plans. Tasks in voice mode are in beta on Pro, Max, Ultra and Team. Live translation is in beta on Pro, Max and Ultra, on iPhone and Android.",
+   "source_type": "post",
+   "tags": [
+    "voice mode",
+    "plans",
+    "beta",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2134740624620568912",
+   "source_id": "x-2134740623962075402",
+   "related_urls": [
+    "https://support.claude.com/en/articles/11101966-use-voice-mode"
+   ],
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134755725792415823",
+   "posted_at": "2026-12-20T21:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-20",
+   "topic": "Claude API & platform",
+   "subcategory": "Auth & billing",
+   "title": "Call Claude from an iOS or macOS app with App Attest instead of a shipped key",
+   "tip": "An API key inside a mobile app can be pulled out of the binary. With App Attest the app calls Claude straight from the device with no key in the bundle and no proxy to run, billed to your workspace. In the Swift demo, ClaudeLanguageModel is created with auth: .appAttest(clientID: \"clid...\") instead of an API key.",
+   "source_type": "video",
+   "tags": [
+    "App Attest",
+    "iOS",
+    "Swift",
+    "API key",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2134755725792415823",
+   "video_timestamp": "0:08",
+   "source_id": "x-2134755725792415823",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134755726459273298",
+   "posted_at": "2026-12-20T21:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-20",
+   "topic": "Claude API & platform",
+   "subcategory": "Auth & billing",
+   "title": "Know what the App Attest token can do",
+   "tip": "Apple attests that the install is a genuine, unmodified build of your app. Anthropic checks that and gives the device a token that lasts an hour and can only send messages and count tokens. The Swift package runs the whole exchange.",
+   "source_type": "post",
+   "tags": [
+    "App Attest",
+    "tokens",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2134755726459273298",
+   "source_id": "x-2134755725792415823",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134755726832644096",
+   "posted_at": "2026-12-20T21:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-20",
+   "topic": "Claude API & platform",
+   "subcategory": "Auth & billing",
+   "title": "Set up App Attest with a Team ID and client ID, and use an API key in the Simulator",
+   "tip": "Register your Team ID and bundle IDs in the Console, then pass the client ID to .appAttest(clientID:). Use .apiKey in the Simulator, which can't attest. The beta needs the OS 27 betas, Xcode 27 and a physical device.",
+   "source_type": "post",
+   "tags": [
+    "App Attest",
+    "setup",
+    "Simulator",
+    "beta",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2134755726832644096",
+   "source_id": "x-2134755725792415823",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/manage-claude/app-attest"
+   ],
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134708822023266670",
+   "posted_at": "2026-12-20T17:53:38Z",
+   "author": "dani_avila7",
+   "date": "2026-12-20",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Use a few broad Duet channels instead of one per category",
+   "tip": "Copying a Claude Projects layout, one channel per category, adds a step in Duet: picking a channel, and asking in Everything didn't always put the task in the expected channel. Projects have a start and an end, while most Duet work is recurring, like reviewing email, checking the calendar and tracking subscriptions, so a few broader channels work better.",
+   "source_type": "post",
+   "tags": [
+    "Duet",
+    "channels"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2134708822023266670",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21",
+   "source_id": "x-2134708822023266670"
+  },
+  {
+   "id": "x-2134708822023266670-2",
+   "posted_at": "2026-12-20T17:53:38Z",
+   "author": "dani_avila7",
+   "date": "2026-12-20",
+   "topic": "Claude apps",
+   "subcategory": "Duet",
+   "title": "Let Claude suggest Duet channels from the tasks you repeat",
+   "tip": "If you're trying Duet, use it for a few days, then ask Claude to suggest channels based on the tasks you keep coming back to, so the setup reflects how you actually use it.",
+   "source_type": "post",
+   "tags": [
+    "Duet",
+    "channels",
+    "setup"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2134708822023266670",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21",
+   "source_id": "x-2134708822023266670"
+  },
+  {
+   "id": "x-2134839479794110938",
+   "posted_at": "2026-12-21T02:32:50Z",
+   "author": "lydiahallie",
+   "date": "2026-12-20",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Subagents",
+   "title": "Ask for a subagent on a larger model when you want a second opinion",
+   "tip": "With /advisor being deprecated, if you still want a larger model to check work you can ask Claude to use a subagent with that model instead, for example \"have a Fable subagent check this plan\".",
+   "source_type": "post",
+   "tags": [
+    "subagents",
+    "advisor",
+    "Fable",
+    "model choice"
+   ],
+   "source_url": "https://x.com/lydiahallie/status/2134839479794110938",
+   "source_id": "x-2134823009907363971",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "id": "x-2134823009907363971",
+   "posted_at": "2026-12-21T01:27:23Z",
+   "author": "lydiahallie",
+   "date": "2026-12-20",
+   "topic": "Claude Code",
+   "subcategory": "Model choice & cost",
+   "title": "Expect /advisor to go away, and know why",
+   "tip": "/advisor is being deprecated because it uses a lot of tokens (each call to the advisor rereads the whole conversation uncached), and Claude Code is now optimized to run without it.",
+   "source_type": "post",
+   "tags": [
+    "advisor",
+    "deprecation",
+    "tokens"
+   ],
+   "source_url": "https://x.com/lydiahallie/status/2134823009907363971",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21",
+   "source_id": "x-2134823009907363971"
   }
  ],
  "sources": [
@@ -14398,6 +14686,70 @@
    "date": "2026-12-19",
    "added_at": "2026-12-20T04:54:57-07:00",
    "edition": "2026-12-20"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 20: Deep links (Claude Code)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 21,
+   "summary": "21-second animated clip (watched): a team wiki advent calendar where each door is a claude-cli:// link (0:04), door-20.ts building claude-cli://open?repo=mina/sleigh&q= with an encoded prompt (0:09), and Claude Code opening in ~/code/sleigh with \"Prompt from an external link\" typed and waiting (0:13). Thread replies add the q, repo and cwd parameters and where to put links.",
+   "id": "x-2134725529911918787",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2134725529911918787",
+   "date": "2026-12-20",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 20: Voice mode on the job (Claude)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched): hands-free voice mode checks Google Calendar for the Sunday market list (0:06), a spoken request starts a price card and a draft note (0:09), and later on desktop the price-card.pdf and the draft with a Review button are ready (0:14). Thread replies add hands-free vs push-to-talk, interrupting by talking over Claude, and plan availability.",
+   "id": "x-2134740623962075402",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2134740623962075402",
+   "date": "2026-12-20",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 20: App Attest (Claude Platform)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second animated clip (watched): \"Key in the bundle\" compared with App Attest (no key shipped, genuine installs only, 1 hour tokens) (0:04), Swift code creating ClaudeLanguageModel with auth: .appAttest(clientID:) (0:08), and the phone app showing \"App Attest genuine build verified\" (0:14). Thread replies add what the token can do and setup requirements.",
+   "id": "x-2134755725792415823",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2134755725792415823",
+   "date": "2026-12-20",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "type": "post",
+   "title": "Deleting channels in Claude Duet",
+   "summary": "Why one Duet channel per category added friction compared with Projects, and a suggestion to start broad and have Claude propose channels from the tasks you repeat.",
+   "id": "x-2134708822023266670",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2134708822023266670",
+   "date": "2026-12-20",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
+  },
+  {
+   "type": "post",
+   "title": "/advisor deprecation and using a subagent on a larger model instead",
+   "summary": "Replies explaining that /advisor is being deprecated because each advisor call rereads the conversation uncached, and suggesting a subagent on the larger model as an alternative.",
+   "id": "x-2134823009907363971",
+   "author": "lydiahallie",
+   "url": "https://x.com/lydiahallie/status/2134823009907363971",
+   "date": "2026-12-20",
+   "added_at": "2026-12-21T04:48:50-07:00",
+   "edition": "2026-12-21"
   }
  ],
  "schema_version": 2

@@ -5,8 +5,76 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-20T04:54:57-07:00</updated>
+  <updated>2026-12-21T04:48:50-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude Code › Model choice &amp; cost: /advisor deprecation and using a subagent on a larger model instead</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134823009907363971"/>
+    <link rel="related" href="https://x.com/lydiahallie/status/2134823009907363971"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134823009907363971</id>
+    <published>2026-12-21T01:27:23Z</published>
+    <updated>2026-12-21T04:48:50-07:00</updated>
+    <author><name>@lydiahallie</name></author>
+    <category term="edition-2026-12-21"/>
+    <summary>Replies explaining that /advisor is being deprecated because each advisor call rereads the conversation uncached, and suggesting a subagent on the larger model as an alternative.
+• Expect /advisor to go away, and know why: /advisor is being deprecated because it uses a lot of tokens (each call to the advisor rereads the whole conversation uncached), and Claude Code is now optimized to run without it.
+• Ask for a subagent on a larger model when you want a second opinion: With /advisor being deprecated, if you still want a larger model to check work you can ask Claude to use a subagent with that model instead, for example &quot;have a Fable subagent check this plan&quot;. (Source: https://x.com/lydiahallie/status/2134823009907363971)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Auth &amp; billing: Advent of Claude Day 20: App Attest (Claude Platform)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134755725792415823"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2134755725792415823"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134755725792415823</id>
+    <published>2026-12-20T21:00:01Z</published>
+    <updated>2026-12-21T04:48:50-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-21"/>
+    <summary>22-second animated clip (watched): &quot;Key in the bundle&quot; compared with App Attest (no key shipped, genuine installs only, 1 hour tokens) (0:04), Swift code creating ClaudeLanguageModel with auth: .appAttest(clientID:) (0:08), and the phone app showing &quot;App Attest genuine build verified&quot; (0:14). Thread replies add what the token can do and setup requirements.
+• Know what the App Attest token can do: Apple attests that the install is a genuine, unmodified build of your app. Anthropic checks that and gives the device a token that lasts an hour and can only send messages and count tokens. The Swift package runs the whole exchange.
+• Set up App Attest with a Team ID and client ID, and use an API key in the Simulator: Register your Team ID and bundle IDs in the Console, then pass the client ID to .appAttest(clientID:). Use .apiKey in the Simulator, which can&#x27;t attest. The beta needs the OS 27 betas, Xcode 27 and a physical device.
+• 0:08 Call Claude from an iOS or macOS app with App Attest instead of a shipped key: An API key inside a mobile app can be pulled out of the binary. With App Attest the app calls Claude straight from the device with no key in the bundle and no proxy to run, billed to your workspace. In the Swift demo, ClaudeLanguageModel is created with auth: .appAttest(clientID: &quot;clid...&quot;) instead of an API key. (Source: https://x.com/adocomplete/status/2134755725792415823)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Mobile &amp; Apple Watch: Advent of Claude Day 20: Voice mode on the job (Claude)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134740623962075402"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2134740623962075402"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134740623962075402</id>
+    <published>2026-12-20T20:00:00Z</published>
+    <updated>2026-12-21T04:48:50-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-21"/>
+    <summary>22-second animated clip (watched): hands-free voice mode checks Google Calendar for the Sunday market list (0:06), a spoken request starts a price card and a draft note (0:09), and later on desktop the price-card.pdf and the draft with a Review button are ready (0:14). Thread replies add hands-free vs push-to-talk, interrupting by talking over Claude, and plan availability.
+• Pick hands-free or push-to-talk in voice mode, and talk over Claude to stop it: Voice mode starts with the model family you last used in text (Fable isn&#x27;t available in voice). Switching between typing and talking keeps the context. Hands-free listens for natural pauses, push-to-talk works better in a noisy room, and talking over Claude stops it.
+• Check which plans get voice tasks and live translation: Voice is on all plans. Tasks in voice mode are in beta on Pro, Max, Ultra and Team. Live translation is in beta on Pro, Max and Ultra, on iPhone and Android.
+• 0:09 Hand voice mode a task, keep talking, and review the result later: With hands-free on, asking &quot;What is left on my list before the Sunday market?&quot; makes Claude check Google Calendar, and &quot;Make a price card for the buns, and draft Omar a note about the till&quot; starts the work while the conversation continues. Later, on desktop, the price-card.pdf and the &quot;Draft to Omar&quot; with a Review button are waiting in the same conversation. (Source: https://x.com/adocomplete/status/2134740623962075402)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Commands &amp; settings: Advent of Claude Day 20: Deep links (Claude Code)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134725529911918787"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2134725529911918787"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134725529911918787</id>
+    <published>2026-12-20T19:00:02Z</published>
+    <updated>2026-12-21T04:48:50-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-21"/>
+    <summary>21-second animated clip (watched): a team wiki advent calendar where each door is a claude-cli:// link (0:04), door-20.ts building claude-cli://open?repo=mina/sleigh&amp;q= with an encoded prompt (0:09), and Claude Code opening in ~/code/sleigh with &quot;Prompt from an external link&quot; typed and waiting (0:13). Thread replies add the q, repo and cwd parameters and where to put links.
+• Know the three claude-cli://open parameters: claude-cli://open takes q (the prompt, URL-encoded, up to 5,000 characters), repo (a GitHub owner/name, which opens the clone you used last) and cwd (an absolute path, which wins if you pass both). Nothing is sent until you press Enter.
+• Put deep links in runbooks and dashboards, not GitHub Markdown: Good places for a Claude Code deep link: a runbook step, a CI failure message, or a &quot;tour this codebase&quot; link for new hires. GitHub strips custom schemes from Markdown, so use a wiki or dashboard instead. Send one message in an interactive claude session first to register the handler.
+• 0:04 Open Claude Code from a link with the repo and prompt already set: A claude-cli:// link opens Claude Code. In the demo a team wiki page lists cleanup tasks, each a claude-cli:// link; clicking &quot;Explain the router&quot; builds claude-cli://open?repo=mina/sleigh&amp;q= plus the URL-encoded prompt, and Claude Code opens in ~/code/sleigh showing &quot;Prompt from an external link&quot; with the prompt typed and waiting. (Source: https://x.com/adocomplete/status/2134725529911918787)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Duet: Deleting channels in Claude Duet</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134708822023266670"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2134708822023266670"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134708822023266670</id>
+    <published>2026-12-20T17:53:38Z</published>
+    <updated>2026-12-21T04:48:50-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-21"/>
+    <summary>Why one Duet channel per category added friction compared with Projects, and a suggestion to start broad and have Claude propose channels from the tasks you repeat.
+• Use a few broad Duet channels instead of one per category: Copying a Claude Projects layout, one channel per category, adds a step in Duet: picking a channel, and asking in Everything didn&#x27;t always put the task in the expected channel. Projects have a start and an end, while most Duet work is recurring, like reviewing email, checking the calendar and tracking subscriptions, so a few broader channels work better.
+• Let Claude suggest Duet channels from the tasks you repeat: If you&#x27;re trying Duet, use it for a few days, then ask Claude to suggest channels based on the tasks you keep coming back to, so the setup reflects how you actually use it. (Source: https://x.com/dani_avila7/status/2134708822023266670)</summary>
+  </entry>
   <entry>
     <title>Claude API &amp; platform › Tool use: Advent of Claude Day 19: Citations (Claude Platform)</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134393336354181303"/>
@@ -717,75 +785,5 @@
 • Check whether a REVIEW.md change actually helps: /eval-builder (beta on paid Claude plans, Claude Code 2.1.347) is meant for testing /code-review on your past pull requests to see if a change to REVIEW.md improves it: run it before and after the edit.
 • 0:00 Test /code-review on your own past PRs with /eval-builder: Run /eval-builder in Claude Code. It scans your git history for fixes and reverts, traces them back to the pull requests that caused the bugs, keeps the clear cases and picks similar healthy PRs as a control group, then asks &quot;Run /code-review on all 20?&quot; before reviewing them.
 • 0:07 Read /eval-builder results as recall and noise: The report marks each bug PR Caught or Missed and each healthy PR Quiet or Noise, then sums it up as Recall (the demo shows 8 of 10 findings caught) and Noise (comments per healthy PR). Use the two numbers to compare review setups. (Source: https://x.com/ClaudeDevs/status/2132635379463537078)</summary>
-  </entry>
-  <entry>
-    <title>Verification &amp; security › Verification: Using a &quot;chaos loop&quot; to harden the Claude Docs launch (claude.dev blog)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132616929240309832"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2132616929240309832"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132616929240309832</id>
-    <published>2026-12-14T23:21:12Z</published>
-    <updated>2026-12-15T04:58:56-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>• Run a chaos loop against staging with Claude Code: Leave a Claude Code session running a loop: pick a failure scenario, run the load harness, read the telemetry, propose a fix, ship it to staging, repeat. Have Claude write a load script that throws ten times your real traffic at the staging copy and breaks things on purpose: kill an instance, stall the database, deploy in the middle of a spike.
-• Give Claude your telemetry through an MCP server: Most observability providers have an MCP server; connect it so Claude can read telemetry each iteration (the Claude Docs team used the Datadog MCP). Have Claude add whatever telemetry it finds missing as it goes, such as every database query reporting its name and rows scanned versus rows returned.
-• Hand Claude your invariants and your approval line up front: Before the loop starts, write down your most important technical invariants (the team&#x27;s were: docs open almost instantly, and an acknowledged edit is never lost). Also say which decisions need you, such as schema or storage changes: for anything hard to undo Claude stops with a few options and a recommendation, and it deploys easy-to-undo fixes to staging itself.
-• Pick a stack Claude can measure: Lean toward whatever Claude can measure most easily so each number traces back to your code. The team chose Rust with no garbage collector and as few dependencies as possible, vendoring the ones they needed.
-• Use a coordinator with subagents, or just one agent: The loop ran as a coordinator session that handed most work to subagents (about 11 at a time in the busiest week, 30 at peak). If that burns too many tokens per hour, a single agent should also work well. The author&#x27;s rough, untested estimate for a two-week push on a small-team stack is $3,000 to $10,000 at list price. (Source: https://x.com/ClaudeDevs/status/2132616929240309832)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Agent harness design: Advent of Claude Day 14: Background compaction (Claude Platform)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132581406031388906"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2132581406031388906"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132581406031388906</id>
-    <published>2026-12-14T21:00:03Z</published>
-    <updated>2026-12-15T04:58:56-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>21-second animated clip (watched; code frames checked): the chat continuing while messages 1-5 are summarized (0:04), loop.py submitting the compaction request with the compact-2026-09-04 beta (0:08), and swapping history[:sent] for the summary block, 8 messages down to 4 (0:14).
-• 0:08 Compact a long conversation in the background: Don&#x27;t pause a long agent to compact. Record sent = len(history), then submit client.beta.messages.create in an executor with betas=[&quot;compact-2026-09-04&quot;], compaction={&quot;type&quot;: &quot;summarize&quot;} and a copy of the history, and keep the conversation going while the summary is written.
-• 0:14 Swap the old messages for the summary when it lands: When pending.done() and the result&#x27;s stop_reason is &quot;compaction&quot;, replace history[:sent] with one assistant message holding summary.content. Messages sent while the summary was running stay as they are, so the history shrinks (8 messages to 4 in the demo) without losing recent turns. (Source: https://x.com/adocomplete/status/2132581406031388906)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Remote &amp; mobile access: Claude Code + Rex: open panes in plain words</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132577231407091966"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2132577231407091966"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132577231407091966</id>
-    <published>2026-12-14T20:43:27Z</published>
-    <updated>2026-12-15T04:58:56-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>11-second screen recording (watched): pasting release commands with &quot;Open a new pane and run these commands&quot; (0:00), Claude Code&#x27;s rex split/send script (0:05), and the new pane running them (0:08).
-• 0:05 Ask Claude Code to drive Rex panes in plain words: With Rex, paste your commands and add &quot;Open a new pane and run these commands&quot;: Claude Code writes a script that runs rex split -d right and rex send -p &lt;pane&gt; -c &lt;command&gt;, so you don&#x27;t need to remember the keyboard shortcuts. (Source: https://x.com/dani_avila7/status/2132577231407091966)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: Claude Code 2.1.347 release card</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132569132830765070"/>
-    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2132569132830765070"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132569132830765070</id>
-    <published>2026-12-14T20:11:20Z</published>
-    <updated>2026-12-15T04:58:56-07:00</updated>
-    <author><name>@ClaudeCodeLog</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>42-second release card (watched): 109 CLI changes and 1 prompt change, plus the three highlights. Tips come from the changelog thread.
-• Claude Code now refuses rm on your home folder or whole disk: From 2.1.347, on macOS, Linux and WSL, Claude Code refuses to rm your home folder, the whole disk or a top-level system folder, even inside a script. The check doesn&#x27;t apply on self-hosted runners or with a temporary config folder.
-• Allow an action auto mode blocked with ctrl+x: When auto mode blocks an action and Claude stops without it, Claude Code 2.1.347 offers to allow it. For a terminal command press ctrl+x y to always allow it or ctrl+x o to allow it once.
-• Move a session to Claude Desktop with /desktop: /desktop and claude --desktop now work for people signed in with an API key or a Console account. /desktop asks before it copies your session to Claude Desktop.
-• Company sign-in for Claude Code without an apiKeyHelper: Set inferenceIdpOidc and ANTHROPIC_BASE_URL in managed settings and people sign in to Claude Code through your identity provider, with no apiKeyHelper script (2.1.347).
-• Turn off MCP tasks with one environment variable: Claude Code 2.1.347 runs MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and on Bedrock, Vertex and Foundry. Set CLAUDE_CODE_DISABLE_MCP_TASKS=1 to turn them off.
-• Clear authentication before re-authenticating an MCP server: In /mcp, choose Clear authentication first if you want the old token revoked; Re-authenticate on its own no longer signs you out of some servers (fixed in 2.1.347). (Source: https://x.com/ClaudeCodeLog/status/2132569132830765070)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Meetings: Advent of Claude Day 14: Claude Meetings</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2132566299725451375"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2132566299725451375"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2132566299725451375</id>
-    <published>2026-12-14T20:00:01Z</published>
-    <updated>2026-12-15T04:58:56-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-15"/>
-    <summary>21-second illustrated clip (watched): Claude joining and transcribing the Meet call, asked for a doc in the chat (0:04), the live doc filling in (0:09), and a later chat question about the meeting (0:14). The clip shows mock-ups, not setup steps.
-• 0:04 Bring Claude into a Google Meet call and ask for a doc: Add Claude to a Google Meet call and it joins as a participant everyone can see, transcribing the call. Say &quot;Claude, make a doc&quot; (the demo asks for &quot;a doc for the stall plan&quot;) and a live doc fills in as you talk; Claude also answers in the Meet chat and writes up notes and action items.
-• 0:14 Ask about a meeting later from any chat: After the call, ask about it in a new chat, for example &quot;Who owns permits for the winter fair, and by when?&quot;. Claude answers with the meeting attached as context. (Source: https://x.com/adocomplete/status/2132566299725451375)</summary>
   </entry>
 </feed>
