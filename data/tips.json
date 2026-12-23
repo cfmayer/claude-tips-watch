@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-22T04:50:31-07:00",
+ "last_run": "2026-12-23T04:55:41-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -310,6 +310,14 @@
    "window": "2026-12-21/2026-12-22",
    "tips_added": 19,
    "sources_added": 11,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23",
+   "window": "2026-12-22/2026-12-23",
+   "tips_added": 15,
+   "sources_added": 10,
    "source_summaries_updated": 0
   }
  ],
@@ -12406,6 +12414,350 @@
    "source_id": "x-2135100866994581575",
    "added_at": "2026-12-22T04:54:52-07:00",
    "edition": "2026-12-22"
+  },
+  {
+   "id": "x-2135407515081064800",
+   "posted_at": "2026-12-22T16:10:00Z",
+   "author": "claudeai",
+   "date": "2026-12-22",
+   "topic": "Claude apps",
+   "subcategory": "Chat & permissions",
+   "title": "Save site logins for Claude and approve each sign-in with your passkey",
+   "tip": "Save website logins for Claude and Claude Duet on Mac and iOS (beta on Pro, Max, and Ultra in the US) so Claude can sign in when a task needs an account. By default, every sign-in pauses on an approval card with Deny, Enter manually, and Allow once and verifies with your passkey. Your password goes straight to the site's sign-in page rather than into chat, and you can remove saved logins anytime in Settings.",
+   "source_type": "video",
+   "tags": [
+    "saved logins",
+    "passkey",
+    "Duet",
+    "security"
+   ],
+   "source_url": "https://x.com/claudeai/status/2135407515081064800",
+   "video_timestamp": "0:04",
+   "source_id": "x-2135407515081064800",
+   "related_urls": [
+    "https://support.claude.com/en/articles/19073289"
+   ],
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135425771741102465",
+   "posted_at": "2026-12-22T17:22:32Z",
+   "author": "dani_avila7",
+   "date": "2026-12-22",
+   "topic": "Claude API & platform",
+   "subcategory": "Tool use",
+   "title": "Test custom tools alongside Advisor in the Claude Console Playground",
+   "tip": "Open the Add menu in the Claude Console Playground to combine your own Custom tool (with JSON input schema and optional eager streaming) with built-in tools like Advisor, Bash, Code execution, Computer use, or Browser use. When adding Advisor, pick a model at least as capable as the primary model, optionally cap Max uses or Max tokens, and click Run to inspect tool calls alongside per-run cost, token counts, and latency.",
+   "source_type": "video",
+   "tags": [
+    "Playground",
+    "Advisor",
+    "custom tools",
+    "Claude 5.6"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2135425771741102465",
+   "video_timestamp": "0:07",
+   "source_id": "x-2135425771741102465",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135434218872484263",
+   "posted_at": "2026-12-22T17:56:06Z",
+   "author": "noahzweben",
+   "date": "2026-12-22",
+   "topic": "Claude API & platform",
+   "subcategory": "Auth & billing",
+   "title": "Manage Claude Tag access bundles, repos, credentials, domains and Slack targets via API",
+   "tip": "Automate Claude Tag access bundles programmatically with five endpoints: POST /bundles to create a bundle, POST /bundles/{id}/repositories to attach write (repositories) and read-only (read_only_repositories) repos, POST /bundles/{id}/credentials to sync and rotate secrets from your password manager, POST /bundles/{id}/domains with match.hosts and allow actions for internal docs, and POST /bundles/{id}/targets with type slack_channel to bind the bundle to specific channels.",
+   "source_type": "video",
+   "tags": [
+    "Claude Tag",
+    "API",
+    "credentials",
+    "Slack"
+   ],
+   "source_url": "https://x.com/noahzweben/status/2135434218872484263",
+   "video_timestamp": "0:03",
+   "source_id": "x-2135434218872484263",
+   "related_urls": [
+    "https://claude.com/docs/claude-tag/admins/manage-bundles-api"
+   ],
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135472613493555553",
+   "posted_at": "2026-12-22T20:28:40Z",
+   "author": "noahzweben",
+   "date": "2026-12-22",
+   "topic": "Claude API & platform",
+   "subcategory": "Auth & billing",
+   "title": "Revoke a Claude Tag bundle mid-session to cut GitHub access within a minute",
+   "tip": "Removing a Claude Tag access bundle through the API takes effect mid-session: within about a minute Claude loses the GitHub access and credentials that bundle granted, including the ability to push to repos it already cloned.",
+   "source_type": "post",
+   "tags": [
+    "Claude Tag",
+    "revocation",
+    "security"
+   ],
+   "source_url": "https://x.com/noahzweben/status/2135472613493555553",
+   "source_id": "x-2135434218872484263",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135437434242613342",
+   "posted_at": "2026-12-22T18:08:53Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-22",
+   "topic": "Verification & security",
+   "subcategory": "Security programs",
+   "title": "Route OSS Scanner findings to private GitHub Security Advisories with custom severity and style",
+   "tip": "Maintainers of critical open source projects can sign up free for Anthropic's OSS Scanner and configure findings to arrive as private GitHub Security Advisories, set a minimum severity threshold for reports, and customize how reports and suggested patches are written.",
+   "source_type": "post",
+   "tags": [
+    "OSS Scanner",
+    "GitHub Security Advisories",
+    "open source"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2135437434242613342",
+   "source_id": "x-2135437432845750523",
+   "related_urls": [
+    "https://red.anthropic.com/oss-scanner"
+   ],
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135450304086704261",
+   "posted_at": "2026-12-22T19:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-22",
+   "topic": "Claude Code",
+   "subcategory": "Desktop, themes & simulators",
+   "title": "Call a Claude Code session hands-free with Talk to Claude",
+   "tip": "Open a Claude Code session in Claude Desktop or on the web and click Talk to Claude (the five vertical bars in the prompt box) to speak tasks and hear answers out loud while your hands and eyes are busy; click End call to hang up. Voice never approves actions—permission prompts and plan approvals still wait on screen for a click. Available in beta on Pro, Max, Ultra, and Team.",
+   "source_type": "video",
+   "tags": [
+    "voice calls",
+    "Desktop",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2135450304086704261",
+   "video_timestamp": "0:05",
+   "source_id": "x-2135450304086704261",
+   "related_urls": [
+    "https://code.claude.com/docs/en/desktop#talk-to-claude-in-a-voice-call"
+   ],
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135450305181417791",
+   "posted_at": "2026-12-22T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-22",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Use /voice in the terminal for push-to-talk dictation",
+   "tip": "In the Claude Code terminal, run /voice for push-to-talk dictation: hold Space, speak, and your words land in the prompt without Claude talking back. Requires a Claude login and a local microphone.",
+   "source_type": "post",
+   "tags": [
+    "/voice",
+    "dictation",
+    "CLI",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2135450305181417791",
+   "source_id": "x-2135450304086704261",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135465403715309863",
+   "posted_at": "2026-12-22T20:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-22",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Prompt 3D Builds with exact fit dimensions and resize parts by hand",
+   "tip": "Start a 3D Builds prompt with what the part is for, the exact sizes it must fit, and how you will fabricate it (for example: \"Use 3D Builds to design a stocking hook for my 38 mm mantel. I'll print it in PLA.\"). To refine a model, circle a spot and describe the change, or open Parts and Measure to type an exact dimension.",
+   "source_type": "video",
+   "tags": [
+    "3D Builds",
+    "CAD",
+    "artifacts",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2135465403715309863",
+   "video_timestamp": "0:08",
+   "source_id": "x-2135465403715309863",
+   "related_urls": [
+    "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds"
+   ],
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135465403715309863-2",
+   "posted_at": "2026-12-22T20:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-22",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Run a 3D Builds stress test, export STL/3MF/STEP, or ask for hand-tool plans",
+   "tip": "Use the Try it tab in 3D Builds to simulate load and material before building—treat the pass/fail result as an estimate and test weight-bearing parts in real life. Export STL, 3MF, or STEP from Build it; if you do not have a 3D printer, specify your tools (such as a saw and drill) and ask for a shopping list and assembly steps. Beta on Pro, Max, and Ultra; uses more limits than a typical chat.",
+   "source_type": "video",
+   "tags": [
+    "3D Builds",
+    "3D printing",
+    "export",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2135465403715309863",
+   "video_timestamp": "0:13",
+   "source_id": "x-2135465403715309863",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135465622318596371",
+   "posted_at": "2026-12-22T20:00:54Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-22",
+   "topic": "Claude API & platform",
+   "subcategory": "Agent harness design",
+   "title": "Enable resumable messages on the Messages API for tasks that exceed one response",
+   "tip": "Turn on resumable messages (public beta) on the Messages API when a task like deep research or long analysis may hit output or time limits, then pass back the token from each paused response until the turn completes. Note that each resume is a new request, so your prompt and earlier output are billed as input.",
+   "source_type": "post",
+   "tags": [
+    "resumable messages",
+    "Messages API",
+    "long output"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2135465622318596371",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/build-with-claude/resumption"
+   ],
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23",
+   "source_id": "x-2135465622318596371"
+  },
+  {
+   "id": "x-2135471616494559474",
+   "posted_at": "2026-12-22T20:24:43Z",
+   "author": "cjav_dev",
+   "date": "2026-12-22",
+   "topic": "Claude API & platform",
+   "subcategory": "CLIs & SDKs",
+   "title": "Auto-resume paused Messages API streams with BetaAutoResumeMiddleware",
+   "tip": "Pass middleware=[BetaAutoResumeMiddleware(max_resumes=3)] to Anthropic(...) in the Python SDK so client.beta.messages.stream(...) automatically resumes paused turns, then inspect response.stop_details on the final message.",
+   "source_type": "post",
+   "tags": [
+    "SDK",
+    "BetaAutoResumeMiddleware",
+    "resumable messages"
+   ],
+   "source_url": "https://x.com/cjav_dev/status/2135471616494559474",
+   "source_id": "x-2135465622318596371",
+   "credit": "Shared by @cjav_dev",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135480498877063479",
+   "posted_at": "2026-12-22T21:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-22",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Attach a roster of specialist subagents to a Managed Agents lead over one shared sandbox",
+   "tip": "Pass multiagent={\"type\": \"multiagent_20261001\", \"subagents\": {\"type\": \"enabled\", \"predefined_agents\": [builder.id, tester.id, reviewer.id]}} to client.beta.agents.create(...) so a lead agent can delegate to specialists. Each subagent keeps its own model, prompt, tools, and persistent session thread memory while sharing one sandbox filesystem, so testers and reviewers read files the builder just wrote.",
+   "source_type": "video",
+   "tags": [
+    "Managed Agents",
+    "multiagent",
+    "subagents",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2135480498877063479",
+   "video_timestamp": "0:09",
+   "source_id": "x-2135480498877063479",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/managed-agents/multiagent-orchestration"
+   ],
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135480499963363748",
+   "posted_at": "2026-12-22T21:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-22",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Disable inline_agents to lock delegation to your roster and plan around Managed Agents limits",
+   "tip": "Managed Agents multiagent orchestration runs one level deep with up to 20 agents per list and 25 concurrent child threads. Inline agents are enabled by default, so set inline_agents to disabled if delegation should stay strictly within your predefined roster. A practical split is an Opus lead, Haiku for tests, and an Opus reviewer with a picky prompt.",
+   "source_type": "post",
+   "tags": [
+    "Managed Agents",
+    "inline_agents",
+    "model choice",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2135480499963363748",
+   "source_id": "x-2135480498877063479",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135516169943802239",
+   "posted_at": "2026-12-22T23:21:45Z",
+   "author": "adocomplete",
+   "date": "2026-12-22",
+   "topic": "Prompting & context",
+   "subcategory": "CLAUDE.md & instructions",
+   "title": "Audit CLAUDE.md and instruction files for newer models with /doctor prompt-audit",
+   "tip": "In Claude Code v2.1.283 or later, run /doctor prompt-audit after upgrading to a newer model like Opus 5.6. It scans CLAUDE.md, AGENTS.md, rules, skills, commands, subagents, and output styles for over-emphatic rules written for older models (like MUST ALWAYS), deleted file paths, and cross-file contradictions, then presents a diff report and changes nothing until you tell it what to apply.",
+   "source_type": "video",
+   "tags": [
+    "/doctor",
+    "CLAUDE.md",
+    "Opus 5.6",
+    "prompt-audit"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2135516169943802239",
+   "video_timestamp": "0:06",
+   "source_id": "x-2135516169943802239",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135560201717555461",
+   "posted_at": "2026-12-23T02:16:43Z",
+   "author": "dani_avila7",
+   "date": "2026-12-22",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Upload aitmpl.com skills straight to Claude Managed Agents with --to-cma",
+   "tip": "With the ant CLI installed and authenticated to Claude Console, run npx @claude-code-templates/cli@latest --to-cma --skill <category>/<name> (for example development/code-reviewer) to upload any skill from the aitmpl.com catalog directly into Claude Console under Resources > Skills, or add --agent to create a Managed Agent with that skill attached.",
+   "source_type": "video",
+   "tags": [
+    "skills",
+    "Managed Agents",
+    "aitmpl",
+    "CLI"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2135560201717555461",
+   "video_timestamp": "0:20",
+   "source_id": "x-2135560201717555461",
+   "related_urls": [
+    "https://aitmpl.com"
+   ],
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
   }
  ],
  "sources": [
@@ -15332,6 +15684,140 @@
    "date": "2026-12-21",
    "added_at": "2026-12-22T04:54:52-07:00",
    "edition": "2026-12-22"
+  },
+  {
+   "type": "video",
+   "title": "Saved logins in Claude and Claude Duet",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 17,
+   "summary": "17-second demo (watched) + thread: save site logins on Mac/iOS (Pro/Max/Ultra US beta), approve each sign-in with passkey (Deny, Enter manually, Allow once); passwords go to the site, not chat.",
+   "id": "x-2135407515081064800",
+   "author": "claudeai",
+   "url": "https://x.com/claudeai/status/2135407515081064800",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "title": "Testing Claude 5.6 with Advisor and custom tools in Console Playground",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 37,
+   "summary": "37-second walkthrough (watched): combining a custom JSON-schema tool with the Advisor beta tool in Claude Console Playground and inspecting tool calls, tokens, and cost.",
+   "id": "x-2135425771741102465",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2135425771741102465",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "title": "Claude Tag access bundles API",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 33,
+   "summary": "33-second API walkthrough (watched) + reply: managing bundles, write/read-only repos, synced credentials, allowed domains, Slack channel targets, and ~1-minute mid-session revocation.",
+   "id": "x-2135434218872484263",
+   "author": "noahzweben",
+   "url": "https://x.com/noahzweben/status/2135434218872484263",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "post",
+   "title": "OSS Scanner updates (private GitHub Security Advisories & custom reports)",
+   "summary": "Thread on new OSS Scanner controls: private GitHub Security Advisories, minimum severity thresholds, and customizable report/patch formatting.",
+   "id": "x-2135437432845750523",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2135437432845750523",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 22: Claude Code voice calls & /voice dictation",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 24,
+   "summary": "24-second Advent video (watched) + thread: Talk to Claude voice calls in Desktop/web (on-screen clicks still required for permissions) and /voice push-to-talk dictation in the terminal.",
+   "id": "x-2135450304086704261",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2135450304086704261",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 22: Claude 3D Builds workflow",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 26,
+   "summary": "26-second Advent video (watched) + thread: prompting with exact fit sizes, Parts/Measure resizing, Try it stress tests, STL/3MF/STEP export, and hand-tool shopping lists.",
+   "id": "x-2135465403715309863",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2135465403715309863",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "post",
+   "title": "Messages API resumable messages + SDK BetaAutoResumeMiddleware",
+   "summary": "Public beta resumable messages for responses that hit output/time limits, billing details per resume, and Python SDK BetaAutoResumeMiddleware(max_resumes=3) shared by @cjav_dev.",
+   "id": "x-2135465622318596371",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2135465622318596371",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 22: Managed Agents multiagent subagents",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second Advent video (watched) + thread: predefined_agents roster on client.beta.agents.create, persistent per-helper threads over one shared sandbox, inline_agents toggle, and limits.",
+   "id": "x-2135480498877063479",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2135480498877063479",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "title": "Audit CLAUDE.md and instruction files with /doctor prompt-audit",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 42,
+   "summary": "42-second video (watched): /doctor prompt-audit (Claude Code v2.1.283+) checking CLAUDE.md, AGENTS.md, rules, skills, commands, subagents, and output styles with an opt-in diff report.",
+   "id": "x-2135516169943802239",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2135516169943802239",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "title": "Upload aitmpl.com skills to Claude Managed Agents via --to-cma",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 60,
+   "summary": "60-second walkthrough (watched): using npx @claude-code-templates/cli@latest --to-cma --skill <name> (with ant CLI auth) to push skills straight to Claude Console Resources > Skills.",
+   "id": "x-2135560201717555461",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2135560201717555461",
+   "date": "2026-12-22",
+   "added_at": "2026-12-23T04:55:41-07:00",
+   "edition": "2026-12-23"
   }
  ],
  "schema_version": 2
