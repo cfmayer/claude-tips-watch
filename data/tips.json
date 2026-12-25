@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-23T04:55:41-07:00",
+ "last_run": "2026-12-25T05:00:51-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -318,6 +318,14 @@
    "window": "2026-12-22/2026-12-23",
    "tips_added": 15,
    "sources_added": 10,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25",
+   "window": "2026-12-23/2026-12-25",
+   "tips_added": 22,
+   "sources_added": 11,
    "source_summaries_updated": 0
   }
  ],
@@ -12758,6 +12766,494 @@
    ],
    "added_at": "2026-12-23T04:55:41-07:00",
    "edition": "2026-12-23"
+  },
+  {
+   "id": "x-2135812694246670636",
+   "posted_at": "2026-12-23T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-23",
+   "topic": "Verification & security",
+   "subcategory": "Evals & hill climbing",
+   "title": "Measure whether a Claude Code plugin actually helps with claude plugin eval",
+   "tip": "Run claude plugin eval . (requires Claude Code v2.1.269+) to test each case folder (prompt.md plus regex, tool_used, or LLM-judge rubric graders under graders/) three times with the plugin and three times without, printing the per-case delta. Start with claude plugin eval init so Claude interviews you and writes the cases; if a case scores 1.00 both with and without the plugin, the plugin isn't why it passed.",
+   "source_type": "video",
+   "tags": [
+    "plugin eval",
+    "evals",
+    "skills",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2135812694246670636",
+   "video_timestamp": "0:08",
+   "source_id": "x-2135812694246670636",
+   "related_urls": [
+    "https://code.claude.com/docs/en/plugin-evals"
+   ],
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135812695270076857",
+   "posted_at": "2026-12-23T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-23",
+   "topic": "Verification & security",
+   "subcategory": "Evals & hill climbing",
+   "title": "Iterate cheaply on plugin evals with --case, --runs 1, and --ablation none",
+   "tip": "Every claude plugin eval run makes real model calls on your plan or API bill. While developing a plugin or eval case, pass --case <name> --runs 1 --ablation none to run a single case once without the baseline comparison until it behaves as expected.",
+   "source_type": "post",
+   "tags": [
+    "plugin eval",
+    "cost",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2135812695270076857",
+   "source_id": "x-2135812694246670636",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135827795154698591",
+   "posted_at": "2026-12-23T20:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-23",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Dictate a brain dump into Claude Whiteboards to get a live dependency diagram",
+   "tip": "Press the mic in Claude Whiteboards and talk through a messy plan; Claude groups ideas, orders steps, and draws dependency arrows that you and your team can rearrange live, using connected apps in your chat. Once it settles, convert the board into a doc or deck or export it to Miro or Lucid (rolling out on all plans; Free boards cannot be shared).",
+   "source_type": "video",
+   "tags": [
+    "Whiteboards",
+    "voice",
+    "diagrams",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2135827795154698591",
+   "video_timestamp": "0:04",
+   "source_id": "x-2135827795154698591",
+   "related_urls": [
+    "https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards"
+   ],
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135827795620278523",
+   "posted_at": "2026-12-23T20:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-23",
+   "topic": "Prompting & context",
+   "subcategory": "Prompt patterns",
+   "title": "Use structured prompts to map trade-offs, bottlenecks, and ownership on a Whiteboard",
+   "tip": "Good starter prompts for Claude Whiteboards include: 'Put the options for this decision on a whiteboard, with the trade-offs of each,' 'Map this process from start to finish, then tell me where it can stall,' and 'Regroup this by who owns it, then make it a timeline.'",
+   "source_type": "post",
+   "tags": [
+    "Whiteboards",
+    "prompting",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2135827795620278523",
+   "source_id": "x-2135827795154698591",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135842890450694592",
+   "posted_at": "2026-12-23T21:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-23",
+   "topic": "Claude API & platform",
+   "subcategory": "Caching & cost",
+   "title": "Add or remove tools mid-conversation via system messages to keep the prompt cache warm",
+   "tip": "Instead of mutating the top-level tools array mid-conversation (which invalidates the prompt cache and can return a 400 on Opus 5.6), pass beta header inline-tools-2026-09-15 and append a role: 'system' message with a tool_addition block ({'type': 'tool_addition', 'tool': {'type': 'tool_definition', 'definition': ...}}) while leaving tools unchanged. Remove tools later with tool_removal, and keep at least one non-deferred tool in tools or the first addition triggers a full cache miss.",
+   "source_type": "video",
+   "tags": [
+    "prompt caching",
+    "tool_addition",
+    "Opus 5.6",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2135842890450694592",
+   "video_timestamp": "0:08",
+   "source_id": "x-2135842890450694592",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/build-with-claude/mid-conversation-system-messages"
+   ],
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135828462955081861",
+   "posted_at": "2026-12-23T20:02:41Z",
+   "author": "ClaudeDevs",
+   "date": "2026-12-23",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Projects",
+   "title": "Ask one Claude Code Project to message another project for its context",
+   "tip": "Claude Code Projects on Pro, Max, and Ultra can message each other directly: ask Claude in one project for details held in another and it forwards the question and brings the reply back to your chat. Claude shows the first outgoing message for approval with Deny, Allow once, and Always allow, and you can disable messaging per project in its settings.",
+   "source_type": "video",
+   "tags": [
+    "Projects",
+    "cross-project",
+    "permissions"
+   ],
+   "source_url": "https://x.com/ClaudeDevs/status/2135828462955081861",
+   "video_timestamp": "0:01",
+   "source_id": "x-2135828462955081861",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135828725987987575",
+   "posted_at": "2026-12-23T20:03:44Z",
+   "author": "claudeai",
+   "date": "2026-12-23",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Style Claude widgets with Opus 5.6 and place them on Lock Screen, Control Center, or Action button",
+   "tip": "Update the Claude app on iPhone or Android to ask Opus 5.6 for a custom visual style when generating widgets, adjust widget settings like city or °F/°C, and place widgets on the iPhone Lock Screen, Control Center, or Action button.",
+   "source_type": "post",
+   "tags": [
+    "widgets",
+    "iOS",
+    "Android",
+    "Opus 5.6"
+   ],
+   "source_url": "https://x.com/claudeai/status/2135828725987987575",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25",
+   "source_id": "x-2135828725987987575"
+  },
+  {
+   "id": "x-2135821783450460597",
+   "posted_at": "2026-12-23T19:36:09Z",
+   "author": "bcherny",
+   "date": "2026-12-23",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Projects",
+   "title": "Replace multi-tab terminal juggling with Projects and cloud sessions",
+   "tip": "Create a Project from the Code tab in the Claude desktop app and delegate big tasks so Claude orchestrates subagents and only surfaces when it needs input, using Claude Tag in Slack for quick work. Running sessions in the cloud eliminates local git worktree cleanup, laptop sleep, and parallel tsc crashes—reserving local sessions only for machine-specific tasks like debugging Wi-Fi or disk cleanup.",
+   "source_type": "post",
+   "tags": [
+    "Projects",
+    "cloud sessions",
+    "Claude Tag"
+   ],
+   "source_url": "https://x.com/bcherny/status/2135821783450460597",
+   "source_id": "x-2135821781680509089",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135821787854422273",
+   "posted_at": "2026-12-23T19:36:10Z",
+   "author": "bcherny",
+   "date": "2026-12-23",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Use auto mode for unattended runs and train it with /permissions",
+   "tip": "Enable Claude Code's free auto mode (included on all plans) so a second Claude evaluates tool calls instead of making you click yes repeatedly. Whenever auto mode blocks a safe command, run /permissions to allow it once or permanently going forward.",
+   "source_type": "post",
+   "tags": [
+    "auto mode",
+    "/permissions"
+   ],
+   "source_url": "https://x.com/bcherny/status/2135821787854422273",
+   "source_id": "x-2135821781680509089",
+   "related_urls": [
+    "https://claude.com/resources/articles/auto-mode-default-in-claude-code"
+   ],
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135821789733499201",
+   "posted_at": "2026-12-23T19:36:10Z",
+   "author": "bcherny",
+   "date": "2026-12-23",
+   "topic": "Verification & security",
+   "subcategory": "Verification",
+   "title": "Give Claude nested verify skills in .claude/skills/ to test end-to-end",
+   "tip": "Create a skill named verify in the relevant .claude/skills/ folder with instructions for end-to-end verification—using the Claude Desktop iOS simulator, the Claude Chrome extension, or a Docker container. You can nest multiple verify skills across subdirectories and Claude picks the right one automatically.",
+   "source_type": "post",
+   "tags": [
+    "verify",
+    "skills",
+    "testing"
+   ],
+   "source_url": "https://x.com/bcherny/status/2135821789733499201",
+   "source_id": "x-2135821781680509089",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135821792099041602",
+   "posted_at": "2026-12-23T19:36:11Z",
+   "author": "bcherny",
+   "date": "2026-12-23",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Scheduled tasks",
+   "title": "Run weekly maintenance routines via Claude or Tag",
+   "tip": "Ask Claude or Tag directly to set up recurring routines for weekly maintenance—such as deleting dead code, fuzzing for crashes, inlining shipped experiments, fixing flaky tests, optimizing CI speed, trimming bundle size, and keeping docs current—without spending time crafting an elaborate prompt.",
+   "source_type": "post",
+   "tags": [
+    "routines",
+    "Claude Tag",
+    "maintenance"
+   ],
+   "source_url": "https://x.com/bcherny/status/2135821792099041602",
+   "source_id": "x-2135821781680509089",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135821793848156191",
+   "posted_at": "2026-12-23T19:36:11Z",
+   "author": "bcherny",
+   "date": "2026-12-23",
+   "topic": "Prompting & context",
+   "subcategory": "Prompt patterns",
+   "title": "Prompt with high-level outcomes and ambitious scope instead of micro-steps",
+   "tip": "Give current Claude models outcome-focused goals rather than step-by-step recipes—for example, 'fix the root causes for all our flakies using CI data, be exhaustive, do it weekly' instead of scripting every test command. Push the scope bigger than you used to, such as monitoring a feedback queue to fix and verify every bug or designing and building an entire subsystem while checking in on key architecture decisions.",
+   "source_type": "post",
+   "tags": [
+    "prompting",
+    "Opus 5.6",
+    "workflow"
+   ],
+   "source_url": "https://x.com/bcherny/status/2135821793848156191",
+   "source_id": "x-2135821781680509089",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135821797371326959",
+   "posted_at": "2026-12-23T19:36:12Z",
+   "author": "bcherny",
+   "date": "2026-12-23",
+   "topic": "Prompting & context",
+   "subcategory": "CLAUDE.md & instructions",
+   "title": "Keep docs/PRODUCT.md, docs/DESIGN.md, and docs/SECURITY.md in your repo for Claude",
+   "tip": "Document product principles, design principles, and explicit threat models in docs/PRODUCT.md, docs/DESIGN.md, and docs/SECURITY.md alongside your code. Writing down your threat model prevents Claude from assuming the worst and being overly conservative, and pairing repo docs with work MCPs (GitHub, Datadog, Slack, BigQuery, Google Docs) gives Claude the same context your team has.",
+   "source_type": "post",
+   "tags": [
+    "threat model",
+    "docs",
+    "MCP",
+    "context"
+   ],
+   "source_url": "https://x.com/bcherny/status/2135821797371326959",
+   "source_id": "x-2135821781680509089",
+   "related_urls": [
+    "https://claude.ai/code#settings/plugins/yours"
+   ],
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135821799330050445",
+   "posted_at": "2026-12-23T19:36:13Z",
+   "author": "bcherny",
+   "date": "2026-12-23",
+   "topic": "Claude Code",
+   "subcategory": "PR review & shipping",
+   "title": "Automate PR review and stewarding with /code-review <effort> or CI",
+   "tip": "Run /code-review medium (or low for a fast, cheap pass) inside a Claude Code session, or wire Claude Code Review into CI to handle code review, PR stewarding (fixing builds, tests, and review comments), and approvals.",
+   "source_type": "post",
+   "tags": [
+    "/code-review",
+    "CI",
+    "PR review"
+   ],
+   "source_url": "https://x.com/bcherny/status/2135821799330050445",
+   "source_id": "x-2135821781680509089",
+   "related_urls": [
+    "https://claude.dev/blog/solving-code-review-at-anthropic/",
+    "https://claude.com/product/code-review"
+   ],
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135821801209184764",
+   "posted_at": "2026-12-23T19:36:13Z",
+   "author": "bcherny",
+   "date": "2026-12-23",
+   "topic": "Verification & security",
+   "subcategory": "Verification",
+   "title": "Pair target metrics with end-to-end verification to let Claude iterate on performance",
+   "tip": "Give Claude a concrete performance target plus a way to profile and verify it—such as 'optimize 90th percentile CI time to <5 mins and keep tuning weekly' or 'make clicking the blue button load the page in <500ms; keep iterating and testing until you hit it.'",
+   "source_type": "post",
+   "tags": [
+    "optimization",
+    "CI",
+    "verification"
+   ],
+   "source_url": "https://x.com/bcherny/status/2135821801209184764",
+   "source_id": "x-2135821781680509089",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135821803000156538",
+   "posted_at": "2026-12-23T19:36:14Z",
+   "author": "bcherny",
+   "date": "2026-12-23",
+   "topic": "Claude apps",
+   "subcategory": "Desktop apps & artifacts",
+   "title": "Ask Claude for interactive artifacts and explainer videos to onboard to complex codebases",
+   "tip": "When diving into a new codebase or complex system Claude built, ask it for interactive artifacts or explainer videos to walk through core architecture, tradeoffs, and design decisions, then share those artifacts in code reviews and technical design discussions.",
+   "source_type": "post",
+   "tags": [
+    "artifacts",
+    "explainer videos",
+    "code review"
+   ],
+   "source_url": "https://x.com/bcherny/status/2135821803000156538",
+   "source_id": "x-2135821781680509089",
+   "related_urls": [
+    "https://claude.ai/code/cshk_01VZTty5FLrbx8apND1fHQ1ZV71VoPrsZAZu2qhLPSMsGz"
+   ],
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2135951836699939223",
+   "posted_at": "2026-12-24T04:12:56Z",
+   "author": "ClaudeCodeLog",
+   "date": "2026-12-23",
+   "topic": "Claude Code",
+   "subcategory": "Releases & changelog",
+   "title": "Claude Code 2.1.358: Windows auto mode checks Git Bash rm commands with implicit targets",
+   "tip": "Claude Code 2.1.358 updates Windows auto mode so Git Bash rm commands with implicit targets are evaluated by the classifier instead of immediately prompting or refusing.",
+   "source_type": "video",
+   "tags": [
+    "2.1.358",
+    "Windows",
+    "auto mode",
+    "changelog"
+   ],
+   "source_url": "https://x.com/ClaudeCodeLog/status/2135951836699939223",
+   "video_timestamp": "0:05",
+   "source_id": "x-2135951836699939223",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136114693060313461",
+   "posted_at": "2026-12-24T15:00:04Z",
+   "author": "alexalbert__",
+   "date": "2026-12-24",
+   "topic": "Prompting & context",
+   "subcategory": "Prompt patterns",
+   "title": "Add a viewer-context line to improve Opus 5.6 explainer videos",
+   "tip": "When asking Opus 5.6 to generate an explainer video, append: \"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.\" It improves the model's theory of mind for the viewer.",
+   "source_type": "post",
+   "tags": [
+    "Opus 5.6",
+    "explainer videos",
+    "prompting"
+   ],
+   "source_url": "https://x.com/alexalbert__/status/2136114693060313461",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25",
+   "source_id": "x-2136114693060313461"
+  },
+  {
+   "id": "x-2136175075129012321",
+   "posted_at": "2026-12-24T19:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-24",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Fan out large codebase migrations into parallel worktree PRs with /batch",
+   "tip": "Run /batch <instruction> (e.g., /batch migrate src/ from JavaScript to TypeScript) to have Claude split a big job into 5 to 30 independent units and present a plan for approval. Once approved, each unit gets its own agent and git worktree, runs tests, and opens a PR or reports what happened.",
+   "source_type": "video",
+   "tags": [
+    "/batch",
+    "worktrees",
+    "migrations",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2136175075129012321",
+   "video_timestamp": "0:03",
+   "source_id": "x-2136175075129012321",
+   "related_urls": [
+    "https://code.claude.com/docs/en/commands"
+   ],
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136175075821044059",
+   "posted_at": "2026-12-24T19:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-24",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Prep default branch, .worktreeinclude, and a small test folder before running /batch",
+   "tip": "Before running /batch, merge prerequisite changes into the remote default branch (where worktrees branch from), list any .env files tests need in .worktreeinclude, and pilot on one folder first because parallel agents consume significant tokens.",
+   "source_type": "post",
+   "tags": [
+    "/batch",
+    ".worktreeinclude",
+    "cost",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2136175075821044059",
+   "source_id": "x-2136175075129012321",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136190179929157787",
+   "posted_at": "2026-12-24T20:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-24",
+   "topic": "Claude apps",
+   "subcategory": "Chat & permissions",
+   "title": "Configure Quiet hours and break reminders in Settings > Wellbeing",
+   "tip": "Set Quiet hours (days, start time, end time) and daily break reminders once on web or desktop under claude.ai/settings > Wellbeing (beta on Free, Pro, Max, and Ultra); the schedule syncs to mobile and greets you with a 'Come back later' or 'Continue' nudge when you open Claude during off hours.",
+   "source_type": "video",
+   "tags": [
+    "Quiet hours",
+    "Wellbeing",
+    "settings",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2136190179929157787",
+   "video_timestamp": "0:04",
+   "source_id": "x-2136190179929157787",
+   "related_urls": [
+    "https://support.claude.com/en/articles/15672868-set-break-reminders-and-quiet-hours"
+   ],
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136205271701901365",
+   "posted_at": "2026-12-24T21:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-24",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Run Managed Agents on a cron schedule with client.beta.deployments.create",
+   "tip": "Pass name, agent, environment_id, initial_events, and schedule={'type': 'cron', 'expression': '0 6 25 12 *', 'timezone': 'America/Denver'} to client.beta.deployments.create(...) (beta) so each tick starts a fresh Managed Agents session with nothing running locally. Inspect d.schedule.upcoming_runs_at to verify fire times, trigger an immediate test run first, and attach a per-run budget cap to every deployment.",
+   "source_type": "video",
+   "tags": [
+    "Managed Agents",
+    "scheduled deployments",
+    "cron",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2136205271701901365",
+   "video_timestamp": "0:04",
+   "source_id": "x-2136205271701901365",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/managed-agents/scheduled-deployments"
+   ],
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
   }
  ],
  "sources": [
@@ -15818,6 +16314,151 @@
    "date": "2026-12-22",
    "added_at": "2026-12-23T04:55:41-07:00",
    "edition": "2026-12-23"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 23: claude plugin eval",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second Advent video (watched) + thread: claude plugin eval . testing prompt.md and regex/tool_used/LLM-judge graders 3x with and 3x without the plugin, init wizard, and single-case iteration flags.",
+   "id": "x-2135812694246670636",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2135812694246670636",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 23: Claude Whiteboards",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second Advent video (watched) + thread: dictating a plan into Claude Whiteboards to generate an editable dependency diagram, starter prompts, and exporting to docs, decks, Miro, or Lucid.",
+   "id": "x-2135827795154698591",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2135827795154698591",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 23: Mid-conversation tools (inline-tools-2026-09-15)",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second Advent video (watched) + thread: appending tool_addition / tool_removal blocks in role: system messages with beta inline-tools-2026-09-15 to preserve prompt caches and avoid Opus 5.6 400s.",
+   "id": "x-2135842890450694592",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2135842890450694592",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code Projects cross-project messaging",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 25,
+   "summary": "25-second demo (watched) + reply: asking one Claude Code Project to query another project, approving the first outgoing message (Deny, Allow once, Always allow), and per-project settings toggle.",
+   "id": "x-2135828462955081861",
+   "author": "ClaudeDevs",
+   "url": "https://x.com/ClaudeDevs/status/2135828462955081861",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "post",
+   "title": "Claude iOS & Android widget updates (Opus 5.6 styling & iPhone placements)",
+   "summary": "Announcement of Opus 5.6 widget styling, customizable widget settings, and Lock Screen, Control Center, and Action button placement on iPhone.",
+   "id": "x-2135828725987987575",
+   "author": "claudeai",
+   "url": "https://x.com/claudeai/status/2135828725987987575",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "post",
+   "title": "Boris Cherny: How I use Claude Code today (12-part thread)",
+   "summary": "12-part workflow thread (17s explainer video on #11 watched) covering Projects, cloud sessions, auto mode + /permissions, nested verify skills, weekly routines, high-level prompting, repo PRODUCT/DESIGN/SECURITY docs + MCPs, /code-review, performance optimization loops, and explainer artifacts.",
+   "id": "x-2135821781680509089",
+   "author": "bcherny",
+   "url": "https://x.com/bcherny/status/2135821781680509089",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "title": "Claude Code 2.1.358 release card",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 29,
+   "summary": "29-second release card (watched) + thread: 1 CLI change — Windows auto mode checks Git Bash rm commands with implicit targets instead of asking or refusing.",
+   "id": "x-2135951836699939223",
+   "author": "ClaudeCodeLog",
+   "url": "https://x.com/ClaudeCodeLog/status/2135951836699939223",
+   "date": "2026-12-23",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "post",
+   "title": "Opus 5.6 explainer video prompting tip",
+   "summary": "Prompt snippet from @alexalbert__ to give Opus 5.6 better viewer theory of mind when generating explainer videos.",
+   "id": "x-2136114693060313461",
+   "author": "alexalbert__",
+   "url": "https://x.com/alexalbert__/status/2136114693060313461",
+   "date": "2026-12-24",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 24: Claude Code /batch",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 25,
+   "summary": "25-second Advent video (watched) + thread: /batch splitting large migrations into 5-30 parallel worktree agents that test and open PRs, plus prep checklist (.worktreeinclude, default branch, pilot folder).",
+   "id": "x-2136175075129012321",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2136175075129012321",
+   "date": "2026-12-24",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 24: Quiet hours & break reminders",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second Advent video (watched) + thread: configuring Quiet hours and break reminders in claude.ai/settings > Wellbeing across web, desktop, and mobile.",
+   "id": "x-2136190179929157787",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2136190179929157787",
+   "date": "2026-12-24",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 24: Managed Agents scheduled deployments",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 23,
+   "summary": "23-second Advent video (watched) + thread: client.beta.deployments.create with cron + timezone, verifying upcoming_runs_at, immediate test runs, and per-run budgets.",
+   "id": "x-2136205271701901365",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2136205271701901365",
+   "date": "2026-12-24",
+   "added_at": "2026-12-25T05:00:51-07:00",
+   "edition": "2026-12-25"
   }
  ],
  "schema_version": 2

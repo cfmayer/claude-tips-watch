@@ -5,8 +5,151 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-23T04:55:41-07:00</updated>
+  <updated>2026-12-25T05:00:51-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude API &amp; platform › Managed Agents: Advent of Claude Day 24: Managed Agents scheduled deployments</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136205271701901365"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2136205271701901365"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136205271701901365</id>
+    <published>2026-12-24T21:00:00Z</published>
+    <updated>2026-12-25T05:00:51-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>23-second Advent video (watched) + thread: client.beta.deployments.create with cron + timezone, verifying upcoming_runs_at, immediate test runs, and per-run budgets.
+• 0:04 Run Managed Agents on a cron schedule with client.beta.deployments.create: Pass name, agent, environment_id, initial_events, and schedule={&#x27;type&#x27;: &#x27;cron&#x27;, &#x27;expression&#x27;: &#x27;0 6 25 12 *&#x27;, &#x27;timezone&#x27;: &#x27;America/Denver&#x27;} to client.beta.deployments.create(...) (beta) so each tick starts a fresh Managed Agents session with nothing running locally. Inspect d.schedule.upcoming_runs_at to verify fire times, trigger an immediate test run first, and attach a per-run budget cap to every deployment. (Source: https://x.com/adocomplete/status/2136205271701901365)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Chat &amp; permissions: Advent of Claude Day 24: Quiet hours &amp; break reminders</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136190179929157787"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2136190179929157787"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136190179929157787</id>
+    <published>2026-12-24T20:00:02Z</published>
+    <updated>2026-12-25T05:00:51-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>22-second Advent video (watched) + thread: configuring Quiet hours and break reminders in claude.ai/settings &gt; Wellbeing across web, desktop, and mobile.
+• 0:04 Configure Quiet hours and break reminders in Settings &gt; Wellbeing: Set Quiet hours (days, start time, end time) and daily break reminders once on web or desktop under claude.ai/settings &gt; Wellbeing (beta on Free, Pro, Max, and Ultra); the schedule syncs to mobile and greets you with a &#x27;Come back later&#x27; or &#x27;Continue&#x27; nudge when you open Claude during off hours. (Source: https://x.com/adocomplete/status/2136190179929157787)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Commands &amp; settings: Advent of Claude Day 24: Claude Code /batch</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136175075129012321"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2136175075129012321"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136175075129012321</id>
+    <published>2026-12-24T19:00:00Z</published>
+    <updated>2026-12-25T05:00:51-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>25-second Advent video (watched) + thread: /batch splitting large migrations into 5-30 parallel worktree agents that test and open PRs, plus prep checklist (.worktreeinclude, default branch, pilot folder).
+• Prep default branch, .worktreeinclude, and a small test folder before running /batch: Before running /batch, merge prerequisite changes into the remote default branch (where worktrees branch from), list any .env files tests need in .worktreeinclude, and pilot on one folder first because parallel agents consume significant tokens.
+• 0:03 Fan out large codebase migrations into parallel worktree PRs with /batch: Run /batch &lt;instruction&gt; (e.g., /batch migrate src/ from JavaScript to TypeScript) to have Claude split a big job into 5 to 30 independent units and present a plan for approval. Once approved, each unit gets its own agent and git worktree, runs tests, and opens a PR or reports what happened. (Source: https://x.com/adocomplete/status/2136175075129012321)</summary>
+  </entry>
+  <entry>
+    <title>Prompting &amp; context › Prompt patterns: Opus 5.6 explainer video prompting tip</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136114693060313461"/>
+    <link rel="related" href="https://x.com/alexalbert__/status/2136114693060313461"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136114693060313461</id>
+    <published>2026-12-24T15:00:04Z</published>
+    <updated>2026-12-25T05:00:51-07:00</updated>
+    <author><name>@alexalbert__</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>Prompt snippet from @alexalbert__ to give Opus 5.6 better viewer theory of mind when generating explainer videos.
+• Add a viewer-context line to improve Opus 5.6 explainer videos: When asking Opus 5.6 to generate an explainer video, append: &quot;Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you&#x27;re talking to a friend. Save any punchy lines for a few big moments.&quot; It improves the model&#x27;s theory of mind for the viewer. (Source: https://x.com/alexalbert__/status/2136114693060313461)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Releases &amp; changelog: Claude Code 2.1.358 release card</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135951836699939223"/>
+    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2135951836699939223"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2135951836699939223</id>
+    <published>2026-12-24T04:12:56Z</published>
+    <updated>2026-12-25T05:00:51-07:00</updated>
+    <author><name>@ClaudeCodeLog</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>29-second release card (watched) + thread: 1 CLI change — Windows auto mode checks Git Bash rm commands with implicit targets instead of asking or refusing.
+• 0:05 Claude Code 2.1.358: Windows auto mode checks Git Bash rm commands with implicit targets: Claude Code 2.1.358 updates Windows auto mode so Git Bash rm commands with implicit targets are evaluated by the classifier instead of immediately prompting or refusing. (Source: https://x.com/ClaudeCodeLog/status/2135951836699939223)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Caching &amp; cost: Advent of Claude Day 23: Mid-conversation tools (inline-tools-2026-09-15)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135842890450694592"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2135842890450694592"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2135842890450694592</id>
+    <published>2026-12-23T21:00:01Z</published>
+    <updated>2026-12-25T05:00:51-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>22-second Advent video (watched) + thread: appending tool_addition / tool_removal blocks in role: system messages with beta inline-tools-2026-09-15 to preserve prompt caches and avoid Opus 5.6 400s.
+• 0:08 Add or remove tools mid-conversation via system messages to keep the prompt cache warm: Instead of mutating the top-level tools array mid-conversation (which invalidates the prompt cache and can return a 400 on Opus 5.6), pass beta header inline-tools-2026-09-15 and append a role: &#x27;system&#x27; message with a tool_addition block ({&#x27;type&#x27;: &#x27;tool_addition&#x27;, &#x27;tool&#x27;: {&#x27;type&#x27;: &#x27;tool_definition&#x27;, &#x27;definition&#x27;: ...}}) while leaving tools unchanged. Remove tools later with tool_removal, and keep at least one non-deferred tool in tools or the first addition triggers a full cache miss. (Source: https://x.com/adocomplete/status/2135842890450694592)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Mobile &amp; Apple Watch: Claude iOS &amp; Android widget updates (Opus 5.6 styling &amp; iPhone placements)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135828725987987575"/>
+    <link rel="related" href="https://x.com/claudeai/status/2135828725987987575"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2135828725987987575</id>
+    <published>2026-12-23T20:03:44Z</published>
+    <updated>2026-12-25T05:00:51-07:00</updated>
+    <author><name>@claudeai</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>Announcement of Opus 5.6 widget styling, customizable widget settings, and Lock Screen, Control Center, and Action button placement on iPhone.
+• Style Claude widgets with Opus 5.6 and place them on Lock Screen, Control Center, or Action button: Update the Claude app on iPhone or Android to ask Opus 5.6 for a custom visual style when generating widgets, adjust widget settings like city or °F/°C, and place widgets on the iPhone Lock Screen, Control Center, or Action button. (Source: https://x.com/claudeai/status/2135828725987987575)</summary>
+  </entry>
+  <entry>
+    <title>Projects &amp; cloud sessions › Projects: Claude Code Projects cross-project messaging</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135828462955081861"/>
+    <link rel="related" href="https://x.com/ClaudeDevs/status/2135828462955081861"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2135828462955081861</id>
+    <published>2026-12-23T20:02:41Z</published>
+    <updated>2026-12-25T05:00:51-07:00</updated>
+    <author><name>@ClaudeDevs</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>25-second demo (watched) + reply: asking one Claude Code Project to query another project, approving the first outgoing message (Deny, Allow once, Always allow), and per-project settings toggle.
+• 0:01 Ask one Claude Code Project to message another project for its context: Claude Code Projects on Pro, Max, and Ultra can message each other directly: ask Claude in one project for details held in another and it forwards the question and brings the reply back to your chat. Claude shows the first outgoing message for approval with Deny, Allow once, and Always allow, and you can disable messaging per project in its settings. (Source: https://x.com/ClaudeDevs/status/2135828462955081861)</summary>
+  </entry>
+  <entry>
+    <title>Prompting &amp; context › Prompt patterns: Advent of Claude Day 23: Claude Whiteboards</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135827795154698591"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2135827795154698591"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2135827795154698591</id>
+    <published>2026-12-23T20:00:02Z</published>
+    <updated>2026-12-25T05:00:51-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>22-second Advent video (watched) + thread: dictating a plan into Claude Whiteboards to generate an editable dependency diagram, starter prompts, and exporting to docs, decks, Miro, or Lucid.
+• Use structured prompts to map trade-offs, bottlenecks, and ownership on a Whiteboard: Good starter prompts for Claude Whiteboards include: &#x27;Put the options for this decision on a whiteboard, with the trade-offs of each,&#x27; &#x27;Map this process from start to finish, then tell me where it can stall,&#x27; and &#x27;Regroup this by who owns it, then make it a timeline.&#x27;
+• 0:04 Dictate a brain dump into Claude Whiteboards to get a live dependency diagram: Press the mic in Claude Whiteboards and talk through a messy plan; Claude groups ideas, orders steps, and draws dependency arrows that you and your team can rearrange live, using connected apps in your chat. Once it settles, convert the board into a doc or deck or export it to Miro or Lucid (rolling out on all plans; Free boards cannot be shared). (Source: https://x.com/adocomplete/status/2135827795154698591)</summary>
+  </entry>
+  <entry>
+    <title>Verification &amp; security › Verification: Boris Cherny: How I use Claude Code today (12-part thread)</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135821781680509089"/>
+    <link rel="related" href="https://x.com/bcherny/status/2135821781680509089"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2135821781680509089</id>
+    <published>2026-12-23T19:36:09Z</published>
+    <updated>2026-12-25T05:00:51-07:00</updated>
+    <author><name>@bcherny</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>12-part workflow thread (17s explainer video on #11 watched) covering Projects, cloud sessions, auto mode + /permissions, nested verify skills, weekly routines, high-level prompting, repo PRODUCT/DESIGN/SECURITY docs + MCPs, /code-review, performance optimization loops, and explainer artifacts.
+• Replace multi-tab terminal juggling with Projects and cloud sessions: Create a Project from the Code tab in the Claude desktop app and delegate big tasks so Claude orchestrates subagents and only surfaces when it needs input, using Claude Tag in Slack for quick work. Running sessions in the cloud eliminates local git worktree cleanup, laptop sleep, and parallel tsc crashes—reserving local sessions only for machine-specific tasks like debugging Wi-Fi or disk cleanup.
+• Use auto mode for unattended runs and train it with /permissions: Enable Claude Code&#x27;s free auto mode (included on all plans) so a second Claude evaluates tool calls instead of making you click yes repeatedly. Whenever auto mode blocks a safe command, run /permissions to allow it once or permanently going forward.
+• Give Claude nested verify skills in .claude/skills/ to test end-to-end: Create a skill named verify in the relevant .claude/skills/ folder with instructions for end-to-end verification—using the Claude Desktop iOS simulator, the Claude Chrome extension, or a Docker container. You can nest multiple verify skills across subdirectories and Claude picks the right one automatically.
+• Run weekly maintenance routines via Claude or Tag: Ask Claude or Tag directly to set up recurring routines for weekly maintenance—such as deleting dead code, fuzzing for crashes, inlining shipped experiments, fixing flaky tests, optimizing CI speed, trimming bundle size, and keeping docs current—without spending time crafting an elaborate prompt.
+• Prompt with high-level outcomes and ambitious scope instead of micro-steps: Give current Claude models outcome-focused goals rather than step-by-step recipes—for example, &#x27;fix the root causes for all our flakies using CI data, be exhaustive, do it weekly&#x27; instead of scripting every test command. Push the scope bigger than you used to, such as monitoring a feedback queue to fix and verify every bug or designing and building an entire subsystem while checking in on key architecture decisions.
+• Keep docs/PRODUCT.md, docs/DESIGN.md, and docs/SECURITY.md in your repo for Claude: Document product principles, design principles, and explicit threat models in docs/PRODUCT.md, docs/DESIGN.md, and docs/SECURITY.md alongside your code. Writing down your threat model prevents Claude from assuming the worst and being overly conservative, and pairing repo docs with work MCPs (GitHub, Datadog, Slack, BigQuery, Google Docs) gives Claude the same context your team has.
+• Automate PR review and stewarding with /code-review &lt;effort&gt; or CI: Run /code-review medium (or low for a fast, cheap pass) inside a Claude Code session, or wire Claude Code Review into CI to handle code review, PR stewarding (fixing builds, tests, and review comments), and approvals.
+• Pair target metrics with end-to-end verification to let Claude iterate on performance: Give Claude a concrete performance target plus a way to profile and verify it—such as &#x27;optimize 90th percentile CI time to &lt;5 mins and keep tuning weekly&#x27; or &#x27;make clicking the blue button load the page in &lt;500ms; keep iterating and testing until you hit it.&#x27;
+• Ask Claude for interactive artifacts and explainer videos to onboard to complex codebases: When diving into a new codebase or complex system Claude built, ask it for interactive artifacts or explainer videos to walk through core architecture, tradeoffs, and design decisions, then share those artifacts in code reviews and technical design discussions. (Source: https://x.com/bcherny/status/2135821781680509089)</summary>
+  </entry>
+  <entry>
+    <title>Verification &amp; security › Evals &amp; hill climbing: Advent of Claude Day 23: claude plugin eval</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135812694246670636"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2135812694246670636"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2135812694246670636</id>
+    <published>2026-12-23T19:00:02Z</published>
+    <updated>2026-12-25T05:00:51-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-25"/>
+    <summary>22-second Advent video (watched) + thread: claude plugin eval . testing prompt.md and regex/tool_used/LLM-judge graders 3x with and 3x without the plugin, init wizard, and single-case iteration flags.
+• Iterate cheaply on plugin evals with --case, --runs 1, and --ablation none: Every claude plugin eval run makes real model calls on your plan or API bill. While developing a plugin or eval case, pass --case &lt;name&gt; --runs 1 --ablation none to run a single case once without the baseline comparison until it behaves as expected.
+• 0:08 Measure whether a Claude Code plugin actually helps with claude plugin eval: Run claude plugin eval . (requires Claude Code v2.1.269+) to test each case folder (prompt.md plus regex, tool_used, or LLM-judge rubric graders under graders/) three times with the plugin and three times without, printing the per-case delta. Start with claude plugin eval init so Claude interviews you and writes the cases; if a case scores 1.00 both with and without the plugin, the plugin isn&#x27;t why it passed. (Source: https://x.com/adocomplete/status/2135812694246670636)</summary>
+  </entry>
   <entry>
     <title>Subagents, skills &amp; plugins › Skills: Upload aitmpl.com skills to Claude Managed Agents via --to-cma</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135560201717555461"/>
@@ -640,142 +783,5 @@
 • 2.1.352 proxy prefix rules, scroll acceleration default, and 32 MiB Artifacts: Update proxy/custom-CA rules to match the /v1/messages prefix (some paid-plan requests now use subpaths under /v1/messages/, expanding Jan 5, 2027). Fullscreen scroll acceleration is now off by default in Terminal.app, Ghostty, and Rex (re-enable with wheelScrollAccelerationEnabled: true), MCP event subscriptions no longer end after 30 minutes in Remote Control/VS Code/Desktop, and the Artifact tool limit grew from 23 MiB to 32 MiB.
 • 0:15 Review a whole branch stack with /code-review --stack: /code-review --stack reviews your current branch and every branch it is stacked on in one run, grouping findings by branch. Pass --comment to post each finding directly to its own branch&#x27;s pull request.
 • 0:20 2.1.352 system prompt: 25K-token Read default, plain auto-mode prompts, and fresh scheduled inputs: The Read tool now returns up to 25,000 tokens per call by default (replacing the 2,000-line default), auto-mode approval questions end the reply in a separate paragraph naming actions and targets in plain words without links, and scheduled work resumes with the exact prompt from its instructions or latest reminder instead of reusing the same input. (Source: https://x.com/ClaudeCodeLog/status/2133636394383704317)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › PR review &amp; shipping: How and when to use /code-review, /ship, and /steward</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133636234295828596"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2133636234295828596"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133636234295828596</id>
-    <published>2026-12-17T18:51:33Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>Side-by-side breakdown of Claude Code&#x27;s three local PR pipeline commands, their flags, watch timeouts, blocked git/gh actions, and credential safety rules.
-• Pick /code-review, /ship, or /steward by pipeline stage: All three run locally with your git and gh credentials: /code-review checks unpushed commits and tracked uncommitted changes without leaving your machine (effort low to max, plus --fix to apply locally or --comment for inline PR comments); /ship commits, pushes, opens the PR, reviews (default high, or e.g. /ship low), and watches until green; /steward skips commit, push, and review to start or restart the watch on an already-open PR (add a trusted bot with /steward +my-lint-bot).
-• Safety limits and gotchas for /ship and /steward watches: While watching, Claude fixes review findings, reads GitHub Actions logs to fix and re-run failed checks, resolves merge conflicts, and answers write-access reviewers, while Claude Code blocks merge, approve, auto-merge, and force-push commands. Watches end after 7 days (or when you close the session, switch branches, or press Esc). Check file contents yourself—/ship only checks filenames like .env for secrets—and only run a watch on repos where you trust everyone with push/merge access, since resolving a thread can trigger an already-enabled auto-merge. (Source: https://x.com/dani_avila7/status/2133636234295828596)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Desktop apps &amp; artifacts: Quick write, live translation, and 60-language voice in Claude</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133624240683589660"/>
-    <link rel="related" href="https://x.com/claudeai/status/2133624240683589660"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133624240683589660</id>
-    <published>2026-12-17T18:03:54Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@claudeai</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>20-second clip (watched) plus thread and blog post: holding ⌘ ⌥ to speak a reply intent and click Insert into an email (0:00–0:09), holding ⌘ to dictate directly into a chat box (0:10–0:15), plus mobile live translation and 60-language dictation.
-• Share one phone for live out-loud translation: Update the Claude mobile app on iPhone or Android (Pro, Max, Ultra; beta) and ask something like &quot;Help me talk with someone who speaks French&quot; to have Claude translate out loud back and forth in all 50 voice-mode languages on one shared phone.
-• Dictate in 60 languages and delegate tasks in voice mode: Dictation now supports 60 languages and voice mode supports 50 on all plans (non-English in beta). On Pro, Max, Ultra, and Team, you can also assign tasks in voice mode—such as pulling call notes to build slides, documents, or spreadsheets—and keep talking while Claude works.
-• 0:00 Dictate or draft replies in almost any app with quick write: Turn on quick write in Claude desktop app Settings (Mac, Windows, Linux; beta on Free, Pro, Max, Ultra). Click any text field (except terminals and password fields) and hold ⌘ to dictate directly with automatic clean-up, or hold ⌘ ⌥ to tell Claude what to write—or select text to rewrite—and click Insert to paste the contextual draft. It only listens while you hold the shortcut, takes no screenshots, and asks before reading unselected window text. (Source: https://x.com/claudeai/status/2133624240683589660)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Subagents: Ask whether you need a subagent before making one</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133419839721017721"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2133419839721017721"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133419839721017721</id>
-    <published>2026-12-17T04:31:41Z</published>
-    <updated>2026-12-17T05:00:48-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>• Ask whether you need a subagent before making one: Anthropic recommends fewer subagents and more skills. dani_avila7&#x27;s agent-development skill now asks that question before creating a subagent: npx claude-code-templates@latest --skill development/agent-development (Source: https://x.com/dani_avila7/status/2133419839721017721)</summary>
-  </entry>
-  <entry>
-    <title>Prompting &amp; context › Prompt patterns: A talk-first way to build with Claude</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133359861161447499"/>
-    <link rel="related" href="https://x.com/cjav_dev/status/2133359861161447499"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133359861161447499</id>
-    <published>2026-12-17T00:33:21Z</published>
-    <updated>2026-12-17T05:00:48-07:00</updated>
-    <author><name>@cjav_dev</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>• A talk-first way to build with Claude: 1) Talk for 15 to 30 minutes about what to build. 2) Have Claude turn that into prompts for a design session and a planning session. 3) Iterate on the design in the desktop app 3 to 10 times. 4) Nudge the plan a little. 5) Hand plan and design to Claude Tag and steer as it works. (Source: https://x.com/cjav_dev/status/2133359861161447499)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Managed Agents: Advent of Claude Day 16: Vault env vars (Claude Platform)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133306171830202696"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2133306171830202696"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133306171830202696</id>
-    <published>2026-12-16T21:00:00Z</published>
-    <updated>2026-12-17T05:00:48-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>21-second animated clip (watched; code frame checked): the placeholder-to-real-key swap at egress (0:02), vault.py creating a limited, header-injected credential for api.notion.com (0:09), and the same request seen from the sandbox and from the API (0:15).
-• 0:09 Give a Managed Agent an API key it can use but never read: Store the key as a vault credential with auth type &quot;environment_variable&quot; (client.beta.vaults.credentials.create with vault_id, display_name, secret_name such as NOTION_API_KEY, and secret_value). Inside the sandbox the variable holds only a placeholder; the real key is swapped into the request at the egress layer.
-• 0:10 Lock a vault secret to the hosts you allow: In the credential&#x27;s networking block set &quot;type&quot;: &quot;limited&quot; with &quot;allowed_hosts&quot; (the demo uses [&quot;api.notion.com&quot;]) and choose where it goes with &quot;injection_location&quot;: {&quot;header&quot;: true}. Requests to other hosts only ever carry the placeholder, and cat, echo or env inside the sandbox show the placeholder too. (Source: https://x.com/adocomplete/status/2133306171830202696)</summary>
-  </entry>
-  <entry>
-    <title>Prompting &amp; context › Prompt patterns: Migrating the Messages API from Python to Rust (Anthropic engineers)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-yt-fTWF6Z_CdyA"/>
-    <link rel="related" href="https://www.youtube.com/watch?v=fTWF6Z_CdyA"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-yt-fTWF6Z_CdyA</id>
-    <published>2026-12-16T20:12:20Z</published>
-    <updated>2026-12-17T05:00:48-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>14-minute conversation (watched) between Bharat Mediratta and Arvin Aminpour on porting the Messages API to Rust with Claude: review overload from overnight agents (6:43), giving Claude verifiable goals with telemetry and logs (7:23 to 7:51), telling it the end state instead of steps (9:16), parallel sandboxes for a test rewrite (9:41), steering (10:41), and agents that propose and land changes (13:04). @ClaudeDevs shared a 93-second excerpt.
-• 6:43 Shape the work before agents swamp your review queue: Running agents overnight produced 20 to 30 changes a morning, more than one person can review. Step back and decide the shape of the work, the way you would brief a team, and give Claude the tools to check itself.
-• 7:23 Give Claude a goal, telemetry and a way to validate: For the Python-to-Rust migration the instruction was a goal, not steps: &quot;The goal is that these two things have the same behavior. Here&#x27;s all the telemetry, here&#x27;s all the logging... here&#x27;s the way to validate it&quot;. Giving Claude a verifiable task let it prompt itself to find and test the differences.
-• 9:16 Tell Claude what should exist, not what to do: The engineers found it far more effective to switch from telling Claude what to do to telling it what they wanted to exist and letting it build the structures. You don&#x27;t need to know how to do something to ask for it.
-• 9:41 Ask for a faster plan and let Claude parallelize: Asked to rethink the whole test strategy (drop bad tests, write new ones), Claude estimated a week; asked to do it in a day, it started more sandboxes and split the work in parallel.
-• 10:41 Stay close enough to steer: Claude will sometimes &quot;gleefully run in the wrong direction&quot;; check in and point it another way rather than leaving long loops unwatched. (Source: https://www.youtube.com/watch?v=fTWF6Z_CdyA)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: Advent of Claude Day 16: File transfers with connectors</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133291077834776819"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2133291077834776819"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133291077834776819</id>
-    <published>2026-12-16T20:00:02Z</published>
-    <updated>2026-12-17T05:00:48-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>21-second animated clip (watched): a contract fetched from cloud storage, summarized and filed in a shared folder (0:02), the first-send permission prompt (0:10), and the new file next to the original (0:15).
-• 0:02 Move files between apps through connectors: Connectors can now carry real files: ask Claude to fetch a file from one connected app, work on it in the chat, and file the result in another, for example &quot;Get the candle contract, make a one page summary, file it in Suppliers&quot;. No download-then-upload step.
-• 0:10 Expect a permission prompt the first time Claude sends a file to an app: The first send to an app always asks, for example &quot;Send 1 file to the Suppliers folder?&quot; with Allow and Decline. The saved file then shows up next to the original in the destination folder. (Source: https://x.com/adocomplete/status/2133291077834776819)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Duet: Make Duet move on to the next task by itself</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133289972966850726"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2133289972966850726"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133289972966850726</id>
-    <published>2026-12-16T19:55:38Z</published>
-    <updated>2026-12-17T05:00:48-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>• Make Duet move on to the next task by itself: If Duet stops after each task, add a rule in Settings &gt; Rules of the &quot;Claude usually doesn&#x27;t ask&quot; kind: &quot;Move on to the next pending email or task right after finishing one&quot;. Safety checks still come before your rules, and you reword a rule by telling Claude. (Source: https://x.com/dani_avila7/status/2133289972966850726)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Chat &amp; permissions: Appeal a Claude ban instead of making a new account</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133283399297298466"/>
-    <link rel="related" href="https://x.com/lydiahallie/status/2133283399297298466"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133283399297298466</id>
-    <published>2026-12-16T19:29:31Z</published>
-    <updated>2026-12-17T05:00:48-07:00</updated>
-    <author><name>@lydiahallie</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>• Appeal a Claude ban instead of making a new account: If you think your account was banned by mistake, log in to the banned account and appeal. Accounts created to get around a ban are also being banned, as are accounts used from countries Claude doesn&#x27;t support. (Source: https://x.com/lydiahallie/status/2133283399297298466)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › PR review &amp; shipping: Advent of Claude Day 16: /ship (Claude Code)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133275980990914957"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2133275980990914957"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133275980990914957</id>
-    <published>2026-12-16T19:00:02Z</published>
-    <updated>2026-12-17T05:00:48-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>21-second animated clip (watched; terminal frames checked): /ship committing, opening a PR and running code review (0:02), two rounds fixing e2e and lint and answering a reviewer (0:09), and the ready-to-merge checklist (0:15).
-• 0:02 Let /ship carry a finished change to ready-to-merge: Type /ship when the change is done: Claude commits, opens the PR and runs a code-review skill, then stays on the pull request for up to seven days, fixing failing checks, resolving conflicts with main and answering reviewers. It ends with a checklist and leaves the merge to you. (Source: https://x.com/adocomplete/status/2133275980990914957)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › CLIs &amp; SDKs: Anthropic Rust SDK (public beta)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133275978743087178"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2133275978743087178"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133275978743087178</id>
-    <published>2026-12-16T19:00:02Z</published>
-    <updated>2026-12-17T05:00:48-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-17"/>
-    <summary>16-second clip (watched; code frame checked): cargo add anthropic, a main.rs that sends one message, and cargo run printing the reply.
-• 0:00 Call Claude from Rust with the Anthropic Rust SDK (public beta): Install with cargo add anthropic. It covers the full Messages API and Claude Managed Agents. The demo builds the client with Client::from_env(), passes a model, the user message and max tokens to MessageCreateParams::new, and sends it with client.messages().create(params).await. (Source: https://x.com/ClaudeDevs/status/2133275978743087178)</summary>
   </entry>
 </feed>
