@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-25T05:00:51-07:00",
+ "last_run": "2026-12-26T04:56:44-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -326,6 +326,14 @@
    "window": "2026-12-23/2026-12-25",
    "tips_added": 22,
    "sources_added": 11,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26",
+   "window": null,
+   "tips_added": 8,
+   "sources_added": 5,
    "source_summaries_updated": 0
   }
  ],
@@ -13254,6 +13262,187 @@
    ],
    "added_at": "2026-12-25T05:00:51-07:00",
    "edition": "2026-12-25"
+  },
+  {
+   "id": "x-2136567662172090396",
+   "posted_at": "2026-12-25T21:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-25",
+   "topic": "Prompting & context",
+   "subcategory": "Memory & dreaming",
+   "title": "Consolidate agent memory stores offline with the Claude Platform Dreams API",
+   "tip": "Call client.beta.dreams.create(model=\"claude-opus-5-6\", inputs=[{\"type\": \"memory_store\", \"memory_store_id\": store_id}, {\"type\": \"sessions\", \"session_ids\": month}], instructions=...) to run an asynchronous background job over one memory store and 1 to 100 past sessions. The Dream writes a separate new store with duplicates merged, stale facts updated, and cross-session patterns extracted—leaving the original store untouched so you can inspect it before swapping. Research preview on the Claude API (access by request); runs take minutes to a few hours.",
+   "source_type": "video",
+   "tags": [
+    "Dreams",
+    "memory",
+    "Managed Agents",
+    "Opus 5.6",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2136567662172090396",
+   "video_timestamp": "0:04",
+   "source_id": "x-2136567662172090396",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/managed-agents/dreams"
+   ],
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136567662826390014",
+   "posted_at": "2026-12-25T21:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-25",
+   "topic": "Prompting & context",
+   "subcategory": "Memory & dreaming",
+   "title": "Roll out Dreams safely: start small, diff stores, and pin must-keep facts",
+   "tip": "Begin with a handful of past sessions before scaling up to 100, diff the original and output memory stores before attaching the new one, and spell out invariants in instructions—for example, \"Keep allergy notes word for word\"—so critical details survive consolidation verbatim.",
+   "source_type": "post",
+   "tags": [
+    "Dreams",
+    "memory",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2136567662826390014",
+   "source_id": "x-2136567662172090396",
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136552566657880536",
+   "posted_at": "2026-12-25T20:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-25",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Start hands-free bilingual Live translation on iPhone or Android by prompting in chat",
+   "tip": "Open Claude on iPhone or Android (beta on Pro, Max, and Ultra) and type who you want to talk with—for example, \"Help me talk with someone who speaks Bosnian.\" Check the two languages on the card, let the other person know AI is translating and the chat is saved as text, tap Start, and set the phone between you to take turns without tapping between speakers.",
+   "source_type": "video",
+   "tags": [
+    "Live translation",
+    "voice",
+    "iOS",
+    "Android",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2136552566657880536",
+   "video_timestamp": "0:05",
+   "source_id": "x-2136552566657880536",
+   "related_urls": [
+    "https://support.claude.com/en/articles/19080023-use-live-translation"
+   ],
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136552567693832530",
+   "posted_at": "2026-12-25T20:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-25",
+   "topic": "Claude apps",
+   "subcategory": "Mobile & Apple Watch",
+   "title": "Replay any Live translation line aloud and keep it out of high-stakes settings",
+   "tip": "If someone missed a translated turn, touch and hold that translation and tap Read aloud; the whole conversation is also saved as text in your chat history. Treat Live translation as best-effort—fine for everyday conversation, not for medical, legal, or emergency use.",
+   "source_type": "post",
+   "tags": [
+    "Live translation",
+    "iOS",
+    "Android",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2136552567693832530",
+   "source_id": "x-2136552566657880536",
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136537468295929869",
+   "posted_at": "2026-12-25T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-25",
+   "topic": "Verification & security",
+   "subcategory": "Verification",
+   "title": "Run /verify after tests pass so Claude Code launches and interacts with your app",
+   "tip": "Passing unit tests can still miss visual or runtime bugs. Run /verify as soon as Claude says a change is done—it builds and starts your app (inferring how from README, package.json, or Makefile), clicks through the UI to inspect what actually happens, and lets you loop with \"Fix it, then /verify again.\" Use /run instead when you just want to launch the app and look yourself.",
+   "source_type": "video",
+   "tags": [
+    "/verify",
+    "/run",
+    "verification",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2136537468295929869",
+   "video_timestamp": "0:08",
+   "source_id": "x-2136537468295929869",
+   "related_urls": [
+    "https://code.claude.com/docs/en/skills#run-and-verify-your-app"
+   ],
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136537469029929444",
+   "posted_at": "2026-12-25T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-25",
+   "topic": "Verification & security",
+   "subcategory": "Verification",
+   "title": "Save custom database or env startup steps for /verify with /run-skill-generator",
+   "tip": "When your project needs a database, seed step, or .env setup that /verify can't infer from README, package.json, or Makefile alone, run /run-skill-generator once to save the startup steps directly in your repo.",
+   "source_type": "post",
+   "tags": [
+    "/verify",
+    "/run-skill-generator",
+    "skills",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2136537469029929444",
+   "source_id": "x-2136537468295929869",
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "id": "x-2136547753933021234",
+   "posted_at": "2026-12-25T19:40:54Z",
+   "author": "dani_avila7",
+   "date": "2026-12-25",
+   "topic": "Verification & security",
+   "subcategory": "Evals & hill climbing",
+   "title": "Generate an app eval suite interactively with /claude-api build-eval",
+   "tip": "Run /claude-api build-eval in Claude Code to scaffold an eval for non-deterministic app behavior: Claude asks what you want to evaluate, helps collect test prompts, lets you pick how to grade outputs, and produces a runnable eval script.",
+   "source_type": "post",
+   "tags": [
+    "/claude-api",
+    "evals",
+    "Claude Code"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2136547753933021234",
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26",
+   "source_id": "x-2136547753933021234"
+  },
+  {
+   "id": "x-2136657380561588240",
+   "posted_at": "2026-12-26T02:56:31Z",
+   "author": "dani_avila7",
+   "date": "2026-12-25",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Skills",
+   "title": "Follow Claude Academy's ~9-hour \"Build with Claude\" collection for skills, subagents, MCP, and evals",
+   "tip": "Claude Academy's public \"Build with Claude\" collection bundles seven hands-on courses totaling about 9 hours: Claude Code 101, Claude Code in action, Introduction to agent skills, Introduction to subagents, Claude Platform 101, Build an MCP server, and Introduction to evals.",
+   "source_type": "post",
+   "tags": [
+    "Claude Academy",
+    "skills",
+    "subagents",
+    "MCP",
+    "evals"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2136657380561588240",
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26",
+   "source_id": "x-2136657380561588240"
   }
  ],
  "sources": [
@@ -16459,6 +16648,70 @@
    "date": "2026-12-24",
    "added_at": "2026-12-25T05:00:51-07:00",
    "edition": "2026-12-25"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 25: Claude Platform — Dreams",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "summary": "22-second Advent video (watched) + thread: client.beta.dreams.create with claude-opus-5-6 consolidating a memory store and 1-100 past sessions into a separate output store without modifying the original.",
+   "id": "x-2136567662172090396",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2136567662172090396",
+   "date": "2026-12-25",
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 25: Claude — Live translation",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 26,
+   "summary": "26-second Advent video (watched) + thread: hands-free turn-based bilingual Live translation on iPhone and Android triggered from chat, saved as text, with touch-and-hold Read aloud.",
+   "id": "x-2136552566657880536",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2136552566657880536",
+   "date": "2026-12-25",
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 25: Claude Code — /verify",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 26,
+   "summary": "26-second Advent video (watched) + thread: /verify building and launching an app to catch visual/runtime bugs tests miss, looping fixes, /run for manual inspection, and /run-skill-generator for custom startup steps.",
+   "id": "x-2136537468295929869",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2136537468295929869",
+   "date": "2026-12-25",
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "type": "post",
+   "title": "Interactive app eval scaffolding with /claude-api build-eval",
+   "summary": "Quick-start tip from @dani_avila7 on running /claude-api build-eval in Claude Code to collect prompts, pick graders, and generate a runnable eval script.",
+   "id": "x-2136547753933021234",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2136547753933021234",
+   "date": "2026-12-25",
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26"
+  },
+  {
+   "type": "post",
+   "title": "Claude Academy \"Build with Claude\" 7-course public collection",
+   "summary": "Overview of Anthropic's ~9-hour public Claude Academy collection covering Claude Code, agent skills, subagents, Claude Platform, MCP servers, and evals.",
+   "id": "x-2136657380561588240",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2136657380561588240",
+   "date": "2026-12-25",
+   "added_at": "2026-12-26T04:56:44-07:00",
+   "edition": "2026-12-26"
   }
  ],
  "schema_version": 2

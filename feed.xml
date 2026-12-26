@@ -5,8 +5,71 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-25T05:00:51-07:00</updated>
+  <updated>2026-12-26T04:56:44-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Skills: Claude Academy &quot;Build with Claude&quot; 7-course public collection</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136657380561588240"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2136657380561588240"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136657380561588240</id>
+    <published>2026-12-26T02:56:31Z</published>
+    <updated>2026-12-26T04:56:44-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-26"/>
+    <summary>Overview of Anthropic&#x27;s ~9-hour public Claude Academy collection covering Claude Code, agent skills, subagents, Claude Platform, MCP servers, and evals.
+• Follow Claude Academy&#x27;s ~9-hour &quot;Build with Claude&quot; collection for skills, subagents, MCP, and evals: Claude Academy&#x27;s public &quot;Build with Claude&quot; collection bundles seven hands-on courses totaling about 9 hours: Claude Code 101, Claude Code in action, Introduction to agent skills, Introduction to subagents, Claude Platform 101, Build an MCP server, and Introduction to evals. (Source: https://x.com/dani_avila7/status/2136657380561588240)</summary>
+  </entry>
+  <entry>
+    <title>Prompting &amp; context › Memory &amp; dreaming: Advent of Claude Day 25: Claude Platform — Dreams</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136567662172090396"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2136567662172090396"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136567662172090396</id>
+    <published>2026-12-25T21:00:00Z</published>
+    <updated>2026-12-26T04:56:44-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-26"/>
+    <summary>22-second Advent video (watched) + thread: client.beta.dreams.create with claude-opus-5-6 consolidating a memory store and 1-100 past sessions into a separate output store without modifying the original.
+• Roll out Dreams safely: start small, diff stores, and pin must-keep facts: Begin with a handful of past sessions before scaling up to 100, diff the original and output memory stores before attaching the new one, and spell out invariants in instructions—for example, &quot;Keep allergy notes word for word&quot;—so critical details survive consolidation verbatim.
+• 0:04 Consolidate agent memory stores offline with the Claude Platform Dreams API: Call client.beta.dreams.create(model=&quot;claude-opus-5-6&quot;, inputs=[{&quot;type&quot;: &quot;memory_store&quot;, &quot;memory_store_id&quot;: store_id}, {&quot;type&quot;: &quot;sessions&quot;, &quot;session_ids&quot;: month}], instructions=...) to run an asynchronous background job over one memory store and 1 to 100 past sessions. The Dream writes a separate new store with duplicates merged, stale facts updated, and cross-session patterns extracted—leaving the original store untouched so you can inspect it before swapping. Research preview on the Claude API (access by request); runs take minutes to a few hours. (Source: https://x.com/adocomplete/status/2136567662172090396)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Mobile &amp; Apple Watch: Advent of Claude Day 25: Claude — Live translation</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136552566657880536"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2136552566657880536"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136552566657880536</id>
+    <published>2026-12-25T20:00:01Z</published>
+    <updated>2026-12-26T04:56:44-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-26"/>
+    <summary>26-second Advent video (watched) + thread: hands-free turn-based bilingual Live translation on iPhone and Android triggered from chat, saved as text, with touch-and-hold Read aloud.
+• Replay any Live translation line aloud and keep it out of high-stakes settings: If someone missed a translated turn, touch and hold that translation and tap Read aloud; the whole conversation is also saved as text in your chat history. Treat Live translation as best-effort—fine for everyday conversation, not for medical, legal, or emergency use.
+• 0:05 Start hands-free bilingual Live translation on iPhone or Android by prompting in chat: Open Claude on iPhone or Android (beta on Pro, Max, and Ultra) and type who you want to talk with—for example, &quot;Help me talk with someone who speaks Bosnian.&quot; Check the two languages on the card, let the other person know AI is translating and the chat is saved as text, tap Start, and set the phone between you to take turns without tapping between speakers. (Source: https://x.com/adocomplete/status/2136552566657880536)</summary>
+  </entry>
+  <entry>
+    <title>Verification &amp; security › Evals &amp; hill climbing: Interactive app eval scaffolding with /claude-api build-eval</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136547753933021234"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2136547753933021234"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136547753933021234</id>
+    <published>2026-12-25T19:40:54Z</published>
+    <updated>2026-12-26T04:56:44-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-26"/>
+    <summary>Quick-start tip from @dani_avila7 on running /claude-api build-eval in Claude Code to collect prompts, pick graders, and generate a runnable eval script.
+• Generate an app eval suite interactively with /claude-api build-eval: Run /claude-api build-eval in Claude Code to scaffold an eval for non-deterministic app behavior: Claude asks what you want to evaluate, helps collect test prompts, lets you pick how to grade outputs, and produces a runnable eval script. (Source: https://x.com/dani_avila7/status/2136547753933021234)</summary>
+  </entry>
+  <entry>
+    <title>Verification &amp; security › Verification: Advent of Claude Day 25: Claude Code — /verify</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136537468295929869"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2136537468295929869"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136537468295929869</id>
+    <published>2026-12-25T19:00:02Z</published>
+    <updated>2026-12-26T04:56:44-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-26"/>
+    <summary>26-second Advent video (watched) + thread: /verify building and launching an app to catch visual/runtime bugs tests miss, looping fixes, /run for manual inspection, and /run-skill-generator for custom startup steps.
+• Save custom database or env startup steps for /verify with /run-skill-generator: When your project needs a database, seed step, or .env setup that /verify can&#x27;t infer from README, package.json, or Makefile alone, run /run-skill-generator once to save the startup steps directly in your repo.
+• 0:08 Run /verify after tests pass so Claude Code launches and interacts with your app: Passing unit tests can still miss visual or runtime bugs. Run /verify as soon as Claude says a change is done—it builds and starts your app (inferring how from README, package.json, or Makefile), clicks through the UI to inspect what actually happens, and lets you loop with &quot;Fix it, then /verify again.&quot; Use /run instead when you just want to launch the app and look yourself. (Source: https://x.com/adocomplete/status/2136537468295929869)</summary>
+  </entry>
   <entry>
     <title>Claude API &amp; platform › Managed Agents: Advent of Claude Day 24: Managed Agents scheduled deployments</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136205271701901365"/>
@@ -714,74 +777,5 @@
     <category term="edition-2026-12-18"/>
     <summary>15-second side-by-side clip (watched): Before queues follow-up messages until the test suite finishes; Now replies to status checks and extra requests immediately while tests keep running (0:01–0:14).
 • 0:01 Message Claude Code desktop without interrupting a running task: Update the Claude Code desktop app to ask status questions or add a follow-up request while a long task like a test suite is running. Instead of queuing your messages until the run finishes, Claude replies right away and folds the extra request in once the current step completes. (Source: https://x.com/ClaudeDevs/status/2133656801111679125)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Mobile &amp; Apple Watch: Advent of Claude Day 17: Home Screen widgets (Claude)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133653459060642159"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2133653459060642159"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133653459060642159</id>
-    <published>2026-12-17T20:00:00Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>24-second animated clip (watched): describing an interactive cookie-counter widget in Claude chat (0:04), rendering it with live state (0:06), and tapping it directly on the phone&#x27;s Home Screen (0:09).
-• 0:04 Create custom phone Home Screen widgets in Claude: Describe an interactive widget in a Claude chat (such as a counter with dynamic states) to generate a live widget you can pin to your phone&#x27;s Home Screen and tap directly without opening the app. (Source: https://x.com/adocomplete/status/2133653459060642159)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Data retention &amp; compliance: Offer zero data retention with Enterprise Frontier Safeguards</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133640163351777650"/>
-    <link rel="related" href="https://x.com/claudeai/status/2133640163351777650"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133640163351777650</id>
-    <published>2026-12-17T19:07:10Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@claudeai</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>Anthropic guide to offering customer-scoped ZDR in public beta on Claude Platform, AWS/Bedrock, and Google Cloud using User Profile IDs and customer- or vendor-owned S3/GCS storage for Safety Cases.
-• Offer customer-scoped ZDR on the Claude Platform with User Profiles: Companies building on the native Claude Platform, AWS/Bedrock, or Google Cloud can offer eligible customers zero data retention with Enterprise Frontier Safeguards (public beta). Send a User Profile ID (no customer name needed) on every request to isolate customer traffic—so policy enforcement restricts one customer instead of your whole org—and store encrypted Safety Cases in your or the customer&#x27;s own S3/GCS bucket where neither Anthropic nor the cloud provider sees inputs or outputs. (Source: https://x.com/claudeai/status/2133640163351777650)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Desktop apps &amp; artifacts: How the Claude Code team uses Artifacts</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133640119160598638"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2133640119160598638"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133640119160598638</id>
-    <published>2026-12-17T19:07:00Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>Anthropic write-up on deciding upfront between ephemeral and living artifacts, using midput artifacts for design decisions, and keeping living artifacts fresh with connectors, 100MB storage, and cloud scheduled tasks.
-• Decide upfront whether an artifact is ephemeral or living: Before asking Claude to build an artifact, ask how long it will stay relevant. Ephemeral artifacts (meeting briefs, rollout timelines, PR review briefs, Claude Meetings whiteboards) take a snapshot and need no upkeep; living artifacts (project trackers, KPI dashboards, personal review queues) need a named owner or scheduled task and should display their last refresh time.
-• Use &quot;midput&quot; artifacts for design decisions, then save the format as a skill: Before implementing a feature with many open design choices, have Claude put every decision on one artifact with a description, diagram, example, and recommendation. Pick or overrule options so Claude can build, and before discarding an ephemeral artifact, save any reusable prompt, filter set, or layout as a skill.
-• Keep living artifacts current with connectors, 100MB storage, and cloud scheduled tasks: Published updates replace the same URL so a fresh session can update an existing artifact. Pull live data through connectors (which run with each viewer&#x27;s own connector permissions by default), store up to 100MB of per-viewer or shared state (use a backend connector above 100MB), and point a cloud scheduled task at the artifact so it refreshes even when your laptop is closed. (Source: https://x.com/ClaudeDevs/status/2133640119160598638)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: Advent of Claude Day 17: /buddy (Claude Code)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133638361088934319"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2133638361088934319"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133638361088934319</id>
-    <published>2026-12-17T19:00:01Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>25-second animated clip (watched): typing /buddy and pressing Enter twice to hatch a terminal pet (0:04), watching it comment on code reads and test runs (0:10), and clicking to pet it (0:16).
-• 0:04 /buddy is one per account with no rerolls (hatch by Jan 3): Type /buddy and press Enter twice in Claude Code to hatch your terminal pet before January 3. You get one pet per account with no rerolls; it sits in the corner reading along and commenting on your code and test runs, and clicking it pets it. (Source: https://x.com/adocomplete/status/2133638361088934319)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: Claude Code 2.1.352 release card</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133636394383704317"/>
-    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2133636394383704317"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133636394383704317</id>
-    <published>2026-12-17T18:52:15Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@ClaudeCodeLog</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>42-second release card (watched): 112 CLI changes and 6 system prompt changes, highlighting /code-review --stack (0:15), plain auto-mode approval paragraphs (0:20), and fresh scheduled-task inputs (0:27). Full tips from the changelog thread.
-• Write deny and ask rules for a single MCP tool parameter: Settings files now support deny and ask rules scoped to one parameter of an MCP tool, such as mcpgithubcreate_pull_request(repo:acme*), letting you restrict specific repos or targets without blocking the whole tool.
-• Redirect org users to vetted plugins with pluginRedirects: Organizations can set the pluginRedirects managed setting to move users from a third-party plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options.
-• Inspect multi-repo sessions in /diff and diagnose slow startup with /doctor: /diff now shows tabs for each repository in your session (including /add-dir repos and multi-repo parent folders). /doctor also warns when macOS&#x27;s file-watching service uses too much memory or your shell is slow to start, and startup warns if CLAUDE_CONFIG_DIR begins with ~ (since ~ is not expanded).
-• Allow specific macOS localhost ports and Node proxy retries in sandbox: Set sandbox.network.allowLocalPorts to let sandboxed commands on macOS connect to specific localhost ports. When Node fetch or https calls can&#x27;t reach an allowed host in the macOS or Linux sandbox, Claude now retries with NODE_USE_ENV_PROXY=1, which sandbox auto-allow accepts.
-• Use /fast on Google Cloud, log OTel tool names, and scaffold Rust in /claude-api: /fast now works on Claude Models on Google Cloud (Anthropic managed, outside Claude Desktop) for Opus 5.5 and the newest Fable, falling back to standard speed if refused. Set OTEL_LOG_TOOL_NAMES to log MCP, skill, and plugin names (without tool inputs) in OpenTelemetry events, and /claude-api now uses the Anthropic Rust SDK in Rust projects instead of suggesting cURL.
-• 2.1.352 proxy prefix rules, scroll acceleration default, and 32 MiB Artifacts: Update proxy/custom-CA rules to match the /v1/messages prefix (some paid-plan requests now use subpaths under /v1/messages/, expanding Jan 5, 2027). Fullscreen scroll acceleration is now off by default in Terminal.app, Ghostty, and Rex (re-enable with wheelScrollAccelerationEnabled: true), MCP event subscriptions no longer end after 30 minutes in Remote Control/VS Code/Desktop, and the Artifact tool limit grew from 23 MiB to 32 MiB.
-• 0:15 Review a whole branch stack with /code-review --stack: /code-review --stack reviews your current branch and every branch it is stacked on in one run, grouping findings by branch. Pass --comment to post each finding directly to its own branch&#x27;s pull request.
-• 0:20 2.1.352 system prompt: 25K-token Read default, plain auto-mode prompts, and fresh scheduled inputs: The Read tool now returns up to 25,000 tokens per call by default (replacing the 2,000-line default), auto-mode approval questions end the reply in a separate paragraph naming actions and targets in plain words without links, and scheduled work resumes with the exact prompt from its instructions or latest reminder instead of reusing the same input. (Source: https://x.com/ClaudeCodeLog/status/2133636394383704317)</summary>
   </entry>
 </feed>
