@@ -5,8 +5,83 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-26T04:56:44-07:00</updated>
+  <updated>2026-12-27T04:52:56-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Prompting &amp; context › Prompt patterns: A prompt for large brownfield codebases: CI checks that prevent past bugs</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136982002243101156"/>
+    <link rel="related" href="https://x.com/bcherny/status/2136982002243101156"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136982002243101156</id>
+    <published>2026-12-27T00:26:27Z</published>
+    <updated>2026-12-27T04:55:22-07:00</updated>
+    <author><name>@bcherny</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>@bcherny quoting his own prompt for having Claude hill-climb on guardrails that would have prevented past regressions.
+• On a brownfield codebase, ask Claude to build CI checks that would have prevented past bugs: Boris Cherny&#x27;s &quot;fun prompt to try on large brownfield codebases&quot;: &quot;Look at every past bug and regression, and implement the ci checks that would have prevented them. Prefer simple checks like using types and lint rules where possible. Make sure your fixes are robust and won&#x27;t quickly regress as the codebase evolves. Hill climb until you find the guardrails that would have prevented 90% of past breakages.&quot; He notes Claude struggles to hit 90%, but on the Claude Code codebase it hit about 30-40% after working overnight. (Source: https://x.com/bcherny/status/2136982002243101156)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Managed Agents: Advent of Claude Day 26: Claude Platform — ant sessions connect</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136930054898950427"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2136930054898950427"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136930054898950427</id>
+    <published>2026-12-26T21:00:01Z</published>
+    <updated>2026-12-27T04:55:22-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>22-second Advent video (watched): attaching a terminal to a running Managed Agents session, messaging it, answering a tool-call approval with a reason, detaching with Ctrl+C, and the --web viewer.
+• 0:04 Attach your terminal to a running Managed Agents session with ant beta:sessions connect: Run ant beta:sessions connect &lt;session id&gt; to attach to a Claude Managed Agents session that is already running in the cloud. You see its current task and recent output, and you can type a message at the prompt to steer it mid-run. When it asks &quot;Allow tool call?&quot;, answer 1 (Yes), 2 (No), or 3 (No, and tell the agent why) and type the reason, for example &quot;Draft only.&quot;
+• 0:15 Detach with Ctrl+C and keep the session running, or add --web for a browser viewer: Press Ctrl+C to detach from a connected Managed Agents session; the terminal reports &quot;detached, session keeps running&quot;. Add --web to ant beta:sessions connect to open a local session viewer in your browser instead. (Source: https://x.com/adocomplete/status/2136930054898950427)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Usage recap: Advent of Claude Day 26: Claude — Your monthly recap</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136914949318549504"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2136914949318549504"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136914949318549504</id>
+    <published>2026-12-26T20:00:00Z</published>
+    <updated>2026-12-27T04:55:22-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>22-second Advent animation (watched): the Settings recap with Past year range, peak hour, busiest day, themes, and goal check-ins.
+• 0:04 Set Claude&#x27;s Settings recap to &quot;Past year&quot; for a year-in-review of how you used Claude: Claude&#x27;s Settings include a recap page of how you used Claude: your most active day, peak hour, recurring themes, and a thing or two to try next. Set the range to &quot;Past year&quot; (it runs to the last full month) to get the whole year rather than just a month. The clip also shows setting a goal so Claude schedules a weekly check-in on it. (Source: https://x.com/adocomplete/status/2136914949318549504)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Skills: family-tree-builder skill for Claude</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136912300569231677"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2136912300569231677"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136912300569231677</id>
+    <published>2026-12-26T19:49:29Z</published>
+    <updated>2026-12-27T04:55:22-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>@dani_avila7 on using an aitmpl genealogy skill to have Claude build his family tree.
+• Have Claude build your family tree with the aitmpl family-tree-builder skill: Install with npx claude-code-templates@latest --skill productivity/family-tree-builder. The skill is for tracing ancestors, searching FamilySearch and other genealogy sources, and building an interactive family tree. Daniel Avila says it traced his ancestry back 13 generations (98 people, earliest record from 1635) with supporting records. (Source: https://x.com/dani_avila7/status/2136912300569231677)</summary>
+  </entry>
+  <entry>
+    <title>Prompting &amp; context › Memory &amp; dreaming: Clean up stale Claude memory and date your instructions</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136903309453635880"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2136903309453635880"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136903309453635880</id>
+    <published>2026-12-26T19:13:45Z</published>
+    <updated>2026-12-27T04:55:22-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>@dani_avila7 on finding Claude&#x27;s memory in Settings (screenshot inspected) and keeping a Last updated date in personal instructions.
+• If Claude keeps bringing up finished projects, edit its memory in Settings: On claude.ai go to Settings &gt; Your Claude &gt; Claude&#x27;s memory and click Open to view, edit, or delete what Claude has saved about you, and clear out anything that&#x27;s out of date. The same Memory section has toggles for searching past chats and generating memory from chats, plus Import and Export (a .zip of Markdown files).
+• Put a &quot;Last updated&quot; date in your personal instructions so Claude flags stale ones: Keep a &quot;Last updated: YYYY-MM&quot; line in your own instructions with a rule like: If &quot;Last updated&quot; is more than 3 months old, or something I say contradicts this profile, tell me once at the start of the conversation so I can update it. (Source: https://x.com/dani_avila7/status/2136903309453635880)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Commands &amp; settings: Advent of Claude Day 26: Claude Code — /insights</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136899849362805082"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2136899849362805082"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2136899849362805082</id>
+    <published>2026-12-26T19:00:00Z</published>
+    <updated>2026-12-27T04:55:22-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-27"/>
+    <summary>22-second Advent video (watched): /insights writing an HTML report about recent sessions, then turning a friction point into a CLAUDE.md rule.
+• 0:04 Run /insights for an HTML report on how you use Claude Code and where sessions go sideways: Run /insights in Claude Code: it reads your recent sessions and writes an HTML report (shown at ~/.claude/usage-data/report.html) covering what you spend the most time on, what goes well, friction points such as instructions you repeat often, and what to try next.
+• 0:13 Turn the top friction in your /insights report into a CLAUDE.md rule: When /insights flags something you keep repeating (the demo&#x27;s example is &quot;use pnpm, not npm&quot;), ask Claude Code to add it to CLAUDE.md, for example &quot;add the pnpm thing to CLAUDE.md so I stop repeating it&quot;, so the rule sticks for future sessions. (Source: https://x.com/adocomplete/status/2136899849362805082)</summary>
+  </entry>
   <entry>
     <title>Subagents, skills &amp; plugins › Skills: Claude Academy &quot;Build with Claude&quot; 7-course public collection</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136657380561588240"/>
@@ -705,77 +780,5 @@
     <author><name>@dani_avila7</name></author>
     <category term="edition-2026-12-19"/>
     <summary>• Structure repo instructions in 3 levels: @AGENTS.md, routing table, and SKILL.md: Following Anthropic&#x27;s Rattle repo pattern, keep CLAUDE.md to a single line (@AGENTS.md), keep AGENTS.md short with general rules plus a file-type routing table pointing to skills/*/SKILL.md, and store detailed domain instructions in those SKILL.md files so ~500 lines stay out of context until a task actually touches matching files. (Source: https://x.com/dani_avila7/status/2133997517679231028)</summary>
-  </entry>
-  <entry>
-    <title>Prompting &amp; context › CLAUDE.md &amp; instructions: Cut down CLAUDE.md and SKILL.md files on Opus 5.5</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133796114457403698"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2133796114457403698"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133796114457403698</id>
-    <published>2026-12-18T05:26:52Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>• Cut down CLAUDE.md and SKILL.md files on Opus 5.5: When moving to Opus 5.5, trim your CLAUDE.md, AGENTS.md, and SKILL.md files substantially—newer frontier models need far less boilerplate guidance. (Source: https://x.com/dani_avila7/status/2133796114457403698)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Skills: HeyGen HyperFrames skill on aitmpl.com</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133774342408511940"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2133774342408511940"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133774342408511940</id>
-    <published>2026-12-18T04:00:21Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>28-second walkthrough (watched): browsing the HyperFrames skill page on aitmpl.com, inspecting SKILL.md, file tree, NVIDIA SkillSpector scan, agent compatibility, and local vs. Managed Agents install commands (0:08–0:25).
-• 0:24 Install HeyGen&#x27;s HyperFrames video skill locally or to Managed Agents: Install HeyGen&#x27;s HyperFrames skill into .claude/skills/hyperframes with npx claude-code-templates@latest --skill video/hyperframes, or upload it directly to Claude Managed Agents with npx claude-code-templates@latest --to-cma --skill video/hyperframes. Its aitmpl.com page shows the file tree, NVIDIA SkillSpector scan report, and multi-agent compatibility. (Source: https://x.com/dani_avila7/status/2133774342408511940)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Skills: CI/CD pipeline for Claude Code skills (aitmpl)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133765280199303180"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2133765280199303180"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133765280199303180</id>
-    <published>2026-12-18T03:24:20Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>16-second pipeline diagram animation (watched): PR split across claude plugin validate, SkillSpector, security audit, and review bots (0:03), converging on a single PR gate (0:06), and rescanning every component on catalog build (0:09).
-• 0:03 Gate skill PRs with claude plugin validate + SkillSpector, keep audits advisory: Split skill CI into four parallel checks: let claude plugin validate (0 errors) and SkillSpector (64 patterns; block scores above 50) block merges, while security audits and review bots (cubic, Greptile) leave comments only. Require a single PR gate for green required checks and resolved threads, then rescan every component on each catalog build. (Source: https://x.com/dani_avila7/status/2133765280199303180)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: Rethinking Claude Code best practices (Lydia Hallie deep dive)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133677663692947473"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2133677663692947473"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133677663692947473</id>
-    <published>2026-12-17T21:36:11Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>Written companion to Lydia Hallie&#x27;s best-practices talk with concrete repo setup details: pruning old allow rules for Auto mode, gating Stop-hook loops to cloud sessions with a 3-try cap, and locking hook/CI files with deny rules and CODEOWNERS.
-• Remove old allow rules when switching to Auto mode: Run /permissions or inspect .claude/settings.local.json and prune old &quot;Yes, and don&#x27;t ask again&quot; allow rules. Auto mode ignores very broad rules like Bash(*), but specific rules like Bash(git push *) still match git push --force and run without the safety classifier seeing them.
-• Gate Stop-hook checks to cloud sessions, cap retries at 3, and lock hook files: Because hooks run outside the sandbox, start .claude/hooks/on-stop.sh with [ &quot;$CLAUDE_CODE_REMOTE&quot; = &quot;true&quot; ] || exit 0 so heavy check scripts only auto-loop in cloud sessions, and cap failures at 3 tries so an unpassable check doesn&#x27;t burn a session. Add Edit(/.claude/hooks/**), Edit(/.claude/settings*.json), and Edit(/scripts/check.sh) to your deny list (and protect CI/hooks with .github/CODEOWNERS) so Claude can&#x27;t weaken its own checks. (Source: https://x.com/ClaudeDevs/status/2133677663692947473)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Caching &amp; cost: Advent of Claude Day 17: Message threads (Claude Platform)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133668561113760022"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2133668561113760022"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133668561113760022</id>
-    <published>2026-12-17T21:00:01Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>22-second animated clip (watched): comparing a full turn-40 payload against a thread continuation sending only previous_message_id, 1 new message, and cache_control (0:04), client.beta.messages.thread() and thread.send() in TypeScript (0:08), and the 5-minute server-side expiration with automatic fresh create (0:14).
-• 0:08 Keep agent history server-side with Message threads (beta): Instead of re-uploading the system prompt, tool definitions, and full conversation on every turn of an agent loop, Message threads keep the conversation on the server for 5 minutes so later turns send only previous_message_id, the new message, and cache_control. Use client.beta.messages.thread(...) and thread.send(...); if the thread expires after 5 minutes of inactivity, the SDK automatically starts a fresh create. (Source: https://x.com/adocomplete/status/2133668561113760022)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Desktop, themes &amp; simulators: Claude Code desktop answers messages while working</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133656801111679125"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2133656801111679125"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133656801111679125</id>
-    <published>2026-12-17T20:13:17Z</published>
-    <updated>2026-12-18T04:58:48-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-18"/>
-    <summary>15-second side-by-side clip (watched): Before queues follow-up messages until the test suite finishes; Now replies to status checks and extra requests immediately while tests keep running (0:01–0:14).
-• 0:01 Message Claude Code desktop without interrupting a running task: Update the Claude Code desktop app to ask status questions or add a follow-up request while a long task like a test suite is running. Instead of queuing your messages until the run finishes, Claude replies right away and folds the extra request in once the current step completes. (Source: https://x.com/ClaudeDevs/status/2133656801111679125)</summary>
   </entry>
 </feed>
