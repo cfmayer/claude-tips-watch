@@ -5,8 +5,88 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-27T04:52:56-07:00</updated>
+  <updated>2026-12-28T04:52:24-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Skills: move-my-stack-to-cloudflare skill for Claude Code</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137275624951595444"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2137275624951595444"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2137275624951595444</id>
+    <published>2026-12-27T19:53:12Z</published>
+    <updated>2026-12-28T04:55:21-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-28"/>
+    <summary>@dani_avila7 on an aitmpl skill that plans and stages a migration to Cloudflare, plus his follow-up asking it what not to move (screenshot inspected).
+• Plan a move to Cloudflare with the move-my-stack-to-cloudflare skill: Install with npx claude-code-templates@latest --skill development/move-my-stack-to-cloudflare. Its planning phase is read-only: scan_stack.py finds hosting, databases, storage, cache and cron jobs in your repo (it never opens your real .env files), and estimate_cost.py uses your current usage and bill to estimate the Cloudflare cost and payback time. The plan shows what can move and what should stay; if you approve it, the skill migrates services in stages and asks for approval before each one.
+• Ask the Cloudflare migration skill what you should NOT move: You can also use the skill to find out what to leave where it is and why, for example: /move-my-stack-to-cloudflare what should I not move from dashboard/? In Daniel Avila&#x27;s example it kept Supabase, Neon Postgres and Clerk auth, each with a stated reason such as the rewrite it would force. (Source: https://x.com/dani_avila7/status/2137275624951595444)</summary>
+  </entry>
+  <entry>
+    <title>Projects &amp; cloud sessions › Projects: Coordinator and Threads model combinations for Claude Projects</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137308112927535552"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2137308112927535552"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2137308112927535552</id>
+    <published>2026-12-27T22:02:18Z</published>
+    <updated>2026-12-28T04:55:21-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-28"/>
+    <summary>@dani_avila7 on setting both model pickers in Project settings (screenshot inspected) with his favorite combinations.
+• Set both the Coordinator and Threads models in a Claude Project: In a Project&#x27;s settings under Models, change both Coordinator and Threads rather than leaving one on default. Daniel Avila&#x27;s combinations: simple tasks, Opus 5.6 coordinator with Sonnet 5.6 threads; projects with more writing and planning, Mythos 5.2 coordinator with Opus 5.6 threads; large, complex projects, Opus 5.6 for both. (Source: https://x.com/dani_avila7/status/2137308112927535552)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Caching &amp; cost: Advent of Claude Day 27: Claude Platform — Message Batches</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137292435457970628"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2137292435457970628"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2137292435457970628</id>
+    <published>2026-12-27T21:00:00Z</published>
+    <updated>2026-12-28T04:55:21-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-28"/>
+    <summary>21-second Advent video (watched): building a batch with client.messages.batches.create, the in_progress status and request_counts, plus thread replies on custom_id, billing, caching and limits.
+• Match batch results on custom_id, never on position: Each batch request is a normal Messages call with your own custom_id, and you can mix models, tools and images in one batch. Results come back in any order, so match them on custom_id rather than position. Requests that errored or expired aren&#x27;t billed.
+• Test one request live before batching, and stack the 1-hour cache discount on top: Validation happens after a batch is submitted, so test one request live first. When batch requests share a long prompt, use the 1 hour cache: the cache and batch discounts stack. Batches don&#x27;t support streaming or fast mode.
+• 0:04 Send big non-urgent jobs through the Message Batches API at half price: The Batches API takes up to 100,000 requests in one go, runs them in the background and charges half price; most batches finish within the hour. In the Python SDK, call client.messages.batches.create(requests=[...]) where each request has its own custom_id and a params object holding a normal Messages call (model, max_tokens, messages). The call returns right away with processing_status &quot;in_progress&quot;, and request_counts shows how many are processing, succeeded and errored. (Source: https://x.com/adocomplete/status/2137292435457970628)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Mobile &amp; Apple Watch: Advent of Claude Day 27: Claude — Ask Claude in Shortcuts</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137277342913642794"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2137277342913642794"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2137277342913642794</id>
+    <published>2026-12-27T20:00:01Z</published>
+    <updated>2026-12-28T04:55:21-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-28"/>
+    <summary>22-second Advent video (watched): a Share sheet shortcut with two chained Ask Claude steps feeding a Reminders grocery list, plus thread replies on a summarize shortcut, model and usage.
+• Make a Share sheet shortcut that summarizes any text into a note: A simple Ask Claude shortcut: from the Share sheet, prompt &quot;Summarize the following text: [Shortcut Input]&quot; and save the answer to a note. The action uses the model you see by default when you open the Claude app, every run counts toward your usage limit, and it needs Claude for iOS on iOS 18 or later.
+• 0:04 Chain two Ask Claude actions in an iOS Shortcut and run it from the Share sheet: On iOS, Claude is an action inside Apple Shortcuts: it can sit between any other steps, take the previous step&#x27;s output as input, and appear more than once. The demo shortcut takes recipe text from the Share sheet, has a first Ask Claude step list the ingredients, a second sort them by aisle, and sends the result to a Groceries list in Reminders, so after setup it&#x27;s one tap from the Share sheet. (Source: https://x.com/adocomplete/status/2137277342913642794)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Commands &amp; settings: Advent of Claude Day 27: Claude Code — /loop and loop.md</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137262236640981421"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2137262236640981421"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2137262236640981421</id>
+    <published>2026-12-27T19:00:00Z</published>
+    <updated>2026-12-28T04:55:21-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-28"/>
+    <summary>21-second Advent video (watched): a .claude/loop.md file, self-paced check intervals, and a quiet one-line status, plus thread replies with /loop examples and limits.
+• /loop examples, how to stop a loop, and when to use /schedule instead: Examples: /loop check whether CI passed and address any review comments, or /loop 20m /review-pr 1234. Press Esc on an empty prompt to stop a self-paced loop. Loops live with the session and expire after 30 days; if your laptop will be closed, use /schedule instead.
+• 0:04 Put your loop&#x27;s house rules in .claude/loop.md: Add a .claude/loop.md file and a bare /loop runs those rules instead. The demo file: &quot;Check the winter-menu PR. If CI is red, pull the failing log, diagnose, push a minimal fix. If there are new review comments, address each one and resolve it. If everything is green and quiet, say so in one line.&quot; With that last rule, an idle check prints a single line such as &quot;Green and quiet. Nothing to do.&quot; and the time of the next check.
+• 0:09 Run a bare /loop to let Claude tend your branch on its own schedule: Type /loop with nothing after it and Claude looks after your branch: it finishes what&#x27;s open, tends the PR and tidies up, picking its own wait between checks (from a minute to an hour based on what it just saw, and it tells you why). A busy branch gets short naps, a quiet green one long ones. Give /loop an interval instead and it becomes a cron job in your session. (Source: https://x.com/adocomplete/status/2137262236640981421)</summary>
+  </entry>
+  <entry>
+    <title>Prompting &amp; context › Prompt patterns: 3 Opus 5.6 prompt habits for Claude Code</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137245278734520519"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2137245278734520519"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2137245278734520519</id>
+    <published>2026-12-27T17:52:38Z</published>
+    <updated>2026-12-28T04:55:21-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-28"/>
+    <summary>@dani_avila7 thread adapting prompts from Anthropic&#x27;s Opus 5.6 guide (screenshots inspected): full problem, vision self-checks, and stopping rules.
+• Give Opus 5.6 the goal, the constraints and how to verify, then let it find the path: Hand Opus 5.6 the full problem: define the goal, the constraints and how to check the result, and leave the how to it. Daniel Avila&#x27;s Claude Code example: &quot;Reduce the API response time to under 200ms, make sure all tests pass and show me the numbers before and after&quot;.
+• Give Opus 5.6 the actual image and have it screenshot and compare its own UI: Opus 5.6 is strong at reading screenshots, sketches and diagrams, so give it the real image and let it check its own work: &quot;Implement this UI, open it in the browser, take a screenshot and fix any differences from the original&quot;.
+• Tell Opus 5.6 when to stop on small tasks: Opus 5.6 does more self-checking by default, so on smaller tasks set a limit to save time and tokens, such as &quot;Only run the tests related to these changes. If they pass, stop&quot;. You can add a rule like this to your CLAUDE.md. (Source: https://x.com/dani_avila7/status/2137245278734520519)</summary>
+  </entry>
   <entry>
     <title>Prompting &amp; context › Prompt patterns: A prompt for large brownfield codebases: CI checks that prevent past bugs</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2136982002243101156"/>
@@ -706,79 +786,5 @@
     <author><name>@dani_avila7</name></author>
     <category term="edition-2026-12-19"/>
     <summary>• Distribute skills via MCP servers now that Skills over MCP is GA in 2.1.353+: With Skills over MCP generally available in Claude Code v2.1.353+, teams can host SKILL.md content on an MCP server instead of distributing local .claude/skills folders; connected users automatically get the server&#x27;s skills in their slash menu and stay up to date without cloning repos. (Source: https://x.com/dani_avila7/status/2134049289131147427)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Tool use: Call remote MCP servers directly from the Messages API with MCP connector</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134030956227117190"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2134030956227117190"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134030956227117190</id>
-    <published>2026-12-18T21:00:02Z</published>
-    <updated>2026-12-19T04:58:47-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>• 0:05 Call remote MCP servers directly from the Messages API with MCP connector: You don&#x27;t need to run an MCP client to call a remote MCP server from the Messages API. Pass betas=[&quot;mcp-client-2025-11-20&quot;], an mcp_servers entry with the remote url and authorization_token, and a tools entry of type &quot;mcp_toolset&quot; using default_config: {&quot;enabled&quot;: False} plus configs to allowlist only specific tools; the API connects, executes the allowed tools, and returns the answer in a single request. (Source: https://x.com/adocomplete/status/2134030956227117190)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: Fullscreen thumbnails, hover URL tooltips, and display env toggles in 2.1.353</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeCodeLog/status/2134029944489419182"/>
-    <link rel="related" href="https://x.com/ClaudeCodeLog/status/2134029944489419182"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeCodeLog/status/2134029944489419182</id>
-    <published>2026-12-18T20:56:01Z</published>
-    <updated>2026-12-19T04:58:47-07:00</updated>
-    <author><name>@ClaudeCodeLog</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>• Fullscreen thumbnails, hover URL tooltips, and display env toggles in 2.1.353: Fullscreen mode in Ghostty and kitty adds clickable image thumbnails (CLAUDE_CODE_IMAGE_THUMBNAILS=0 to disable), hover link tooltips, dialog dimming (CLAUDE_CODE_DIM_BEHIND_DIALOGS=0), and U+ codes for invisible characters (CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS=0). Use /config to toggle &quot;Show previews in local notifications&quot; or &quot;Reduce motion&quot;.
-• Hook precedence, onFailure: continue for mcp_tool hooks, and instant sandbox rule removal: User-level disableAllHooks, disableSkillShellExecution, and &quot;skipWebFetchPreflight&quot;: false now override .claude/settings.json (while settings.local.json still wins). Set &quot;onFailure&quot;: &quot;continue&quot; on mcp_tool hooks if you want actions to proceed when the server drops. Deleting a sandbox site&#x27;s &quot;always allow&quot; rule in /permissions now takes effect immediately with no restart, and auto mode sees your permissions.deny and autoMode deny rules on every provider.
-• Use claude doctor to diagnose Chrome policy blocks and sandbox conflicts: claude doctor now adds a Claude in Chrome section that names the org policy key when disabled, and warns on macOS/Linux about Windows-style sandbox paths in your settings or a managed sandbox.enabled: false overriding your local sandbox config.
-• Call app-only MCP tools in Mods with { asApp: true } and install plugins in VSCode: In Claude Code Mods, pass { asApp: true } to $.mcp.call to invoke MCP tools marked _meta.ui.visibility: [&quot;app&quot;] that stay hidden from the model. In VSCode, run /plugin install &lt;plugin&gt;@&lt;marketplace&gt; or --marketplace &lt;source&gt; to open the install step directly.
-• Use with-network-secrets in cloud setup scripts and --hide-token-from-sandbox on self-hosted runners: Prefix commands in Claude Code on the web setup scripts with with-network-secrets to use environment network secrets (such as private package registries), and pass --hide-token-from-sandbox on non-Windows self-hosted runners so sandboxed Bash commands get a stand-in session token. Cloud sessions also drop DSA / original Diffie-Hellman servers on or after Jan 4, 2027.
-• Bash blocks find with -prune and -delete; claude-code-guide adds Claude Ship docs: On macOS and Linux, the Bash tool now refuses find commands that combine -prune and -delete to prevent deleting files inside pruned directories. In the system prompt, claude-code-guide adds Claude Ship (Code Review, PR Steward, Claude Approvals) as a sixth domain and fetches Ship docs before answering; Code Review admin settings also add a per-PR cost CSV export.
-• 0:15 Claude Code 2.1.353: Skills over MCP GA, ctrl+x d deny shortcut, and earlier_results JSON: Skills from MCP servers are now generally available. Press ctrl+x d to deny a blocked site or command and move on to the next prompt, and read earlier_results in claude -p --output-format json to capture earlier turns&#x27; answers when background work triggers another turn. (Source: https://x.com/ClaudeCodeLog/status/2134029944489419182)</summary>
-  </entry>
-  <entry>
-    <title>Projects &amp; cloud sessions › Projects: Approve Project permissions in the coordinator as Auto mode blocks ~40% less</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeDevs/status/2134024457635373324"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2134024459103388134"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeDevs/status/2134024457635373324</id>
-    <published>2026-12-18T20:34:13Z</published>
-    <updated>2026-12-19T04:58:47-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>• 0:01 Approve Project permissions in the coordinator as Auto mode blocks ~40% less: Auto mode in Claude Code Projects now blocks about 40% less often than in early December—letting safe installs, cleanups, and test runs proceed hands-off while still pausing on destructive steps. When a thread does need permission, you can approve it directly in the coordinator view; use /feedback when Claude asks unnecessarily.
-• 0:01 Start a voice call with a Project to delegate parallel threads: Start a live call inside a Claude Code Project and ask for anything you would type. Claude splits work into parallel threads and executes while you keep talking, reporting back as tasks finish and asking before actions like merging.
-• 0:06 Projects expand to 50 GB storage with thread keyboard shortcuts and iOS Home Screen launch: Projects on Max, Ultra, Team, and Enterprise now get 50 GB of storage each (up from 10 GB) with more reliable local computer threads. In the web UI, use Option+Down/Up (⌥↓/⌥↑) to cycle threads and Option+J (⌥J) to jump back to chat; on iPhone, use the iOS Shortcuts app&#x27;s Open Project action to pin a project to your Home Screen; and macOS notifications now show the project icon, thread name, and exact prompt. (Source: https://x.com/ClaudeDevs/status/2134024459103388134)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Desktop apps &amp; artifacts: Claim a claude.ai/u/&lt;username&gt; profile to share and remix artifacts</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134015847635329130"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2134015847635329130"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134015847635329130</id>
-    <published>2026-12-18T20:00:00Z</published>
-    <updated>2026-12-19T04:58:47-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>• 0:08 Claim a claude.ai/u/&lt;username&gt; profile to share and remix artifacts: Claim a username (available on Pro accounts as well) to create a profile page at claude.ai/u/&lt;username&gt; for sharing artifacts you&#x27;ve built. Check spelling carefully before creating it—you can&#x27;t change the handle yourself. Profiles default to Private; fill the grid with artifacts, toggle to Public when ready, and visitors can take an editable copy without changing your original. (Source: https://x.com/adocomplete/status/2134015847635329130)</summary>
-  </entry>
-  <entry>
-    <title>Projects &amp; cloud sessions › Long-running cloud sessions: Start background cloud sessions with claude --cloud and pull them home with --teleport</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134000753387659407"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2134000753387659407"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134000753387659407</id>
-    <published>2026-12-18T19:00:02Z</published>
-    <updated>2026-12-19T04:58:47-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>• 0:14 Start background cloud sessions with claude --cloud and pull them home with --teleport: Run claude --cloud from your terminal to launch full asynchronous Claude Code sessions in the cloud, monitor or steer them from mobile, then run claude --teleport locally to pick a session from the interactive menu and bring its branch and conversation straight back into your local terminal. (Source: https://x.com/adocomplete/status/2134000753387659407)</summary>
-  </entry>
-  <entry>
-    <title>Prompting &amp; context › CLAUDE.md &amp; instructions: Structure repo instructions in 3 levels: @AGENTS.md, routing table, and SKILL.md</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2133997517679231028"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2133997517679231028"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2133997517679231028</id>
-    <published>2026-12-18T18:47:10Z</published>
-    <updated>2026-12-19T04:58:47-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>• Structure repo instructions in 3 levels: @AGENTS.md, routing table, and SKILL.md: Following Anthropic&#x27;s Rattle repo pattern, keep CLAUDE.md to a single line (@AGENTS.md), keep AGENTS.md short with general rules plus a file-type routing table pointing to skills/*/SKILL.md, and store detailed domain instructions in those SKILL.md files so ~500 lines stay out of context until a task actually touches matching files. (Source: https://x.com/dani_avila7/status/2133997517679231028)</summary>
   </entry>
 </feed>

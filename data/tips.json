@@ -8,7 +8,7 @@
     "keep_rule": "Claude and Anthropic-tooling",
     "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
   },
-  "last_run": "2026-12-27T04:52:56-07:00",
+  "last_run": "2026-12-28T04:52:24-07:00",
   "window": {
     "start": "2026-11-12",
     "end": "2026-11-19"
@@ -341,6 +341,14 @@
       "edition": "2026-12-27",
       "window": "2026-12-26/2026-12-27",
       "tips_added": 9,
+      "sources_added": 6,
+      "source_summaries_updated": 0
+    },
+    {
+      "at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28",
+      "window": "2026-12-27/2026-12-28",
+      "tips_added": 14,
       "sources_added": 6,
       "source_summaries_updated": 0
     }
@@ -13654,6 +13662,350 @@
       "added_at": "2026-12-27T04:55:22-07:00",
       "edition": "2026-12-27",
       "source_id": "x-2136912300569231677"
+    },
+    {
+      "id": "x-2137292435457970628",
+      "posted_at": "2026-12-27T21:00:00Z",
+      "author": "adocomplete",
+      "date": "2026-12-27",
+      "topic": "Claude API & platform",
+      "subcategory": "Caching & cost",
+      "title": "Send big non-urgent jobs through the Message Batches API at half price",
+      "tip": "The Batches API takes up to 100,000 requests in one go, runs them in the background and charges half price; most batches finish within the hour. In the Python SDK, call client.messages.batches.create(requests=[...]) where each request has its own custom_id and a params object holding a normal Messages call (model, max_tokens, messages). The call returns right away with processing_status \"in_progress\", and request_counts shows how many are processing, succeeded and errored.",
+      "source_type": "video",
+      "tags": [
+        "Message Batches",
+        "Batches API",
+        "Python SDK",
+        "cost",
+        "Advent of Claude"
+      ],
+      "source_url": "https://x.com/adocomplete/status/2137292435457970628",
+      "video_timestamp": "0:04",
+      "source_id": "x-2137292435457970628",
+      "related_urls": [
+        "https://platform.claude.com/docs/en/build-with-claude/batch-processing"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "x-2137292435814514887",
+      "posted_at": "2026-12-27T21:00:00Z",
+      "author": "adocomplete",
+      "date": "2026-12-27",
+      "topic": "Claude API & platform",
+      "subcategory": "Caching & cost",
+      "title": "Match batch results on custom_id, never on position",
+      "tip": "Each batch request is a normal Messages call with your own custom_id, and you can mix models, tools and images in one batch. Results come back in any order, so match them on custom_id rather than position. Requests that errored or expired aren't billed.",
+      "source_type": "post",
+      "tags": [
+        "Message Batches",
+        "custom_id",
+        "Advent of Claude"
+      ],
+      "source_url": "https://x.com/adocomplete/status/2137292435814514887",
+      "source_id": "x-2137292435457970628",
+      "related_urls": [
+        "https://platform.claude.com/docs/en/build-with-claude/batch-processing"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "x-2137292436116558302",
+      "posted_at": "2026-12-27T21:00:00Z",
+      "author": "adocomplete",
+      "date": "2026-12-27",
+      "topic": "Claude API & platform",
+      "subcategory": "Caching & cost",
+      "title": "Test one request live before batching, and stack the 1-hour cache discount on top",
+      "tip": "Validation happens after a batch is submitted, so test one request live first. When batch requests share a long prompt, use the 1 hour cache: the cache and batch discounts stack. Batches don't support streaming or fast mode.",
+      "source_type": "post",
+      "tags": [
+        "Message Batches",
+        "prompt caching",
+        "1 hour cache",
+        "Advent of Claude"
+      ],
+      "source_url": "https://x.com/adocomplete/status/2137292436116558302",
+      "source_id": "x-2137292435457970628",
+      "related_urls": [
+        "https://platform.claude.com/docs/en/build-with-claude/batch-processing"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "x-2137277342913642794",
+      "posted_at": "2026-12-27T20:00:01Z",
+      "author": "adocomplete",
+      "date": "2026-12-27",
+      "topic": "Claude apps",
+      "subcategory": "Mobile & Apple Watch",
+      "title": "Chain two Ask Claude actions in an iOS Shortcut and run it from the Share sheet",
+      "tip": "On iOS, Claude is an action inside Apple Shortcuts: it can sit between any other steps, take the previous step's output as input, and appear more than once. The demo shortcut takes recipe text from the Share sheet, has a first Ask Claude step list the ingredients, a second sort them by aisle, and sends the result to a Groceries list in Reminders, so after setup it's one tap from the Share sheet.",
+      "source_type": "video",
+      "tags": [
+        "Shortcuts",
+        "iOS",
+        "Share sheet",
+        "Reminders",
+        "Advent of Claude"
+      ],
+      "source_url": "https://x.com/adocomplete/status/2137277342913642794",
+      "video_timestamp": "0:04",
+      "source_id": "x-2137277342913642794",
+      "related_urls": [
+        "https://support.claude.com/en/articles/10263469-use-claude-app-intents-shortcuts-and-widgets-on-ios"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "x-2137277343286902953",
+      "posted_at": "2026-12-27T20:00:01Z",
+      "author": "adocomplete",
+      "date": "2026-12-27",
+      "topic": "Claude apps",
+      "subcategory": "Mobile & Apple Watch",
+      "title": "Make a Share sheet shortcut that summarizes any text into a note",
+      "tip": "A simple Ask Claude shortcut: from the Share sheet, prompt \"Summarize the following text: [Shortcut Input]\" and save the answer to a note. The action uses the model you see by default when you open the Claude app, every run counts toward your usage limit, and it needs Claude for iOS on iOS 18 or later.",
+      "source_type": "post",
+      "tags": [
+        "Shortcuts",
+        "iOS",
+        "Share sheet",
+        "usage limits",
+        "Advent of Claude"
+      ],
+      "source_url": "https://x.com/adocomplete/status/2137277343286902953",
+      "source_id": "x-2137277342913642794",
+      "related_urls": [
+        "https://support.claude.com/en/articles/10263469-use-claude-app-intents-shortcuts-and-widgets-on-ios"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "x-2137262236640981421",
+      "posted_at": "2026-12-27T19:00:00Z",
+      "author": "adocomplete",
+      "date": "2026-12-27",
+      "topic": "Claude Code",
+      "subcategory": "Commands & settings",
+      "title": "Run a bare /loop to let Claude tend your branch on its own schedule",
+      "tip": "Type /loop with nothing after it and Claude looks after your branch: it finishes what's open, tends the PR and tidies up, picking its own wait between checks (from a minute to an hour based on what it just saw, and it tells you why). A busy branch gets short naps, a quiet green one long ones. Give /loop an interval instead and it becomes a cron job in your session.",
+      "source_type": "video",
+      "tags": [
+        "/loop",
+        "self-paced",
+        "cron",
+        "Advent of Claude"
+      ],
+      "source_url": "https://x.com/adocomplete/status/2137262236640981421",
+      "video_timestamp": "0:09",
+      "source_id": "x-2137262236640981421",
+      "related_urls": [
+        "https://code.claude.com/docs/en/scheduled-tasks"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "x-2137262236640981421-2",
+      "posted_at": "2026-12-27T19:00:00Z",
+      "author": "adocomplete",
+      "date": "2026-12-27",
+      "topic": "Claude Code",
+      "subcategory": "Commands & settings",
+      "title": "Put your loop's house rules in .claude/loop.md",
+      "tip": "Add a .claude/loop.md file and a bare /loop runs those rules instead. The demo file: \"Check the winter-menu PR. If CI is red, pull the failing log, diagnose, push a minimal fix. If there are new review comments, address each one and resolve it. If everything is green and quiet, say so in one line.\" With that last rule, an idle check prints a single line such as \"Green and quiet. Nothing to do.\" and the time of the next check.",
+      "source_type": "video",
+      "tags": [
+        "/loop",
+        "loop.md",
+        "CI",
+        "review comments",
+        "Advent of Claude"
+      ],
+      "source_url": "https://x.com/adocomplete/status/2137262236640981421",
+      "video_timestamp": "0:04",
+      "source_id": "x-2137262236640981421",
+      "related_urls": [
+        "https://code.claude.com/docs/en/scheduled-tasks"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "x-2137262237605658710",
+      "posted_at": "2026-12-27T19:00:00Z",
+      "author": "adocomplete",
+      "date": "2026-12-27",
+      "topic": "Claude Code",
+      "subcategory": "Commands & settings",
+      "title": "/loop examples, how to stop a loop, and when to use /schedule instead",
+      "tip": "Examples: /loop check whether CI passed and address any review comments, or /loop 20m /review-pr 1234. Press Esc on an empty prompt to stop a self-paced loop. Loops live with the session and expire after 30 days; if your laptop will be closed, use /schedule instead.",
+      "source_type": "post",
+      "tags": [
+        "/loop",
+        "/schedule",
+        "Esc",
+        "Advent of Claude"
+      ],
+      "source_url": "https://x.com/adocomplete/status/2137262237605658710",
+      "source_id": "x-2137262236640981421",
+      "related_urls": [
+        "https://code.claude.com/docs/en/scheduled-tasks"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "x-2137275624951595444",
+      "posted_at": "2026-12-27T19:53:12Z",
+      "author": "dani_avila7",
+      "date": "2026-12-27",
+      "topic": "Subagents, skills & plugins",
+      "subcategory": "Skills",
+      "title": "Plan a move to Cloudflare with the move-my-stack-to-cloudflare skill",
+      "tip": "Install with npx claude-code-templates@latest --skill development/move-my-stack-to-cloudflare. Its planning phase is read-only: scan_stack.py finds hosting, databases, storage, cache and cron jobs in your repo (it never opens your real .env files), and estimate_cost.py uses your current usage and bill to estimate the Cloudflare cost and payback time. The plan shows what can move and what should stay; if you approve it, the skill migrates services in stages and asks for approval before each one.",
+      "source_type": "post",
+      "tags": [
+        "skills",
+        "aitmpl",
+        "Cloudflare",
+        "migration",
+        "claude-code-templates"
+      ],
+      "source_url": "https://x.com/dani_avila7/status/2137275624951595444",
+      "related_urls": [
+        "https://www.aitmpl.com/component/skills/development/move-my-stack-to-cloudflare"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28",
+      "source_id": "x-2137275624951595444"
+    },
+    {
+      "id": "x-2137427483989311698",
+      "posted_at": "2026-12-28T05:56:38Z",
+      "author": "dani_avila7",
+      "date": "2026-12-27",
+      "topic": "Subagents, skills & plugins",
+      "subcategory": "Skills",
+      "title": "Ask the Cloudflare migration skill what you should NOT move",
+      "tip": "You can also use the skill to find out what to leave where it is and why, for example: /move-my-stack-to-cloudflare what should I not move from dashboard/? In Daniel Avila's example it kept Supabase, Neon Postgres and Clerk auth, each with a stated reason such as the rewrite it would force.",
+      "source_type": "post",
+      "tags": [
+        "skills",
+        "Cloudflare",
+        "migration"
+      ],
+      "source_url": "https://x.com/dani_avila7/status/2137427483989311698",
+      "source_id": "x-2137275624951595444",
+      "related_urls": [
+        "https://www.aitmpl.com/component/skills/development/move-my-stack-to-cloudflare"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "x-2137308112927535552",
+      "posted_at": "2026-12-27T22:02:18Z",
+      "author": "dani_avila7",
+      "date": "2026-12-27",
+      "topic": "Projects & cloud sessions",
+      "subcategory": "Projects",
+      "title": "Set both the Coordinator and Threads models in a Claude Project",
+      "tip": "In a Project's settings under Models, change both Coordinator and Threads rather than leaving one on default. Daniel Avila's combinations: simple tasks, Opus 5.6 coordinator with Sonnet 5.6 threads; projects with more writing and planning, Mythos 5.2 coordinator with Opus 5.6 threads; large, complex projects, Opus 5.6 for both.",
+      "source_type": "post",
+      "tags": [
+        "Projects",
+        "coordinator",
+        "threads",
+        "model choice",
+        "Opus 5.6",
+        "Sonnet 5.6",
+        "Mythos 5.2"
+      ],
+      "source_url": "https://x.com/dani_avila7/status/2137308112927535552",
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28",
+      "source_id": "x-2137308112927535552"
+    },
+    {
+      "id": "x-2137245282332975280",
+      "posted_at": "2026-12-27T17:52:38Z",
+      "author": "dani_avila7",
+      "date": "2026-12-27",
+      "topic": "Prompting & context",
+      "subcategory": "Prompt patterns",
+      "title": "Give Opus 5.6 the goal, the constraints and how to verify, then let it find the path",
+      "tip": "Hand Opus 5.6 the full problem: define the goal, the constraints and how to check the result, and leave the how to it. Daniel Avila's Claude Code example: \"Reduce the API response time to under 200ms, make sure all tests pass and show me the numbers before and after\".",
+      "source_type": "post",
+      "tags": [
+        "Opus 5.6",
+        "prompt",
+        "verification",
+        "Claude Code"
+      ],
+      "source_url": "https://x.com/dani_avila7/status/2137245282332975280",
+      "source_id": "x-2137245278734520519",
+      "related_urls": [
+        "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "x-2137245285730693344",
+      "posted_at": "2026-12-27T17:52:38Z",
+      "author": "dani_avila7",
+      "date": "2026-12-27",
+      "topic": "Prompting & context",
+      "subcategory": "Prompt patterns",
+      "title": "Give Opus 5.6 the actual image and have it screenshot and compare its own UI",
+      "tip": "Opus 5.6 is strong at reading screenshots, sketches and diagrams, so give it the real image and let it check its own work: \"Implement this UI, open it in the browser, take a screenshot and fix any differences from the original\".",
+      "source_type": "post",
+      "tags": [
+        "Opus 5.6",
+        "vision",
+        "screenshots",
+        "UI",
+        "verification"
+      ],
+      "source_url": "https://x.com/dani_avila7/status/2137245285730693344",
+      "source_id": "x-2137245278734520519",
+      "related_urls": [
+        "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "x-2137245288993529889",
+      "posted_at": "2026-12-27T17:52:39Z",
+      "author": "dani_avila7",
+      "date": "2026-12-27",
+      "topic": "Prompting & context",
+      "subcategory": "CLAUDE.md & instructions",
+      "title": "Tell Opus 5.6 when to stop on small tasks",
+      "tip": "Opus 5.6 does more self-checking by default, so on smaller tasks set a limit to save time and tokens, such as \"Only run the tests related to these changes. If they pass, stop\". You can add a rule like this to your CLAUDE.md.",
+      "source_type": "post",
+      "tags": [
+        "Opus 5.6",
+        "CLAUDE.md",
+        "tests",
+        "tokens"
+      ],
+      "source_url": "https://x.com/dani_avila7/status/2137245288993529889",
+      "source_id": "x-2137245278734520519",
+      "related_urls": [
+        "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+      ],
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
     }
   ],
   "sources": [
@@ -16998,6 +17350,81 @@
       "date": "2026-12-26",
       "added_at": "2026-12-27T04:55:22-07:00",
       "edition": "2026-12-27"
+    },
+    {
+      "type": "video",
+      "title": "Advent of Claude Day 27: Claude Platform — Message Batches",
+      "summary_status": "done",
+      "has_local_copy": true,
+      "duration_s": 21,
+      "summary": "21-second Advent video (watched): building a batch with client.messages.batches.create, the in_progress status and request_counts, plus thread replies on custom_id, billing, caching and limits.",
+      "id": "x-2137292435457970628",
+      "author": "adocomplete",
+      "url": "https://x.com/adocomplete/status/2137292435457970628",
+      "date": "2026-12-27",
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "type": "video",
+      "title": "Advent of Claude Day 27: Claude — Ask Claude in Shortcuts",
+      "summary_status": "done",
+      "has_local_copy": true,
+      "duration_s": 22,
+      "summary": "22-second Advent video (watched): a Share sheet shortcut with two chained Ask Claude steps feeding a Reminders grocery list, plus thread replies on a summarize shortcut, model and usage.",
+      "id": "x-2137277342913642794",
+      "author": "adocomplete",
+      "url": "https://x.com/adocomplete/status/2137277342913642794",
+      "date": "2026-12-27",
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "type": "video",
+      "title": "Advent of Claude Day 27: Claude Code — /loop and loop.md",
+      "summary_status": "done",
+      "has_local_copy": true,
+      "duration_s": 21,
+      "summary": "21-second Advent video (watched): a .claude/loop.md file, self-paced check intervals, and a quiet one-line status, plus thread replies with /loop examples and limits.",
+      "id": "x-2137262236640981421",
+      "author": "adocomplete",
+      "url": "https://x.com/adocomplete/status/2137262236640981421",
+      "date": "2026-12-27",
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "type": "post",
+      "title": "move-my-stack-to-cloudflare skill for Claude Code",
+      "summary": "@dani_avila7 on an aitmpl skill that plans and stages a migration to Cloudflare, plus his follow-up asking it what not to move (screenshot inspected).",
+      "id": "x-2137275624951595444",
+      "author": "dani_avila7",
+      "url": "https://x.com/dani_avila7/status/2137275624951595444",
+      "date": "2026-12-27",
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "type": "post",
+      "title": "Coordinator and Threads model combinations for Claude Projects",
+      "summary": "@dani_avila7 on setting both model pickers in Project settings (screenshot inspected) with his favorite combinations.",
+      "id": "x-2137308112927535552",
+      "author": "dani_avila7",
+      "url": "https://x.com/dani_avila7/status/2137308112927535552",
+      "date": "2026-12-27",
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "type": "post",
+      "title": "3 Opus 5.6 prompt habits for Claude Code",
+      "summary": "@dani_avila7 thread adapting prompts from Anthropic's Opus 5.6 guide (screenshots inspected): full problem, vision self-checks, and stopping rules.",
+      "id": "x-2137245278734520519",
+      "author": "dani_avila7",
+      "url": "https://x.com/dani_avila7/status/2137245278734520519",
+      "date": "2026-12-27",
+      "added_at": "2026-12-28T04:55:21-07:00",
+      "edition": "2026-12-28"
     }
   ],
   "schema_version": 2
