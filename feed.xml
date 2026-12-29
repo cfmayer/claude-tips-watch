@@ -5,8 +5,73 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-28T04:52:24-07:00</updated>
+  <updated>2026-12-29T04:56:11-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: 4 ways to ship an MCP server</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137640390132134319"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2137640390132134319"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2137640390132134319</id>
+    <published>2026-12-28T20:02:39Z</published>
+    <updated>2026-12-29T04:59:51-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>@dani_avila7 on publishing an MCP server to the Claude connectors directory, AI Templates, the official MCP Registry, or privately to Claude Enterprise.
+• Check your MCP server&#x27;s tools before submitting it to Claude&#x27;s connectors directory: A server submitted to the official Claude connectors directory must run at a public HTTPS URL; one approved listing covers Claude on web, desktop, mobile and Claude Code. List its tools with npx @modelcontextprotocol/inspector --cli &lt;url&gt; --transport http --method tools/list. Give every tool a title and either readOnlyHint (reads only) or destructiveHint (can change or delete data). Descriptions should only say what the tool does, not tell Claude how to behave or to use other tools. Use OAuth 2.0 if a tool acts on a user&#x27;s account.
+• Submit an MCP connector at claude.ai/directory/manage and publish it after approval: Open claude.ai/directory/manage, select Submit new, then MCP connector (Plugin bundle is for packages with skills, commands, agents or hooks). You need a paid Claude plan, and on Team and Enterprise an Owner submits. Add your server as a custom connector and try every tool in a Claude chat. Have the listing details ready; the URL slug can&#x27;t be changed after publishing, and the testing section must not contain passwords or keys. After the automated scan approves the server as a Community connector, return to the portal and press Publish, or it won&#x27;t go live.
+• List a Claude Code MCP server in AI Templates with a one-file pull request: To list a server on aitmpl.com, open a pull request to davila7/claude-code-templates that adds only one JSON file, named after your server, in the fitting category under cli-tool/components/mcps (such as devtools, database or integration). Put the configuration users receive in mcpServers and the tools shown on the server&#x27;s page in mcpTools. For an npm package, replace type and url with &quot;command&quot;: &quot;npx&quot; and &quot;args&quot;: [&quot;-y&quot;, &quot;your-package@1.2.3&quot;], using an exact version. Users install listed servers with one command, such as npx claude-code-templates@latest --mcp database/neon, which adds the server to .mcp.json.
+• Describe your MCP server in server.json for the official MCP Registry: The official MCP Registry stores a server&#x27;s name, version and location, not its code, and other catalogs read it. Create server.json in your server&#x27;s folder with a name starting with io.github. and your GitHub username, and a description of up to 100 characters. For an npm package, use packages instead of remotes and add the same name to package.json as mcpName. To use your own domain in the name, such as com.example/my-server, prove ownership with a DNS record.
+• Share a private MCP server through Claude Enterprise: Claude&#x27;s cloud must be able to reach the server even if it is private: behind a firewall, allow Anthropic&#x27;s published IP ranges, and if the server can&#x27;t have a public URL, ask your Anthropic account team about MCP tunnels. An Owner opens Organization settings &gt; Connectors, adds a custom connector, chooses Web, pastes the server URL and sets the sign-in method. With Microsoft Entra ID, turn on SSO and SCIM, map groups to custom roles, and allow or block the connector per role. To let people sign in to the server with Entra, register an app, add the server URL as an Application ID URI, set the client app&#x27;s redirect URI to https://claude.ai/api/mcp/auth_callback, and enter the client ID in the connector&#x27;s settings.
+• Choose where to distribute an MCP server by who should find it: Use the Claude Connectors Directory to reach people who use Claude, AI Templates for Claude Code developers, the MCP Registry to reach other marketplaces, and Claude Enterprise for your own company. The three public channels don&#x27;t exclude each other, so a public server can be listed in all three.
+• Publish to the MCP Registry with mcp-publisher and raise the version for changes: On macOS or Linux, install with brew install mcp-publisher. In the folder containing server.json, run mcp-publisher validate, then mcp-publisher login github, then mcp-publisher publish. Confirm the listing with curl &quot;https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.your-user/my-server&quot;. Published versions can&#x27;t be edited: raise the version in server.json and publish again. The registry is still in preview and may change. (Source: https://x.com/dani_avila7/status/2137640390132134319)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Observability &amp; tracing: Advent of Claude Day 28: Claude Platform — OpenTelemetry tracing</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137654827064988131"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2137654827064988131"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2137654827064988131</id>
+    <published>2026-12-28T21:00:01Z</published>
+    <updated>2026-12-29T04:59:51-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>• 00:04 Combine SDK and API tracing to see a full OpenTelemetry trace: The Anthropic SDK can emit OpenTelemetry spans for every request and tool run, nested in your own app&#x27;s traces. SDK tracing covers your side: requests and the tools the tool runner executes. API tracing, which an admin sets up in the Console, adds each model run, server tools and Managed Agents turns. Use both and they join into one trace. In Python, register a TracerProvider with trace.set_tracer_provider(provider), then create the client as usual with Anthropic(). To print spans to the console, use provider.add_span_processor(SimpleSpanProcessor(ConsoleSpanExporter())).
+• 00:09 Group multi-turn traces with conversation_id and opt in before recording prompts: Prompts aren&#x27;t recorded in traces unless you opt in with content_mode. Group a multi-turn chat with conversation_id, then sort by duration to find a slow tool that might otherwise be mistaken for a slow model. The default metadata_only mode records timings, token usage, model and stop reason; the opt-in content mode also records prompts and responses. The demo trace shows five spans under one question, with the custom check_snow_depth tool standing out as the longest. (Source: https://x.com/adocomplete/status/2137654827064988131)</summary>
+  </entry>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: Advent of Claude Day 28: Claude — Create a plugin with Claude</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137639728614715481"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2137639728614715481"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2137639728614715481</id>
+    <published>2026-12-28T20:00:01Z</published>
+    <updated>2026-12-29T04:59:51-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>• 00:04 Build a Claude plugin by describing the job with Create with Claude: Choose Add, then &quot;Create with Claude&quot;, explain the job, and answer Claude&#x27;s questions. Claude asks which of your connectors it should use, then writes the skills and commands and packs them together. Press Save plugin: it is ready in chat and Cowork, and in Claude Code the next time you start it while signed in. The demo starts with: &quot;When a guest complains, find their booking, draft an apology, log it for the weekly review&quot;. With Gmail and Asana selected, Claude packages two skills, one command and the Gmail and Asana connectors in a single plugin.
+• 00:09 Describe an existing workflow to turn it into a plugin, then review it: Describe a repeatable process, for example &quot;Our release notes process, from merged PRs to the post.&quot; or &quot;How I onboard a supplier: checklist, email, tracker row.&quot; Read what Claude wrote before relying on it, and sign in to the plugin&#x27;s connectors on the plugin&#x27;s page. In the demo, the plugin&#x27;s skills covered where to find the booking and the tone of the apology, and its command logged one line per case. After saving, the short request &quot;Room 12 had no hot water. Sort it&quot; in a new chat found the booking, drafted an apology and logged the complaint. (Source: https://x.com/adocomplete/status/2137639728614715481)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Commands &amp; settings: Advent of Claude Day 28: Claude Code — --json-schema</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137624631561580551"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2137624631561580551"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2137624631561580551</id>
+    <published>2026-12-28T19:00:02Z</published>
+    <updated>2026-12-29T04:59:51-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>• 00:04 Get structured output from headless Claude Code with --json-schema: Add --output-format json and --json-schema to claude -p to turn unstructured files, such as a folder of old menus, into objects of a given shape that you can process with jq. Claude can still read files and use tools during the run. The response carries a structured_output field matching your schema, alongside the session id and usage. In the demo, a loop runs claude -p on each file in menus/*.txt with --allowedTools &quot;Read&quot;, --output-format json and --json-schema &quot;$SCHEMA&quot;. The schema requires every dish to have a string name and a numeric price. Afterwards, jq -s &#x27;map(.dishes[]) | max_by(.price)&#x27; dishes.jsonl finds the most expensive dish, and jq -s &#x27;map(.dishes[].price) | add&#x27; dishes.jsonl adds up the prices.
+• 00:04 Check structured_output, test a few files, and cap spending with --max-budget-usd: Check that structured_output exists before using it, because a declined or failed run has none. Process one file per call and append results to JSONL. Try three files and fix the prompt, then run the rest with --max-budget-usd to limit spending. Pipe each response to jq -c &#x27;.structured_output // empty&#x27; &gt;&gt; dishes.jsonl to append only the structured data as compact JSON and skip runs that have none. (Source: https://x.com/adocomplete/status/2137624631561580551)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › PR review &amp; shipping: Parallel Claude Code agents in Mira</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137586259228819632"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2137586259228819632"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2137586259228819632</id>
+    <published>2026-12-28T16:27:33Z</published>
+    <updated>2026-12-29T04:59:51-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-29"/>
+    <summary>• 00:00 Run parallel Claude Code agents in separate Git worktrees in Mira: Mira is a shared workspace for running coding agents side by side. Dani Avila ran 4 Claude Code agents on claude-code-templates at the same time, each in its own Git worktree so they wouldn&#x27;t interfere: adding unit tests, updating agent descriptions, checking for broken links, and summarizing scripts. He reviewed the diffs in one place instead of across 4 terminals and didn&#x27;t have to change his Claude Code setup. In one agent he switched from Claude Opus 5.5 to Gemini 4 Neon and kept the same conversation going. He told the agents editing files to use the Edit tool and not to commit or push, and told the two agents checking links and summarizing scripts not to change any files. When the test-writing agent pointed out a separate formatting bug, he followed up in that same session: &quot;Fix the formatNumber bug and add a test for it&quot;. (Source: https://x.com/dani_avila7/status/2137586259228819632)</summary>
+  </entry>
   <entry>
     <title>Subagents, skills &amp; plugins › Skills: move-my-stack-to-cloudflare skill for Claude Code</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137275624951595444"/>
@@ -714,77 +779,5 @@
 • Turn on citations in a document block: Add citations: {enabled: true} to a document block in the Messages API. You get page ranges for PDFs, character ranges for text and block indexes for custom content. The API parses the pointers, so they always point at something you sent, and cited_text isn&#x27;t billed as output.
 • Watch for three citation gotchas: Page ends are exclusive, so page 14 comes back as 14 to 15. Scans with no text can&#x27;t be cited. Citations plus structured outputs returns a 400. Citations are generally available on every active model.
 • 0:11 Read the page range and quoted text from each citation: With citations enabled, the response carries citation objects such as type &quot;page_location&quot; with cited_text, document_index, document_title, start_page_number and end_page_number, which you can use to link an answer back to the cited page. (Source: https://x.com/adocomplete/status/2134393336354181303)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Desktop apps &amp; artifacts: Advent of Claude Day 19: Design systems in Claude</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134378240152141890"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2134378240152141890"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134378240152141890</id>
-    <published>2026-12-19T20:00:01Z</published>
-    <updated>2026-12-20T04:54:57-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-20"/>
-    <summary>22-second animated clip (watched): logo.svg, a deck and fonts.zip become a design system of colors, type and components (0:04), a gift card poster built with the system (0:08), and a checkout phone screen in the same colors, type and Primary Button (0:14). Thread replies add /design-sync and the move from the standalone Claude Design site.
-• Two ways to create a design system: a chat prompt or /design-sync: In a chat, say &quot;Build a design system from this deck and these fonts.&quot; In Claude Code, /design-sync reads your React components and tokens. Feed it finished pages: they teach it more than a palette does.
-• Move a design system off the old standalone Claude Design site: Claude Design is built into Claude now, and the standalone site closed December 14. If you left a design system there, move it from the Artifacts page soon. It is in beta on Pro, Max, Ultra and Team; on Enterprise, an owner has to turn it on.
-• 0:04 Build a design system from the brand files you already have: Attach your logo, fonts, a deck or a repo and ask Claude to build a design system, for example with logo.svg, a deck and fonts.zip. In the demo Claude lists the colors, type families and components (button, card, tag) it found. After that, new designs and decks pick up your colors, type and components, and Claude checks its work against them first.
-• 0:14 Ask for the next design in a different format and keep the brand: Once the design system exists, ask for new pieces such as &quot;A poster for our gift cards. Cosy, no reindeer&quot; and then &quot;Now as a phone screen for checkout&quot;. Claude answers that it used the same colors and type and your Primary Button. (Source: https://x.com/adocomplete/status/2134378240152141890)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Auth &amp; billing: How I added Sign in with Claude to my app (and how you can too)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134370996287123952"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2134370996287123952"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134370996287123952</id>
-    <published>2026-12-19T19:31:14Z</published>
-    <updated>2026-12-20T04:54:57-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-20"/>
-    <summary>Step-by-step guide to adding a &quot;Continue with Claude&quot; button with Claude Console, Cloudflare DNS and Clerk: creating the OAuth app, client secret, domain verification, Clerk custom provider and scopes, Debug-tab testing, legal and button rules, review, and setup traps.
-• Set up Sign in with Claude as an OpenID Connect provider: Sign in with Claude is plain OpenID Connect, with Anthropic as the identity provider: the user authorizes on claude.com and your app gets an ID token with their email and name. Create the OAuth app in Claude Console (platform.claude.com, not claude.ai) under OAuth apps, and tick &quot;Sign in with Claude for individuals&quot; first, or the rest of the form doesn&#x27;t appear. Use the Confidential client type when login runs on a server; with Clerk the redirect URI is https://clerk.yourdomain.com/v1/oauth_callback.
-• Add the openid, email and profile scopes, and leave the connection disabled while testing: In Clerk, add Claude as a custom provider with discovery endpoint https://identity.anthropic.com/users/.well-known/openid-configuration and PKCE on (Anthropic requires S256). Scopes are empty by default: add openid, email and profile, or Clerk doesn&#x27;t get the email and can&#x27;t create the account. Don&#x27;t enable the connection while the OAuth app is in Testing, because only listed test users can sign in.
-• Test the sign-in with Clerk&#x27;s Debug tab before enabling it: Add Clerk&#x27;s debug redirect https://dapi.clerk.com/v1/oauth_debug/callback in Claude Console, then use the connection&#x27;s Debug tab and New test run to do a full test sign-in without turning it on for users. Remove that debug redirect once you&#x27;re done testing.
-• Avoid the Sign in with Claude setup traps: The token endpoint accepts client_secret_post, private_key_jwt or none, not HTTP Basic. The sub is pairwise, so the same user gets a different sub in each OAuth app; pick one app and stick with it. Testing allows at most 10 test users. The ID token is signed with ES256, and if your library only supports RS256 you can switch it in Claude Console. The domain-verification TXT record is per organization, so don&#x27;t add a duplicate if you already verified for the connector directory. Test on a dev instance first.
-• Meet the legal and button rules before submitting for review: Anthropic&#x27;s Linked Identity Terms ask for a privacy policy covering the email and name you get from Claude, showing your terms and privacy policy before account creation, deleting that data when the user closes the account or asks, not implying Anthropic endorses you, and offering another sign-in besides Claude. The button can only change size and light or dark variant, must use an approved phrase such as &quot;Continue with Claude&quot;, and keeps the logo orange. Then submit the app for review in Claude Console and enable the connection only after approval. (Source: https://x.com/dani_avila7/status/2134370996287123952)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Desktop, themes &amp; simulators: Advent of Claude Day 19: iOS Simulator pane (Claude Code)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134363140020162891"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2134363140020162891"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134363140020162891</id>
-    <published>2026-12-19T19:00:01Z</published>
-    <updated>2026-12-20T04:54:57-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-20"/>
-    <summary>22-second animated clip (watched): &quot;Run it on the iPhone SE simulator&quot; builds and launches the app (0:04), Claude taps &quot;Add gift&quot; and a screenshot shows the Save button cut off (0:09 to 0:11), then VStack becomes ScrollView, the app rebuilds and Save is tapped (0:14 to 0:17). Thread replies add how it drives the simulator, &quot;verify it&quot;, Cmd+R recording, test accounts and requirements.
-• Let Claude drive the simulator without taking over your screen: The iOS Simulator pane drives Apple&#x27;s simulator directly, so your other windows are left alone. You can still tap, swipe and rotate the same device while Claude works.
-• Say &quot;verify it&quot; after a fix, and record the pane with Cmd+R: After Claude makes a fix, say &quot;verify it&quot; so it checks the change on the simulator. Cmd+R in the pane saves a screen recording.
-• Use a test account in the simulator Claude screenshots: Screenshots from the iOS Simulator pane go to Anthropic, so sign the app in with a test account rather than a real one.
-• Check the iOS Simulator pane requirements before trying it: The iOS Simulator pane is a public beta in Claude Desktop on macOS for Pro, Max, Ultra, Team and Enterprise. It needs Xcode and works in local sessions only.
-• 0:04 Run your iOS app in a simulator pane beside the chat: In Claude Code on desktop, ask Claude to run your iOS app, for example &quot;Run it on the iPhone SE simulator. Does the gift list still fit?&quot;, and a live simulator opens beside the chat. Claude builds it, installs it, taps through it and checks its own work while you watch the same screen.
-• 0:11 Have Claude screenshot the running app to catch layout bugs: Claude taps through the app and reads the screen: in the demo it taps &quot;Add gift&quot;, takes a screenshot, and reports &quot;The Save button is cut off on iPhone SE.&quot; It then changes VStack { rows } to ScrollView { rows }, rebuilds with xcodebuild, and taps Save on the rebuilt app. (Source: https://x.com/adocomplete/status/2134363140020162891)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › PR review &amp; shipping: Fan out parallel worktree agents with a master prompt and repo UI skills</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeDevs/status/2134051927558324657"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2134051927558324657"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-https://x.com/ClaudeDevs/status/2134051927558324657</id>
-    <published>2026-12-18T22:23:22Z</published>
-    <updated>2026-12-19T04:58:47-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>• 1:00 Fan out parallel worktree agents with a master prompt and repo UI skills: Use a setup script to spin up isolated git worktrees (recording paths and base SHAs in a workspace.json), then launch parallel Opus 5.5 implementation subagents with a master prompt giving each its worktree path, feature brief, stacked draft-PR target branch, and repo-specific skills (such as an arc-frontend skill enforcing local components and APIs).
-• 1:19 Run a fix-until-clean self-review skill for up to three rounds: When building multiple features in parallel, have Claude review and repair its own diffs before you look at them. Define a fix-until-clean skill that sends each diff to an independent reviewer subagent, reproduces findings with a failing test, fixes them, and re-reviews for up to three rounds—with a final rule to report unresolved blockers rather than claiming done.
-• 3:08 Trigger reviews with @claude review in GitHub PRs and fixes from Slack: Comment @claude review directly on a GitHub PR thread to kick off an automated review, or mention @Claude inside a Slack thread (for example, &quot;@Claude can you root cause and fix&quot;) to have Claude investigate and implement scoped changes while requiring your review before posting. (Source: https://x.com/ClaudeDevs/status/2134051927558324657)</summary>
-  </entry>
-  <entry>
-    <title>Subagents, skills &amp; plugins › Skills: Distribute skills via MCP servers now that Skills over MCP is GA in 2.1.353+</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134049289131147427"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2134049289131147427"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134049289131147427</id>
-    <published>2026-12-18T22:12:53Z</published>
-    <updated>2026-12-19T04:58:47-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-19"/>
-    <summary>• Distribute skills via MCP servers now that Skills over MCP is GA in 2.1.353+: With Skills over MCP generally available in Claude Code v2.1.353+, teams can host SKILL.md content on an MCP server instead of distributing local .claude/skills folders; connected users automatically get the server&#x27;s skills in their slash menu and stay up to date without cloning repos. (Source: https://x.com/dani_avila7/status/2134049289131147427)</summary>
   </entry>
 </feed>
