@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-29T04:56:11-07:00",
+ "last_run": "2026-12-30T04:55:15-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -356,6 +356,14 @@
    "at": "2026-12-29T04:59:51-07:00",
    "edition": "2026-12-29",
    "window": "2026-12-28/2026-12-29",
+   "tips_added": 14,
+   "sources_added": 5,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30",
+   "window": "2026-12-29/2026-12-30",
    "tips_added": 14,
    "sources_added": 5,
    "source_summaries_updated": 0
@@ -14346,6 +14354,340 @@
    "source_id": "x-2137640390132134319",
    "added_at": "2026-12-29T04:59:51-07:00",
    "edition": "2026-12-29"
+  },
+  {
+   "id": "x-2138017212287885471",
+   "posted_at": "2026-12-29T21:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-29",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Set a Managed Agents toolset to the auto permission policy and keep bash on always_ask",
+   "tip": "Asking people to approve every bash command trains them to approve every bash command. Instead, set the toolset's default_config permission_policy to {\"type\": \"auto\"} so the server judges each tool call in context and runs it, denies it, or pauses to ask you. Override sensitive tools in configs, for example {\"name\": \"bash\", \"permission_policy\": {\"type\": \"always_ask\"}}. The demo creates the agent with client.beta.agents.create and the agent_toolset_20260401 tool type.",
+   "source_type": "video",
+   "tags": [
+    "Managed Agents",
+    "permission_policy",
+    "auto",
+    "always_ask",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138017212287885471",
+   "source_id": "x-2138017212287885471",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/managed-agents/permission-policies"
+   ],
+   "video_timestamp": "00:04",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138017213126684944",
+   "posted_at": "2026-12-29T21:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-29",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Read the auto policy's verdict on each call, and check it before running custom tools",
+   "tip": "The same tool can get different answers: in the demo, reading guests.csv and writing rota.md are allowed, writing /etc/hosts is denied with reason_code high_risk, and editing prices.json gets ask with reason_code indeterminate, which puts the session in requires_action. Your client can't override a deny. Since December 9 the policy covers custom tools too, and because your app runs those, check the verdict before executing them.",
+   "source_type": "video",
+   "tags": [
+    "Managed Agents",
+    "permission_policy",
+    "requires_action",
+    "custom tools",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138017213126684944",
+   "source_id": "x-2138017212287885471",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/managed-agents/permission-policies"
+   ],
+   "video_timestamp": "00:09",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138017213432868935",
+   "posted_at": "2026-12-29T21:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-29",
+   "topic": "Claude API & platform",
+   "subcategory": "Managed Agents",
+   "title": "Show ask verdicts to a person, log the denies, and be careful relaying other people's words",
+   "tip": "Only the calls in between reach you: the demo's app shows a \"Waiting on you\" card with the exact proposed change (edit Cabin Fir: 180 to 165 for Dec 29) and Allow and Deny buttons. Use auto for the toolset and always_ask on bash and on anything that sends, pays or deletes. Log the denies and read them weekly. Your own messages count as intent, so be careful relaying strangers' words into the session. The policy is in beta and is not a human checkpoint.",
+   "source_type": "video",
+   "tags": [
+    "Managed Agents",
+    "permission_policy",
+    "human in the loop",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138017213432868935",
+   "source_id": "x-2138017212287885471",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/managed-agents/permission-policies"
+   ],
+   "video_timestamp": "00:15",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138002115444584954",
+   "posted_at": "2026-12-29T20:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-29",
+   "topic": "Claude apps",
+   "subcategory": "Personal Finance",
+   "title": "Link your accounts and ask Claude questions about your own money",
+   "tip": "Personal Finance in Claude puts spending, cash flow, subscriptions and upcoming bills on one page next to a chat about your own money. It is read only: it cannot move, manage or invest money. In the demo, the page shows 11 subscriptions, so the user asks \"Which subscriptions am I paying for, and which overlap?\". Claude reads 12 months of transactions through Plaid, then produces subscriptions.csv sorted by monthly cost with overlaps and an old free trial marked.",
+   "source_type": "video",
+   "tags": [
+    "Personal Finance",
+    "Plaid",
+    "subscriptions",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138002115444584954",
+   "source_id": "x-2138002115444584954",
+   "related_urls": [
+    "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude"
+   ],
+   "video_timestamp": "00:04",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138002116144951409",
+   "posted_at": "2026-12-29T20:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-29",
+   "topic": "Claude apps",
+   "subcategory": "Personal Finance",
+   "title": "Try bill and subscription questions, and check important figures with your bank",
+   "tip": "Try prompts like \"Which subscriptions am I paying for?\" and \"What bills land before payday?\". Check important figures with your bank, since balances can lag a day or two. It is not investment advice. Personal Finance is in beta, US only, on Pro, Max and Ultra, and rolling out gradually.",
+   "source_type": "video",
+   "tags": [
+    "Personal Finance",
+    "prompts",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138002116144951409",
+   "source_id": "x-2138002115444584954",
+   "related_urls": [
+    "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude"
+   ],
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138002115817816336",
+   "posted_at": "2026-12-29T20:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-29",
+   "topic": "Claude apps",
+   "subcategory": "Personal Finance",
+   "title": "Know how Personal Finance handles your bank login and finance chats, and use privacy mode",
+   "tip": "You sign in to your bank through Plaid, so Claude never sees the password. Once a chat has used your accounts, it is built to stay out of memory, chat search and your recap. Since December 18, privacy mode hides your balances on the page.",
+   "source_type": "video",
+   "tags": [
+    "Personal Finance",
+    "Plaid",
+    "privacy mode",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138002115817816336",
+   "source_id": "x-2138002115444584954",
+   "related_urls": [
+    "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude"
+   ],
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2137987012355314030",
+   "posted_at": "2026-12-29T19:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-29",
+   "topic": "Verification & security",
+   "subcategory": "Security programs",
+   "title": "Scan your branch with /claude-security and read the results folder",
+   "tip": "Run /claude-security scan my branch in Claude Code. Hunter agents look for problems, then a verifier tries to reject each finding; in the demo, F1 is confirmed and F2 rejected. Results land in one timestamped folder, CLAUDE-SECURITY-<timestamp>/, with CLAUDE-SECURITY-RESULTS.md to read, CLAUDE-SECURITY-RESULTS.jsonl, CLAUDE-SECURITY-RESULTS.sarif for code scanning, and patches/F1.patch with patches/F1.md explaining why and how to apply it. Apply it yourself with git apply CLAUDE-SECURITY-*/patches/F1.patch and run your tests.",
+   "source_type": "video",
+   "tags": [
+    "Claude Security",
+    "/claude-security",
+    "SARIF",
+    "git apply",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2137987012355314030",
+   "source_id": "x-2137987012355314030",
+   "related_urls": [
+    "https://code.claude.com/docs/en/claude-security"
+   ],
+   "video_timestamp": "00:04",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2137987013374607566",
+   "posted_at": "2026-12-29T19:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-29",
+   "topic": "Verification & security",
+   "subcategory": "Security programs",
+   "title": "Scan before opening a PR, ask for a fix by finding ID, and apply it in its own PR",
+   "tip": "Install claude-security from /plugin, run /claude-security scan my branch before opening a PR, ask \"fix finding F3\", then git apply the patch in its own PR. It is in beta on paid plans or the API. Scans use a lot of tokens and vary from run to run, so only scan code you own.",
+   "source_type": "video",
+   "tags": [
+    "Claude Security",
+    "/plugin",
+    "PR workflow",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2137987013374607566",
+   "source_id": "x-2137987012355314030",
+   "related_urls": [
+    "https://code.claude.com/docs/en/claude-security"
+   ],
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2137987013034881425",
+   "posted_at": "2026-12-29T19:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-29",
+   "topic": "Verification & security",
+   "subcategory": "Security programs",
+   "title": "Know that Claude Security findings and patches are double-checked and never auto-applied",
+   "tip": "Findings reach the report only after separate agents have checked them. Patches are drafted in a scratch copy and reviewed by an agent that didn't write them; if it can't vouch for one, you get a note saying why. Nothing is applied for you.",
+   "source_type": "video",
+   "tags": [
+    "Claude Security",
+    "verification",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2137987013034881425",
+   "source_id": "x-2137987012355314030",
+   "related_urls": [
+    "https://code.claude.com/docs/en/claude-security"
+   ],
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138034782021788063",
+   "posted_at": "2026-12-29T22:09:49Z",
+   "author": "dani_avila7",
+   "date": "2026-12-29",
+   "topic": "Subagents, skills & plugins",
+   "subcategory": "Plugins, MCP & marketplace",
+   "title": "Add a CI panel to Rex and hand a failed run to Claude Code with Enter",
+   "tip": "Install the plugin with npx claude-code-templates@latest --ade rex/deploys-ci. It opens a Deploys & CI board in a split pane listing your repo's GitHub Actions runs and deployments, with keys Enter (fix with agent), l (logs), e (re-run), o (open) and g (refresh). Select a failed run and press Enter to open a new Claude Code pane that starts with the failure's details, all without leaving the terminal. The first 10 open-source Rex plugins, written in Lua, are listed at aitmpl.com/ade.",
+   "source_type": "video",
+   "tags": [
+    "Rex",
+    "Claude Code Templates",
+    "GitHub Actions",
+    "Lua"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2138034782021788063",
+   "source_id": "x-2138034782021788063",
+   "related_urls": [
+    "https://aitmpl.com/ade",
+    "https://x.com/dani_avila7/status/2138120454124478673"
+   ],
+   "video_timestamp": "00:04",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138008527033835598",
+   "posted_at": "2026-12-29T20:25:29Z",
+   "author": "simonw",
+   "date": "2026-12-29",
+   "topic": "Claude Code",
+   "subcategory": "Video & media editing",
+   "title": "Have Claude Code edit a screen recording from the MP4 plus an SRT transcript",
+   "tip": "Export the unedited, audio-cleaned MP4, generate SRT subtitles (Simon Willison used MacWhisper), and give Claude Code both files to edit the video. Claude Opus 5.6 doesn't accept audio input, but it can generate waveform images to use as vision input and run code to analyze the audio. Models handle this with ffmpeg and contact sheets, a grid of frames in one image, to understand a video's layout.",
+   "source_type": "article",
+   "tags": [
+    "video editing",
+    "ffmpeg",
+    "SRT",
+    "contact sheets"
+   ],
+   "source_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "source_id": "x-2138008527033835598",
+   "credit": "Shared by @simonw",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138008527033835598-2",
+   "posted_at": "2026-12-29T20:25:29Z",
+   "author": "simonw",
+   "date": "2026-12-29",
+   "topic": "Claude Code",
+   "subcategory": "Video & media editing",
+   "title": "Let Claude Code proofread auto-generated subtitles before you upload them",
+   "tip": "After generating SRT subtitles, have Claude Code read them, confirm everything makes sense, and fix things like product-name spellings (Datasette in Simon Willison's case), then upload the edited SRT as the video's custom subtitles.",
+   "source_type": "article",
+   "tags": [
+    "subtitles",
+    "SRT",
+    "proofreading"
+   ],
+   "source_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "source_id": "x-2138008527033835598",
+   "credit": "Shared by @simonw",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138008527033835598-3",
+   "posted_at": "2026-12-29T20:25:29Z",
+   "author": "simonw",
+   "date": "2026-12-29",
+   "topic": "Claude Code",
+   "subcategory": "Video & media editing",
+   "title": "Turn a video into an illustrated transcript page, then save the workflow as a skill",
+   "tip": "Prompt Claude to get the video's best English subtitles (with yt-dlp, or local MP4 and SRT files), fetch the video, and assemble an HTML page that intersperses the lightly edited transcript with frames it picks (\"use your judgement for how many frames, I'm thinking less than 20 (maybe even less than 12)\"). Have Claude run a preview server so you can review each page. Do every video in the same chat session so changes you ask for carry into later pages, then have Claude Code extract the pattern into a skill (his is video-transcript-page). The words on the page stay close to what you actually said.",
+   "source_type": "article",
+   "tags": [
+    "transcripts",
+    "yt-dlp",
+    "skills",
+    "preview server"
+   ],
+   "source_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "source_id": "x-2138008527033835598",
+   "credit": "Shared by @simonw",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138008527033835598-4",
+   "posted_at": "2026-12-29T20:25:29Z",
+   "author": "simonw",
+   "date": "2026-12-29",
+   "topic": "Claude Code",
+   "subcategory": "Video & media editing",
+   "title": "Ask Claude Code to dig through an app's cache to recover lost files",
+   "tip": "When Descript lost a screen recording, Simon Willison dropped a screenshot into Claude Code with: \"Descript just appeared to lose my screen recording - that black should be what I saw on screen. I need you to dig around in the Descript cache and see if you can recover the lost data\". Claude found and recovered the original video files, and he then had it build the final edit from those raw files.",
+   "source_type": "article",
+   "tags": [
+    "recovery",
+    "Descript",
+    "screenshots"
+   ],
+   "source_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "source_id": "x-2138008527033835598",
+   "credit": "Shared by @simonw",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
   }
  ],
  "sources": [
@@ -17828,6 +18170,69 @@
    "date": "2026-12-28",
    "added_at": "2026-12-29T04:59:51-07:00",
    "edition": "2026-12-29"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 29: Claude Platform — auto permission policy",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 23,
+   "id": "x-2138017212287885471",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2138017212287885471",
+   "date": "2026-12-29",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 29: Claude — Personal Finance in Claude",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "id": "x-2138002115444584954",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2138002115444584954",
+   "date": "2026-12-29",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 29: Claude Code — Claude Security plugin",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "id": "x-2137987012355314030",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2137987012355314030",
+   "date": "2026-12-29",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "title": "Rex plugins in Claude Code Templates",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 25,
+   "id": "x-2138034782021788063",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2138034782021788063",
+   "date": "2026-12-29",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
+  },
+  {
+   "type": "article",
+   "title": "Datasette Advent calendar video retrospective",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "author": "simonw",
+   "summary": "Simon Willison on recording and editing 25 short videos, including using Claude Code to edit video, proofread subtitles, build transcript pages, and recover lost files.",
+   "id": "x-2138008527033835598",
+   "date": "2026-12-29",
+   "added_at": "2026-12-30T04:58:15-07:00",
+   "edition": "2026-12-30"
   }
  ],
  "schema_version": 2

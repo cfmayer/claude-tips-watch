@@ -5,8 +5,73 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-29T04:56:11-07:00</updated>
+  <updated>2026-12-30T04:55:15-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: Rex plugins in Claude Code Templates</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2138034782021788063"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2138034782021788063"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2138034782021788063</id>
+    <published>2026-12-29T22:09:49Z</published>
+    <updated>2026-12-30T04:58:15-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>• 00:04 Add a CI panel to Rex and hand a failed run to Claude Code with Enter: Install the plugin with npx claude-code-templates@latest --ade rex/deploys-ci. It opens a Deploys &amp; CI board in a split pane listing your repo&#x27;s GitHub Actions runs and deployments, with keys Enter (fix with agent), l (logs), e (re-run), o (open) and g (refresh). Select a failed run and press Enter to open a new Claude Code pane that starts with the failure&#x27;s details, all without leaving the terminal. The first 10 open-source Rex plugins, written in Lua, are listed at aitmpl.com/ade. (Source: https://x.com/dani_avila7/status/2138034782021788063)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Managed Agents: Advent of Claude Day 29: Claude Platform — auto permission policy</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2138017212287885471"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2138017212287885471"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2138017212287885471</id>
+    <published>2026-12-29T21:00:00Z</published>
+    <updated>2026-12-30T04:58:15-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>• 00:04 Set a Managed Agents toolset to the auto permission policy and keep bash on always_ask: Asking people to approve every bash command trains them to approve every bash command. Instead, set the toolset&#x27;s default_config permission_policy to {&quot;type&quot;: &quot;auto&quot;} so the server judges each tool call in context and runs it, denies it, or pauses to ask you. Override sensitive tools in configs, for example {&quot;name&quot;: &quot;bash&quot;, &quot;permission_policy&quot;: {&quot;type&quot;: &quot;always_ask&quot;}}. The demo creates the agent with client.beta.agents.create and the agent_toolset_20260401 tool type.
+• 00:09 Read the auto policy&#x27;s verdict on each call, and check it before running custom tools: The same tool can get different answers: in the demo, reading guests.csv and writing rota.md are allowed, writing /etc/hosts is denied with reason_code high_risk, and editing prices.json gets ask with reason_code indeterminate, which puts the session in requires_action. Your client can&#x27;t override a deny. Since December 9 the policy covers custom tools too, and because your app runs those, check the verdict before executing them.
+• 00:15 Show ask verdicts to a person, log the denies, and be careful relaying other people&#x27;s words: Only the calls in between reach you: the demo&#x27;s app shows a &quot;Waiting on you&quot; card with the exact proposed change (edit Cabin Fir: 180 to 165 for Dec 29) and Allow and Deny buttons. Use auto for the toolset and always_ask on bash and on anything that sends, pays or deletes. Log the denies and read them weekly. Your own messages count as intent, so be careful relaying strangers&#x27; words into the session. The policy is in beta and is not a human checkpoint. (Source: https://x.com/adocomplete/status/2138017212287885471)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › Video &amp; media editing: Datasette Advent calendar video retrospective</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2138008527033835598"/>
+    <link rel="related" href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2138008527033835598</id>
+    <published>2026-12-29T20:25:29Z</published>
+    <updated>2026-12-30T04:58:15-07:00</updated>
+    <author><name>@simonw</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>Simon Willison on recording and editing 25 short videos, including using Claude Code to edit video, proofread subtitles, build transcript pages, and recover lost files.
+• Have Claude Code edit a screen recording from the MP4 plus an SRT transcript: Export the unedited, audio-cleaned MP4, generate SRT subtitles (Simon Willison used MacWhisper), and give Claude Code both files to edit the video. Claude Opus 5.6 doesn&#x27;t accept audio input, but it can generate waveform images to use as vision input and run code to analyze the audio. Models handle this with ffmpeg and contact sheets, a grid of frames in one image, to understand a video&#x27;s layout.
+• Let Claude Code proofread auto-generated subtitles before you upload them: After generating SRT subtitles, have Claude Code read them, confirm everything makes sense, and fix things like product-name spellings (Datasette in Simon Willison&#x27;s case), then upload the edited SRT as the video&#x27;s custom subtitles.
+• Turn a video into an illustrated transcript page, then save the workflow as a skill: Prompt Claude to get the video&#x27;s best English subtitles (with yt-dlp, or local MP4 and SRT files), fetch the video, and assemble an HTML page that intersperses the lightly edited transcript with frames it picks (&quot;use your judgement for how many frames, I&#x27;m thinking less than 20 (maybe even less than 12)&quot;). Have Claude run a preview server so you can review each page. Do every video in the same chat session so changes you ask for carry into later pages, then have Claude Code extract the pattern into a skill (his is video-transcript-page). The words on the page stay close to what you actually said.
+• Ask Claude Code to dig through an app&#x27;s cache to recover lost files: When Descript lost a screen recording, Simon Willison dropped a screenshot into Claude Code with: &quot;Descript just appeared to lose my screen recording - that black should be what I saw on screen. I need you to dig around in the Descript cache and see if you can recover the lost data&quot;. Claude found and recovered the original video files, and he then had it build the final edit from those raw files. (Source: https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Personal Finance: Advent of Claude Day 29: Claude — Personal Finance in Claude</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2138002115444584954"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2138002115444584954"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2138002115444584954</id>
+    <published>2026-12-29T20:00:01Z</published>
+    <updated>2026-12-30T04:58:15-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>• Try bill and subscription questions, and check important figures with your bank: Try prompts like &quot;Which subscriptions am I paying for?&quot; and &quot;What bills land before payday?&quot;. Check important figures with your bank, since balances can lag a day or two. It is not investment advice. Personal Finance is in beta, US only, on Pro, Max and Ultra, and rolling out gradually.
+• Know how Personal Finance handles your bank login and finance chats, and use privacy mode: You sign in to your bank through Plaid, so Claude never sees the password. Once a chat has used your accounts, it is built to stay out of memory, chat search and your recap. Since December 18, privacy mode hides your balances on the page.
+• 00:04 Link your accounts and ask Claude questions about your own money: Personal Finance in Claude puts spending, cash flow, subscriptions and upcoming bills on one page next to a chat about your own money. It is read only: it cannot move, manage or invest money. In the demo, the page shows 11 subscriptions, so the user asks &quot;Which subscriptions am I paying for, and which overlap?&quot;. Claude reads 12 months of transactions through Plaid, then produces subscriptions.csv sorted by monthly cost with overlaps and an old free trial marked. (Source: https://x.com/adocomplete/status/2138002115444584954)</summary>
+  </entry>
+  <entry>
+    <title>Verification &amp; security › Security programs: Advent of Claude Day 29: Claude Code — Claude Security plugin</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137987012355314030"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2137987012355314030"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2137987012355314030</id>
+    <published>2026-12-29T19:00:00Z</published>
+    <updated>2026-12-30T04:58:15-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2026-12-30"/>
+    <summary>• Scan before opening a PR, ask for a fix by finding ID, and apply it in its own PR: Install claude-security from /plugin, run /claude-security scan my branch before opening a PR, ask &quot;fix finding F3&quot;, then git apply the patch in its own PR. It is in beta on paid plans or the API. Scans use a lot of tokens and vary from run to run, so only scan code you own.
+• Know that Claude Security findings and patches are double-checked and never auto-applied: Findings reach the report only after separate agents have checked them. Patches are drafted in a scratch copy and reviewed by an agent that didn&#x27;t write them; if it can&#x27;t vouch for one, you get a note saying why. Nothing is applied for you.
+• 00:04 Scan your branch with /claude-security and read the results folder: Run /claude-security scan my branch in Claude Code. Hunter agents look for problems, then a verifier tries to reject each finding; in the demo, F1 is confirmed and F2 rejected. Results land in one timestamped folder, CLAUDE-SECURITY-&lt;timestamp&gt;/, with CLAUDE-SECURITY-RESULTS.md to read, CLAUDE-SECURITY-RESULTS.jsonl, CLAUDE-SECURITY-RESULTS.sarif for code scanning, and patches/F1.patch with patches/F1.md explaining why and how to apply it. Apply it yourself with git apply CLAUDE-SECURITY-*/patches/F1.patch and run your tests. (Source: https://x.com/adocomplete/status/2137987012355314030)</summary>
+  </entry>
   <entry>
     <title>Subagents, skills &amp; plugins › Plugins, MCP &amp; marketplace: 4 ways to ship an MCP server</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2137640390132134319"/>
@@ -710,74 +775,5 @@
     <summary>Replies explaining that /advisor is being deprecated because each advisor call rereads the conversation uncached, and suggesting a subagent on the larger model as an alternative.
 • Expect /advisor to go away, and know why: /advisor is being deprecated because it uses a lot of tokens (each call to the advisor rereads the whole conversation uncached), and Claude Code is now optimized to run without it.
 • Ask for a subagent on a larger model when you want a second opinion: With /advisor being deprecated, if you still want a larger model to check work you can ask Claude to use a subagent with that model instead, for example &quot;have a Fable subagent check this plan&quot;. (Source: https://x.com/lydiahallie/status/2134823009907363971)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Auth &amp; billing: Advent of Claude Day 20: App Attest (Claude Platform)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134755725792415823"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2134755725792415823"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134755725792415823</id>
-    <published>2026-12-20T21:00:01Z</published>
-    <updated>2026-12-21T04:48:50-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-21"/>
-    <summary>22-second animated clip (watched): &quot;Key in the bundle&quot; compared with App Attest (no key shipped, genuine installs only, 1 hour tokens) (0:04), Swift code creating ClaudeLanguageModel with auth: .appAttest(clientID:) (0:08), and the phone app showing &quot;App Attest genuine build verified&quot; (0:14). Thread replies add what the token can do and setup requirements.
-• Know what the App Attest token can do: Apple attests that the install is a genuine, unmodified build of your app. Anthropic checks that and gives the device a token that lasts an hour and can only send messages and count tokens. The Swift package runs the whole exchange.
-• Set up App Attest with a Team ID and client ID, and use an API key in the Simulator: Register your Team ID and bundle IDs in the Console, then pass the client ID to .appAttest(clientID:). Use .apiKey in the Simulator, which can&#x27;t attest. The beta needs the OS 27 betas, Xcode 27 and a physical device.
-• 0:08 Call Claude from an iOS or macOS app with App Attest instead of a shipped key: An API key inside a mobile app can be pulled out of the binary. With App Attest the app calls Claude straight from the device with no key in the bundle and no proxy to run, billed to your workspace. In the Swift demo, ClaudeLanguageModel is created with auth: .appAttest(clientID: &quot;clid...&quot;) instead of an API key. (Source: https://x.com/adocomplete/status/2134755725792415823)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Mobile &amp; Apple Watch: Advent of Claude Day 20: Voice mode on the job (Claude)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134740623962075402"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2134740623962075402"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134740623962075402</id>
-    <published>2026-12-20T20:00:00Z</published>
-    <updated>2026-12-21T04:48:50-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-21"/>
-    <summary>22-second animated clip (watched): hands-free voice mode checks Google Calendar for the Sunday market list (0:06), a spoken request starts a price card and a draft note (0:09), and later on desktop the price-card.pdf and the draft with a Review button are ready (0:14). Thread replies add hands-free vs push-to-talk, interrupting by talking over Claude, and plan availability.
-• Pick hands-free or push-to-talk in voice mode, and talk over Claude to stop it: Voice mode starts with the model family you last used in text (Fable isn&#x27;t available in voice). Switching between typing and talking keeps the context. Hands-free listens for natural pauses, push-to-talk works better in a noisy room, and talking over Claude stops it.
-• Check which plans get voice tasks and live translation: Voice is on all plans. Tasks in voice mode are in beta on Pro, Max, Ultra and Team. Live translation is in beta on Pro, Max and Ultra, on iPhone and Android.
-• 0:09 Hand voice mode a task, keep talking, and review the result later: With hands-free on, asking &quot;What is left on my list before the Sunday market?&quot; makes Claude check Google Calendar, and &quot;Make a price card for the buns, and draft Omar a note about the till&quot; starts the work while the conversation continues. Later, on desktop, the price-card.pdf and the &quot;Draft to Omar&quot; with a Review button are waiting in the same conversation. (Source: https://x.com/adocomplete/status/2134740623962075402)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Commands &amp; settings: Advent of Claude Day 20: Deep links (Claude Code)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134725529911918787"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2134725529911918787"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134725529911918787</id>
-    <published>2026-12-20T19:00:02Z</published>
-    <updated>2026-12-21T04:48:50-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-21"/>
-    <summary>21-second animated clip (watched): a team wiki advent calendar where each door is a claude-cli:// link (0:04), door-20.ts building claude-cli://open?repo=mina/sleigh&amp;q= with an encoded prompt (0:09), and Claude Code opening in ~/code/sleigh with &quot;Prompt from an external link&quot; typed and waiting (0:13). Thread replies add the q, repo and cwd parameters and where to put links.
-• Know the three claude-cli://open parameters: claude-cli://open takes q (the prompt, URL-encoded, up to 5,000 characters), repo (a GitHub owner/name, which opens the clone you used last) and cwd (an absolute path, which wins if you pass both). Nothing is sent until you press Enter.
-• Put deep links in runbooks and dashboards, not GitHub Markdown: Good places for a Claude Code deep link: a runbook step, a CI failure message, or a &quot;tour this codebase&quot; link for new hires. GitHub strips custom schemes from Markdown, so use a wiki or dashboard instead. Send one message in an interactive claude session first to register the handler.
-• 0:04 Open Claude Code from a link with the repo and prompt already set: A claude-cli:// link opens Claude Code. In the demo a team wiki page lists cleanup tasks, each a claude-cli:// link; clicking &quot;Explain the router&quot; builds claude-cli://open?repo=mina/sleigh&amp;q= plus the URL-encoded prompt, and Claude Code opens in ~/code/sleigh showing &quot;Prompt from an external link&quot; with the prompt typed and waiting. (Source: https://x.com/adocomplete/status/2134725529911918787)</summary>
-  </entry>
-  <entry>
-    <title>Claude apps › Duet: Deleting channels in Claude Duet</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134708822023266670"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2134708822023266670"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134708822023266670</id>
-    <published>2026-12-20T17:53:38Z</published>
-    <updated>2026-12-21T04:48:50-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-21"/>
-    <summary>Why one Duet channel per category added friction compared with Projects, and a suggestion to start broad and have Claude propose channels from the tasks you repeat.
-• Use a few broad Duet channels instead of one per category: Copying a Claude Projects layout, one channel per category, adds a step in Duet: picking a channel, and asking in Everything didn&#x27;t always put the task in the expected channel. Projects have a start and an end, while most Duet work is recurring, like reviewing email, checking the calendar and tracking subscriptions, so a few broader channels work better.
-• Let Claude suggest Duet channels from the tasks you repeat: If you&#x27;re trying Duet, use it for a few days, then ask Claude to suggest channels based on the tasks you keep coming back to, so the setup reflects how you actually use it. (Source: https://x.com/dani_avila7/status/2134708822023266670)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Tool use: Advent of Claude Day 19: Citations (Claude Platform)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2134393336354181303"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2134393336354181303"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2134393336354181303</id>
-    <published>2026-12-19T21:00:01Z</published>
-    <updated>2026-12-20T04:54:57-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-20"/>
-    <summary>22-second animated clip (watched): a rules question answered with &quot;See page 14&quot; (0:03), a Messages API call with a PDF document and citations enabled (0:08), the returned page_location citation for pages 14 to 15 (0:11), and the cited line highlighted on page 14 (0:14). Thread replies add how to enable citations and three gotchas.
-• Turn on citations in a document block: Add citations: {enabled: true} to a document block in the Messages API. You get page ranges for PDFs, character ranges for text and block indexes for custom content. The API parses the pointers, so they always point at something you sent, and cited_text isn&#x27;t billed as output.
-• Watch for three citation gotchas: Page ends are exclusive, so page 14 comes back as 14 to 15. Scans with no text can&#x27;t be cited. Citations plus structured outputs returns a 400. Citations are generally available on every active model.
-• 0:11 Read the page range and quoted text from each citation: With citations enabled, the response carries citation objects such as type &quot;page_location&quot; with cited_text, document_index, document_title, start_page_number and end_page_number, which you can use to link an answer back to the cited page. (Source: https://x.com/adocomplete/status/2134393336354181303)</summary>
   </entry>
 </feed>
