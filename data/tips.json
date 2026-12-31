@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-30T04:55:15-07:00",
+ "last_run": "2026-12-31T04:46:54-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -365,6 +365,14 @@
    "edition": "2026-12-30",
    "window": "2026-12-29/2026-12-30",
    "tips_added": 14,
+   "sources_added": 5,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31",
+   "window": "2026-12-30T04:55:15-07:00/2026-12-31T04:46:54-07:00",
+   "tips_added": 11,
    "sources_added": 5,
    "source_summaries_updated": 0
   }
@@ -14688,6 +14696,278 @@
    "credit": "Shared by @simonw",
    "added_at": "2026-12-30T04:58:15-07:00",
    "edition": "2026-12-30"
+  },
+  {
+   "id": "x-2138379599394537849",
+   "posted_at": "2026-12-30T21:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-30",
+   "topic": "Claude API & platform",
+   "subcategory": "Caching & cost",
+   "title": "Pre-warm the prompt cache with a max_tokens: 0 request",
+   "tip": "Send a request with max_tokens set to 0: the API reads your prompt, writes the cache and returns an empty reply, so the first real user gets a cache hit instead of a slow start. In the demo the response has content [], stop_reason \"max_tokens\", cache_creation_input_tokens 5120 and output_tokens 0. The demo request sends a throwaway \"warmup\" user message with cache_control {\"type\": \"ephemeral\"} on the system block.",
+   "source_type": "video",
+   "tags": [
+    "prompt caching",
+    "max_tokens",
+    "pre-warming",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138379599394537849",
+   "source_id": "x-2138379599394537849",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+   ],
+   "video_timestamp": "00:04",
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138379599772111101",
+   "posted_at": "2026-12-30T21:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-30",
+   "topic": "Claude API & platform",
+   "subcategory": "Caching & cost",
+   "title": "Put the warmup's cache breakpoint on the shared system or tools block yourself",
+   "tip": "Put cache_control on the last shared block (system or tools) and send a throwaway \"warmup\" message; you pay for the cache write and zero output tokens. Set the breakpoint yourself, because automatic caching would mark the throwaway message, and real prompts differ, so every user would miss. On the system block, every user hits.",
+   "source_type": "video",
+   "tags": [
+    "prompt caching",
+    "cache_control",
+    "breakpoints",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138379599772111101",
+   "source_id": "x-2138379599394537849",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+   ],
+   "video_timestamp": "00:14",
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138379600040517991",
+   "posted_at": "2026-12-30T21:00:00Z",
+   "author": "adocomplete",
+   "date": "2026-12-30",
+   "topic": "Claude API & platform",
+   "subcategory": "Caching & cost",
+   "title": "When to pre-warm, and the limits to know",
+   "tip": "Pre-warm at app start and after every deploy, and when someone opens the chat panel; it replaces the old max_tokens: 1 trick. Match your real traffic's thinking and effort settings. Cache entries last 5 minutes by default. Pre-warming doesn't work with streaming, batches, structured outputs or fixed thinking budgets.",
+   "source_type": "video",
+   "tags": [
+    "prompt caching",
+    "deploys",
+    "limits",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138379600040517991",
+   "source_id": "x-2138379599394537849",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+   ],
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138364510620815545",
+   "posted_at": "2026-12-30T20:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-30",
+   "topic": "Claude apps",
+   "subcategory": "Connectors",
+   "title": "Connect more than one Google account to Claude",
+   "tip": "Claude can connect to several Google accounts, for example a personal Gmail, Calendar or Drive next to your work one. Open Gmail, Google Calendar or Google Drive in Customize (claude.ai/customize/connectors in the demo) and choose \"Add another account\"; repeat for each account. Beta on Free, Pro and Max.",
+   "source_type": "video",
+   "tags": [
+    "Google",
+    "Gmail",
+    "Calendar",
+    "Drive",
+    "connectors",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138364510620815545",
+   "source_id": "x-2138364510226596167",
+   "related_urls": [
+    "https://claude.com/changelog/connect-multiple-google-accounts"
+   ],
+   "video_timestamp": "00:03",
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138364510226596167",
+   "posted_at": "2026-12-30T20:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-30",
+   "topic": "Claude apps",
+   "subcategory": "Connectors",
+   "title": "Search every connected inbox or calendar in one prompt",
+   "tip": "Ask across accounts in one chat, e.g. \"Find the oven repair invoice. Check both inboxes and say which one had it.\" or \"Find 90 minutes on Thursday that's free on both calendars.\" In the demo Claude runs a Gmail search on each account and reports which inbox had the invoice, then finds the gap that's free on both calendars.",
+   "source_type": "video",
+   "tags": [
+    "Gmail",
+    "Calendar",
+    "multiple accounts",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138364510226596167",
+   "source_id": "x-2138364510226596167",
+   "related_urls": [
+    "https://claude.com/changelog/connect-multiple-google-accounts"
+   ],
+   "video_timestamp": "00:08",
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138364510910152967",
+   "posted_at": "2026-12-30T20:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-30",
+   "topic": "Claude apps",
+   "subcategory": "Connectors",
+   "title": "Name the account Claude should send from",
+   "tip": "Searching can span every account, but sending happens from one, so name it: \"Reply from my bakery address, and show me the draft first.\" Outside Auto mode, Claude asks before it sends by default.",
+   "source_type": "video",
+   "tags": [
+    "Gmail",
+    "sending",
+    "drafts",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138364510910152967",
+   "source_id": "x-2138364510226596167",
+   "related_urls": [
+    "https://claude.com/changelog/connect-multiple-google-accounts"
+   ],
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138349407305187719",
+   "posted_at": "2026-12-30T19:00:01Z",
+   "author": "adocomplete",
+   "date": "2026-12-30",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Projects",
+   "title": "Use a Claude Code project as one conversation that coordinates many tasks",
+   "tip": "Keep one conversation open and throw work at it: bugs, stack traces, half an idea. Claude coordinates, starts a cloud session per task, remembers your rules and tells you which pull requests are waiting. You can cap concurrency in the prompt; the demo asks: \"Three things: the kite string bug, prices in NOK, and the README is from 2019. Two threads at a time.\" and Claude runs two threads and queues the third.",
+   "source_type": "video",
+   "tags": [
+    "Claude Code projects",
+    "cloud sessions",
+    "parallel",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138349407305187719",
+   "source_id": "x-2138349407305187719",
+   "related_urls": [
+    "https://code.claude.com/docs/en/claude-projects"
+   ],
+   "video_timestamp": "00:04",
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138349407997247553",
+   "posted_at": "2026-12-30T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-30",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Projects",
+   "title": "Work from the project's Overview pane and answer once for every thread",
+   "tip": "Each thread is usually a cloud session with its own branch, starting with the project's repos, files, instructions and memory. The Overview pane groups threads as Ready for review, Waiting on you, Working and Landing; in the demo (claude.ai/code) you answer a waiting thread from the pane, and replying \"Yes, whole kroner. Remember that.\" saves the rule to project memory so later threads already know it.",
+   "source_type": "video",
+   "tags": [
+    "Overview pane",
+    "project memory",
+    "branches",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138349407997247553",
+   "source_id": "x-2138349407305187719",
+   "related_urls": [
+    "https://code.claude.com/docs/en/claude-projects"
+   ],
+   "video_timestamp": "00:09",
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138349408282399024",
+   "posted_at": "2026-12-30T19:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-30",
+   "topic": "Projects & cloud sessions",
+   "subcategory": "Projects",
+   "title": "Good jobs for a Claude Code project, and who can use it",
+   "tip": "Ideas: paste a week of small bugs and ask for a plan first; roll out a new lint config with one thread per repo; say \"Run at most two at a time\". Public beta on Pro, Max, Ultra, Team and Enterprise (an Owner turns it on for Team and Enterprise). It uses your plan faster than a single session.",
+   "source_type": "video",
+   "tags": [
+    "Claude Code projects",
+    "plans",
+    "usage",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138349408282399024",
+   "source_id": "x-2138349407305187719",
+   "related_urls": [
+    "https://code.claude.com/docs/en/claude-projects"
+   ],
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138327147865678186",
+   "posted_at": "2026-12-30T17:31:34Z",
+   "author": "dani_avila7",
+   "date": "2026-12-30",
+   "topic": "Claude API & platform",
+   "subcategory": "Caching & cost",
+   "title": "Run /claude-api cost-optimize in Claude Code to cut your Claude API bill",
+   "tip": "The /claude-api cost-optimize command finds where your tokens go, ranks changes by how much they save, and starts with the ones that don't touch quality, like prompt caching and batch. Dani's screenshot shows it in Claude Code v2.1.358.",
+   "source_type": "post",
+   "tags": [
+    "/claude-api",
+    "cost-optimize",
+    "prompt caching",
+    "batch"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2138327147865678186",
+   "related_urls": [
+    "https://code.claude.com/docs/en/skills#work-on-claude-api-projects"
+   ],
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31",
+   "source_id": "x-2138327147865678186"
+  },
+  {
+   "id": "x-2138471742473445866",
+   "posted_at": "2026-12-31T03:06:08Z",
+   "author": "dani_avila7",
+   "date": "2026-12-30",
+   "topic": "Verification & security",
+   "subcategory": "Security programs",
+   "title": "Check whether your site, API or MCP server is post-quantum ready with a Claude Code skill",
+   "tip": "Install the skill with npx claude-code-templates@latest --skill security/post-quantum-cryptography-check, then ask Claude Code \"Is my site post-quantum ready?\" It checks hybrid post-quantum key exchange (X25519MLKEM768) through a real TLS handshake, your certificate's key algorithm and its NIST deadline, weak Diffie-Hellman configurations and DNSSEC algorithms, and TLS 1.3, HSTS, CSP, CAA, SPF and DMARC. You get a protection level from 0 to 4 with the changes needed to reach the next level, and everything is read-only. Dani updated it for the new NSA/CISA/NIST post-quantum guidance.",
+   "source_type": "post",
+   "tags": [
+    "post-quantum",
+    "TLS",
+    "skills",
+    "claude-code-templates"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2138471742473445866",
+   "related_urls": [
+    "https://www.aitmpl.com/component/skills/security/post-quantum-cryptography-check"
+   ],
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31",
+   "source_id": "x-2138471742473445866"
   }
  ],
  "sources": [
@@ -18233,6 +18513,65 @@
    "date": "2026-12-29",
    "added_at": "2026-12-30T04:58:15-07:00",
    "edition": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 30: Claude Platform — Cache pre-warming",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "id": "x-2138379599394537849",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2138379599394537849",
+   "date": "2026-12-30",
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 30: Claude — Multiple Google accounts",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "id": "x-2138364510226596167",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2138364510226596167",
+   "date": "2026-12-30",
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 30: Claude Code — Claude Code projects",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 22,
+   "id": "x-2138349407305187719",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2138349407305187719",
+   "date": "2026-12-30",
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138327147865678186",
+   "type": "post",
+   "title": null,
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2138327147865678186",
+   "date": "2026-12-30",
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
+  },
+  {
+   "id": "x-2138471742473445866",
+   "type": "post",
+   "title": null,
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2138471742473445866",
+   "date": "2026-12-30",
+   "added_at": "2026-12-31T04:49:09-07:00",
+   "edition": "2026-12-31"
   }
  ],
  "schema_version": 2
