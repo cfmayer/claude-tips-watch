@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2026-12-31T04:46:54-07:00",
+ "last_run": "2027-01-01T04:53:29-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -374,6 +374,14 @@
    "window": "2026-12-30T04:55:15-07:00/2026-12-31T04:46:54-07:00",
    "tips_added": 11,
    "sources_added": 5,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01",
+   "window": "2026-12-31/2027-01-01",
+   "tips_added": 9,
+   "sources_added": 4,
    "source_summaries_updated": 0
   }
  ],
@@ -14968,6 +14976,222 @@
    "added_at": "2026-12-31T04:49:09-07:00",
    "edition": "2026-12-31",
    "source_id": "x-2138471742473445866"
+  },
+  {
+   "id": "x-2138757096501891271",
+   "posted_at": "2026-12-31T22:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-31",
+   "topic": "Claude Code",
+   "subcategory": "Video & media editing",
+   "title": "Build a whole media project from one /goal, then steer it with notes",
+   "tip": "The Advent of Claude series started with one /goal typed on November 30 asking Claude Code to build a studio for 93 posts, each with a video. 46 minutes later it was queuing 279 renders: 93 videos in three formats. Claude drew 15 styles to choose from, and the author picked three. After that, steering was short notes in the same session, such as \"most of the videos cut off after a few seconds\" (Claude fixed the player and replayed all 93) and \"the animation for what changed doesn't make sense, can we redo it\".",
+   "source_type": "video",
+   "tags": [
+    "/goal",
+    "renders",
+    "long-running",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138757096501891271",
+   "source_id": "x-2138757096501891271",
+   "related_urls": [
+    "https://code.claude.com/docs/en/goal"
+   ],
+   "video_timestamp": "00:04",
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138757097160339875",
+   "posted_at": "2026-12-31T22:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-31",
+   "topic": "Claude Code",
+   "subcategory": "Video & media editing",
+   "title": "Let Claude Code make the drafts and keep the taste calls for yourself",
+   "tip": "Claude Code wrote the studio, the scenes, the pictures, the music and the first drafts of the posts. The human part was taste: picking three styles out of 15, swapping topics, sending notes, and asking for the facts to be rechecked before posting.",
+   "source_type": "video",
+   "tags": [
+    "/goal",
+    "review",
+    "fact-checking",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138757097160339875",
+   "source_id": "x-2138757096501891271",
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138757097449771449",
+   "posted_at": "2026-12-31T22:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-31",
+   "topic": "Claude Code",
+   "subcategory": "Commands & settings",
+   "title": "Give /goal a finish line Claude can check",
+   "tip": "Start small, for example: /goal Build a 7 day countdown for my launch: one post and one short Remotion video per day. Done when all 7 render without errors and every claim lists a source. After each turn a separate model checks the finish line, so ask for something Claude can show.",
+   "source_type": "video",
+   "tags": [
+    "/goal",
+    "done criteria",
+    "Remotion",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138757097449771449",
+   "source_id": "x-2138757096501891271",
+   "related_urls": [
+    "https://code.claude.com/docs/en/goal"
+   ],
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138741994578989422",
+   "posted_at": "2026-12-31T21:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-31",
+   "topic": "Claude API & platform",
+   "subcategory": "Infrastructure as code",
+   "title": "Create agents, a skill, memory, a vault and a schedule from a folder with ant apply",
+   "tip": "Describe the whole setup as files in one folder. The demo folder has seven: agents/host.md and agents/lead.md (two agents), skills/house-style/ (a skill), memory_stores/guests.yaml (memory), environments/cloud.yaml (where the agents work), vaults/lodge.yaml (a vault, so no keys sit in the files) and deployments/morning.md (the schedule). Run ant apply . and it shows the plan (\"Resources + 7 to create\") and asks \"Apply these changes? (y)es / (n)o / (d)etails\"; nothing is created in the workspace until you answer yes, and then it writes the state to a lockfile.",
+   "source_type": "video",
+   "tags": [
+    "ant apply",
+    "ant CLI",
+    "Managed Agents",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138741994578989422",
+   "source_id": "x-2138741994578989422",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/apply"
+   ],
+   "video_timestamp": "00:04",
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138741995317117244",
+   "posted_at": "2026-12-31T21:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-31",
+   "topic": "Claude API & platform",
+   "subcategory": "Infrastructure as code",
+   "title": "Write agent files as Markdown and commit claude-lock.json",
+   "tip": "An agent file is Markdown: settings in the frontmatter, the prompt in the body. Files refer to each other by path, and ant apply creates them in order, turning the paths into real IDs (in the demo the host agent gets the house-style skill and the lead agent can call the host). A deployment file can carry a cron schedule; the demo's is 0 8 1 1 * (8am on January 1). Commit claude-lock.json after applying so the next run updates your agents instead of making a second set.",
+   "source_type": "video",
+   "tags": [
+    "ant apply",
+    "lockfile",
+    "cron",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138741995317117244",
+   "source_id": "x-2138741994578989422",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/apply"
+   ],
+   "video_timestamp": "00:14",
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138741995619188752",
+   "posted_at": "2026-12-31T21:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-31",
+   "topic": "Claude API & platform",
+   "subcategory": "Infrastructure as code",
+   "title": "Review agent prompt changes in pull requests with ant apply --dry-run",
+   "tip": "Send prompt changes through a pull request and use ant apply --dry-run . as the preview; main runs ant apply --yes . If you built the setup in the Console, Export as code includes a lockfile. The demo folder needs ant CLI 1.40.0 or later, and Managed Agents is in beta.",
+   "source_type": "video",
+   "tags": [
+    "ant apply",
+    "dry run",
+    "pull requests",
+    "Console",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138741995619188752",
+   "source_id": "x-2138741994578989422",
+   "related_urls": [
+    "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/apply"
+   ],
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138726896280191485",
+   "posted_at": "2026-12-31T20:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-31",
+   "topic": "Claude apps",
+   "subcategory": "Chat & permissions",
+   "title": "Describe the result in one chat and let Claude pick the tools",
+   "tip": "Chat and Cowork are now one conversation: describe the result you want and Claude picks the tools (Gmail, Calendar, Drive, the web, code). Cloud work carries on with the laptop shut; local files and computer use need Claude Desktop open. It is rolling out in stages on Pro, Max and Ultra, and Team and Enterprise need \"Chat and Cowork unified\" turned on.",
+   "source_type": "video",
+   "tags": [
+    "Cowork",
+    "tools",
+    "cloud",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138726896280191485",
+   "source_id": "x-2138726895890190739",
+   "related_urls": [
+    "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude"
+   ],
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138726896590639182",
+   "posted_at": "2026-12-31T20:00:02Z",
+   "author": "adocomplete",
+   "date": "2026-12-31",
+   "topic": "Claude apps",
+   "subcategory": "Chat & permissions",
+   "title": "Hand Claude your year in one message, with clear deliverables and limits",
+   "tip": "A message to send: \"Here's my 2026: calendar, inbox, and the attached notes. Plan my 2027. I want a two-page plan, a deck for Monday and a check-in every Friday at 3. If two big things compete, ask me. Don't send anything to anyone.\" In the demo Claude keeps working with the laptop closed and sends a \"Claude needs a decision\" notification to the phone for the one big choice.",
+   "source_type": "video",
+   "tags": [
+    "planning",
+    "Cowork",
+    "delegation",
+    "Advent of Claude"
+   ],
+   "source_url": "https://x.com/adocomplete/status/2138726896590639182",
+   "source_id": "x-2138726895890190739",
+   "related_urls": [
+    "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude"
+   ],
+   "video_timestamp": "00:13",
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2138727487547023485",
+   "posted_at": "2026-12-31T20:02:23Z",
+   "author": "dani_avila7",
+   "date": "2026-12-31",
+   "topic": "Claude Code",
+   "subcategory": "PR review & shipping",
+   "title": "Start Claude Code on a failed CI run with the job logs and a clear task",
+   "tip": "In Dani's Deploys & CI plugin for Rex, pressing Enter on a failed GitHub Actions run opens a new pane with Claude Code and this prompt already inside: \"A GitHub Actions run failed in acme/webapp. Read the failed jobs' logs, find the root cause, fix it in this checkout and run the same check.\" Claude then starts with gh run view --log-failed to pull the failing logs.",
+   "source_type": "video",
+   "tags": [
+    "Rex",
+    "GitHub Actions",
+    "CI",
+    "gh"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2138727487547023485",
+   "source_id": "x-2138727487547023485",
+   "video_timestamp": "00:22",
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
   }
  ],
  "sources": [
@@ -18572,6 +18796,58 @@
    "date": "2026-12-30",
    "added_at": "2026-12-31T04:49:09-07:00",
    "edition": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 31: Claude Code — How this series was made",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 26,
+   "id": "x-2138757096501891271",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2138757096501891271",
+   "date": "2026-12-31",
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 31: Claude Platform — ant apply",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 26,
+   "id": "x-2138741994578989422",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2138741994578989422",
+   "date": "2026-12-31",
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "type": "video",
+   "title": "Advent of Claude Day 31: Claude — One Claude for everything",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 26,
+   "id": "x-2138726895890190739",
+   "author": "adocomplete",
+   "url": "https://x.com/adocomplete/status/2138726895890190739",
+   "date": "2026-12-31",
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
+  },
+  {
+   "type": "video",
+   "title": "Dani Avila: Deploys & CI plugin for Rex",
+   "summary_status": "done",
+   "has_local_copy": true,
+   "duration_s": 34,
+   "id": "x-2138727487547023485",
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2138727487547023485",
+   "date": "2026-12-31",
+   "added_at": "2027-01-01T05:00:18-07:00",
+   "edition": "2027-01-01"
   }
  ],
  "schema_version": 2

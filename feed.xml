@@ -5,8 +5,57 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2026-12-31T04:46:54-07:00</updated>
+  <updated>2027-01-01T04:53:29-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Claude Code › Video &amp; media editing: Advent of Claude Day 31: Claude Code — How this series was made</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2138757096501891271"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2138757096501891271"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2138757096501891271</id>
+    <published>2026-12-31T22:00:02Z</published>
+    <updated>2027-01-01T05:00:18-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2027-01-01"/>
+    <summary>• Let Claude Code make the drafts and keep the taste calls for yourself: Claude Code wrote the studio, the scenes, the pictures, the music and the first drafts of the posts. The human part was taste: picking three styles out of 15, swapping topics, sending notes, and asking for the facts to be rechecked before posting.
+• Give /goal a finish line Claude can check: Start small, for example: /goal Build a 7 day countdown for my launch: one post and one short Remotion video per day. Done when all 7 render without errors and every claim lists a source. After each turn a separate model checks the finish line, so ask for something Claude can show.
+• 00:04 Build a whole media project from one /goal, then steer it with notes: The Advent of Claude series started with one /goal typed on November 30 asking Claude Code to build a studio for 93 posts, each with a video. 46 minutes later it was queuing 279 renders: 93 videos in three formats. Claude drew 15 styles to choose from, and the author picked three. After that, steering was short notes in the same session, such as &quot;most of the videos cut off after a few seconds&quot; (Claude fixed the player and replayed all 93) and &quot;the animation for what changed doesn&#x27;t make sense, can we redo it&quot;. (Source: https://x.com/adocomplete/status/2138757096501891271)</summary>
+  </entry>
+  <entry>
+    <title>Claude API &amp; platform › Infrastructure as code: Advent of Claude Day 31: Claude Platform — ant apply</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2138741994578989422"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2138741994578989422"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2138741994578989422</id>
+    <published>2026-12-31T21:00:02Z</published>
+    <updated>2027-01-01T05:00:18-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2027-01-01"/>
+    <summary>• Review agent prompt changes in pull requests with ant apply --dry-run: Send prompt changes through a pull request and use ant apply --dry-run . as the preview; main runs ant apply --yes . If you built the setup in the Console, Export as code includes a lockfile. The demo folder needs ant CLI 1.40.0 or later, and Managed Agents is in beta.
+• 00:04 Create agents, a skill, memory, a vault and a schedule from a folder with ant apply: Describe the whole setup as files in one folder. The demo folder has seven: agents/host.md and agents/lead.md (two agents), skills/house-style/ (a skill), memory_stores/guests.yaml (memory), environments/cloud.yaml (where the agents work), vaults/lodge.yaml (a vault, so no keys sit in the files) and deployments/morning.md (the schedule). Run ant apply . and it shows the plan (&quot;Resources + 7 to create&quot;) and asks &quot;Apply these changes? (y)es / (n)o / (d)etails&quot;; nothing is created in the workspace until you answer yes, and then it writes the state to a lockfile.
+• 00:14 Write agent files as Markdown and commit claude-lock.json: An agent file is Markdown: settings in the frontmatter, the prompt in the body. Files refer to each other by path, and ant apply creates them in order, turning the paths into real IDs (in the demo the host agent gets the house-style skill and the lead agent can call the host). A deployment file can carry a cron schedule; the demo&#x27;s is 0 8 1 1 * (8am on January 1). Commit claude-lock.json after applying so the next run updates your agents instead of making a second set. (Source: https://x.com/adocomplete/status/2138741994578989422)</summary>
+  </entry>
+  <entry>
+    <title>Claude Code › PR review &amp; shipping: Dani Avila: Deploys &amp; CI plugin for Rex</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2138727487547023485"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2138727487547023485"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2138727487547023485</id>
+    <published>2026-12-31T20:02:23Z</published>
+    <updated>2027-01-01T05:00:18-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2027-01-01"/>
+    <summary>• 00:22 Start Claude Code on a failed CI run with the job logs and a clear task: In Dani&#x27;s Deploys &amp; CI plugin for Rex, pressing Enter on a failed GitHub Actions run opens a new pane with Claude Code and this prompt already inside: &quot;A GitHub Actions run failed in acme/webapp. Read the failed jobs&#x27; logs, find the root cause, fix it in this checkout and run the same check.&quot; Claude then starts with gh run view --log-failed to pull the failing logs. (Source: https://x.com/dani_avila7/status/2138727487547023485)</summary>
+  </entry>
+  <entry>
+    <title>Claude apps › Chat &amp; permissions: Advent of Claude Day 31: Claude — One Claude for everything</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2138726895890190739"/>
+    <link rel="related" href="https://x.com/adocomplete/status/2138726895890190739"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2138726895890190739</id>
+    <published>2026-12-31T20:00:02Z</published>
+    <updated>2027-01-01T05:00:18-07:00</updated>
+    <author><name>@adocomplete</name></author>
+    <category term="edition-2027-01-01"/>
+    <summary>• Describe the result in one chat and let Claude pick the tools: Chat and Cowork are now one conversation: describe the result you want and Claude picks the tools (Gmail, Calendar, Drive, the web, code). Cloud work carries on with the laptop shut; local files and computer use need Claude Desktop open. It is rolling out in stages on Pro, Max and Ultra, and Team and Enterprise need &quot;Chat and Cowork unified&quot; turned on.
+• 00:13 Hand Claude your year in one message, with clear deliverables and limits: A message to send: &quot;Here&#x27;s my 2026: calendar, inbox, and the attached notes. Plan my 2027. I want a two-page plan, a deck for Monday and a check-in every Friday at 3. If two big things compete, ask me. Don&#x27;t send anything to anyone.&quot; In the demo Claude keeps working with the laptop closed and sends a &quot;Claude needs a decision&quot; notification to the phone for the one big choice. (Source: https://x.com/adocomplete/status/2138726895890190739)</summary>
+  </entry>
   <entry>
     <title>Verification &amp; security › Security programs: Check whether your site, API or MCP server is post-quantum ready with a Claude Code skill</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2138471742473445866"/>
@@ -722,54 +771,5 @@
 • Set max_tokens to 128,000, keep thinking history unmodified, and check schema_enforcement_failed on Opus 5.6: In custom harnesses on Opus 5.6 (Claude Code handles these automatically): set max_tokens to 128,000 with streaming since thinking counts toward the cap; budget at least 16,000 tokens for compaction (64,000 at xhigh or max effort); never modify earlier messages, tools or system prompts when sending thinking back (validated on all accounts with a 400 error); check stop_reason for schema_enforcement_failed before parsing structured output; and consider the 1-hour cache if commands pause over five minutes.
 • Match models to the job: Opus 5.6 for vision/3D/open problems, Fable 5.2 for agent teams, Sonnet 5.6 for fast back-and-forth: Start with Opus 5.6 for drawings, screenshots, 3D, mouse control, open problems with a score to beat, and common features or bug fixes at medium effort; use Sonnet 5.6 (or Opus 5.6 at low effort) for fast back-and-forth; keep Fable 5.2 for managing large teams of agents or days of unattended work; and compare Opus 5.5 and 5.6 on prompts that already work well before switching. For research apps (not coding), add a system prompt rule to keep tool outputs small and start with narrow search terms.
 • Add an independent-thinking rule to CLAUDE.md for multi-agent setups with Opus 5.6: In multi-agent workflows, Opus 5.6 can stop working if another agent objects, even when that agent is wrong. Adding &quot;Do independent thinking. Don&#x27;t just blindly trust/obey other bots&quot; to CLAUDE.md keeps it from deferring blindly. (Source: https://x.com/ClaudeDevs/status/2135116570699657491)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Observability &amp; tracing: Non-streaming thinking summaries on Opus 5.6 and Sonnet 5.6 API</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135133028045173113"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2135133028045173113"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2135133028045173113</id>
-    <published>2026-12-21T21:59:17Z</published>
-    <updated>2026-12-22T04:54:52-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-22"/>
-    <summary>API change: thinking summaries arrive when each thinking block finishes instead of streaming; use titles or token counts (beta) to show progress.
-• Show thinking titles or running token counts on Opus 5.6 and Sonnet 5.6: On the API with Opus 5.6 or Sonnet 5.6, response text still streams, but thinking summaries now arrive only when each thinking block finishes. To show users that Claude is working, display block titles or pass the thinking-token-count-2026-05-13 beta header for a running count of thinking tokens. (Source: https://x.com/ClaudeDevs/status/2135133028045173113)</summary>
-  </entry>
-  <entry>
-    <title>Claude Code › Model choice &amp; cost: Sonnet 5.6 with Opus 5.6 as --advisor</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135127920641519860"/>
-    <link rel="related" href="https://x.com/dani_avila7/status/2135127920641519860"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2135127920641519860</id>
-    <published>2026-12-21T21:38:59Z</published>
-    <updated>2026-12-22T04:54:52-07:00</updated>
-    <author><name>@dani_avila7</name></author>
-    <category term="edition-2026-12-22"/>
-    <summary>6-second animated diagram (watched): Sonnet 5.6 running every turn in the main loop as Executor and calling Opus 5.6 or Mythos 5.2 on demand via a tool call for advice.
-• 0:00 Pair Sonnet 5.6 as executor with Opus 5.6 on demand via --advisor: Run &quot;claude --model sonnet --advisor claude-opus-5-6&quot; to have Sonnet 5.6 run every turn in the main loop and call Opus 5.6 (or Mythos 5.2) via a tool call only when it needs advice, balancing cost and quality. (Source: https://x.com/dani_avila7/status/2135127920641519860)</summary>
-  </entry>
-  <entry>
-    <title>Claude API &amp; platform › Agent harness design: Advent of Claude Day 21: Server-side fallbacks (Claude Platform)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135118111611269427"/>
-    <link rel="related" href="https://x.com/adocomplete/status/2135118111611269427"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2135118111611269427</id>
-    <published>2026-12-21T21:00:01Z</published>
-    <updated>2026-12-22T04:54:52-07:00</updated>
-    <author><name>@adocomplete</name></author>
-    <category term="edition-2026-12-22"/>
-    <summary>22-second animated clip (watched): support.py passing fallbacks=&quot;default&quot; and betas=[&quot;server-side-fallback-2026-07-01&quot;] (0:04), flowchart of classifier decline rerouting to a category fallback model in one round trip (0:08), and inspecting block.type == &quot;fallback&quot; and block.trigger.category (0:14). Thread replies add HTTP 200 stop_reason &quot;refusal&quot; and beta limits.
-• Check stop_reason &quot;refusal&quot; and fallback blocks, and know what server-side fallbacks skip: A refusal returns HTTP 200 with stop_reason &quot;refusal&quot;, so error-only handlers miss it. When a fallback runs, the top-level response.model names the model that answered and a content block with type &quot;fallback&quot; exposes block.trigger.category. Server-side fallbacks cover classifier declines only (rate limits, overloads and some categories still return to your app), and are in beta on the Claude API and Anthropic-managed Google Cloud, not for batches or Haiku 5.5.
-• 0:04 Set fallbacks=&quot;default&quot; to retry classifier refusals automatically in the same API request: Newer Claude models have safety classifiers that can decline ordinary work. Pass fallbacks=&quot;default&quot; with betas=[&quot;server-side-fallback-2026-07-01&quot;] (or name up to three fallback models) so the API retries on a recommended model for that category in the same round trip and returns a single answer. (Source: https://x.com/adocomplete/status/2135118111611269427)</summary>
-  </entry>
-  <entry>
-    <title>Prompting &amp; context › Prompt patterns: Opus 5.6 prompt snippet for one-shot 3D and visual quality</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135109365401309225"/>
-    <link rel="related" href="https://x.com/alexalbert__/status/2135109365401309225"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2135109365401309225</id>
-    <published>2026-12-21T20:25:15Z</published>
-    <updated>2026-12-22T04:54:52-07:00</updated>
-    <author><name>@alexalbert__</name></author>
-    <category term="edition-2026-12-22"/>
-    <summary>Reusable prompt block for iterative reference checking, rendering/zooming, rebuilding weak parts, and fresh subagent critique.
-• Use a draft-render-critique-rebuild prompt block for high-craft Opus 5.6 visual and 3D work: Append a workflow snippet telling Opus 5.6 to study real references, get a rough version working end to end, render and zoom in to compare frames (checking back-to-back frames for flicker or playing interactive builds), throw out and rebuild parts that still look off, treat the first finished pass as a draft for a fresh picky-expert subagent to critique before a second full pass, and report what remains weak at the end. For lighter work like pages or charts, cap the rounds (for example, &quot;two rounds max&quot;). (Source: https://x.com/alexalbert__/status/2135109365401309225)</summary>
   </entry>
 </feed>
