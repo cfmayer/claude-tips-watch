@@ -8,7 +8,7 @@
   "keep_rule": "Claude and Anthropic-tooling",
   "scope_note": "Only Claude and Anthropic tooling is covered here. Tips about ChatGPT, Codex or other AI tools are left out, even when they come from the same accounts; a tip about a tool that works with several agents is included only when it names Claude or Claude Code."
  },
- "last_run": "2027-01-01T04:53:29-07:00",
+ "last_run": "2027-01-02T04:53:53-07:00",
  "window": {
   "start": "2026-11-12",
   "end": "2026-11-19"
@@ -382,6 +382,14 @@
    "window": "2026-12-31/2027-01-01",
    "tips_added": 9,
    "sources_added": 4,
+   "source_summaries_updated": 0
+  },
+  {
+   "at": "2027-01-02T04:56:38-07:00",
+   "edition": "2027-01-02",
+   "window": "2027-01-01/2027-01-02",
+   "tips_added": 3,
+   "sources_added": 1,
    "source_summaries_updated": 0
   }
  ],
@@ -15192,6 +15200,81 @@
    "video_timestamp": "00:22",
    "added_at": "2027-01-01T05:00:18-07:00",
    "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2139055548137943134",
+   "posted_at": "2027-01-01T17:45:59Z",
+   "author": "dani_avila7",
+   "date": "2027-01-01",
+   "topic": "Verification & security",
+   "subcategory": "Security programs",
+   "title": "Audit your Supabase project for attacks with a read-only Claude Code skill",
+   "tip": "Install it with npx claude-code-templates@latest --skill security/audit-supabase-security (it writes to .claude/skills/audit-supabase-security/). Through the Supabase MCP connection it looks for brute force logins, table probing and writes made with the public key, misconfigured RLS policies and permissions, privilege escalation risks, and missing Auth protections and rate limits. It returns a verdict with what to fix first and what each fix could break, and every fix waits for your approval. Dani built it after attacks on his own Supabase database; he pointed to it again when Supabase reported brute force attacks on several customer projects.",
+   "source_type": "post",
+   "tags": [
+    "Supabase",
+    "skills",
+    "claude-code-templates",
+    "MCP",
+    "RLS"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2139055548137943134",
+   "related_urls": [
+    "https://www.aitmpl.com/component/skills/security/audit-supabase-security",
+    "https://x.com/dani_avila7/status/2139180042626486703",
+    "https://supabase.com/blog/five-minute-security-checks"
+   ],
+   "added_at": "2027-01-02T04:56:38-07:00",
+   "edition": "2027-01-02",
+   "source_id": "x-2139055548137943134"
+  },
+  {
+   "id": "x-2139055548137943134-2",
+   "posted_at": "2027-01-01T17:45:59Z",
+   "author": "dani_avila7",
+   "date": "2027-01-01",
+   "topic": "Verification & security",
+   "subcategory": "Security programs",
+   "title": "Connect the Supabase MCP server read-only and scoped to one project before an audit",
+   "tip": "The skill's setup step adds the server with claude mcp add --transport http supabase \"https://mcp.supabase.com/mcp?project_ref=<project-ref>&read_only=true\", then has Claude show the project ref and name for you to confirm before the first query. If the connection can write, it stops and asks you to reconnect with read_only=true.",
+   "source_type": "post",
+   "tags": [
+    "Supabase",
+    "MCP",
+    "claude mcp add",
+    "read-only"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2139055548137943134",
+   "related_urls": [
+    "https://www.aitmpl.com/component/skills/security/audit-supabase-security"
+   ],
+   "added_at": "2027-01-02T04:56:38-07:00",
+   "edition": "2027-01-02",
+   "source_id": "x-2139055548137943134"
+  },
+  {
+   "id": "x-2139055548137943134-3",
+   "posted_at": "2027-01-01T17:45:59Z",
+   "author": "dani_avila7",
+   "date": "2027-01-01",
+   "topic": "Verification & security",
+   "subcategory": "Security programs",
+   "title": "Save the log evidence first when something odd happened, because Supabase logs expire",
+   "tip": "In incident mode the skill reads the logs before anything else: they are kept 1 day on Free, 7 on Pro, 28 on Team and 90 on Enterprise. It also warns that a 200 or 204 on PATCH or DELETE does not prove data changed, since PostgREST answers success when RLS filtered every row, and that spread-out sign-in attacks should be judged by total failures and distinct IPs per hour, not the top IP.",
+   "source_type": "post",
+   "tags": [
+    "Supabase",
+    "logs",
+    "incident response",
+    "RLS"
+   ],
+   "source_url": "https://x.com/dani_avila7/status/2139055548137943134",
+   "related_urls": [
+    "https://www.aitmpl.com/component/skills/security/audit-supabase-security"
+   ],
+   "added_at": "2027-01-02T04:56:38-07:00",
+   "edition": "2027-01-02",
+   "source_id": "x-2139055548137943134"
   }
  ],
  "sources": [
@@ -18848,6 +18931,16 @@
    "date": "2026-12-31",
    "added_at": "2027-01-01T05:00:18-07:00",
    "edition": "2027-01-01"
+  },
+  {
+   "id": "x-2139055548137943134",
+   "type": "post",
+   "title": null,
+   "author": "dani_avila7",
+   "url": "https://x.com/dani_avila7/status/2139055548137943134",
+   "date": "2027-01-01",
+   "added_at": "2027-01-02T04:56:38-07:00",
+   "edition": "2027-01-02"
   }
  ],
  "schema_version": 2

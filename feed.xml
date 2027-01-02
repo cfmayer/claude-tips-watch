@@ -5,8 +5,21 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/claude-tips-watch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/"/>
   <id>https://cfmayer.github.io/claude-tips-watch/</id>
-  <updated>2027-01-01T04:53:29-07:00</updated>
+  <updated>2027-01-02T04:53:53-07:00</updated>
   <author><name>Claude Tips Watch</name></author>
+  <entry>
+    <title>Verification &amp; security › Security programs: Audit your Supabase project for attacks with a read-only Claude Code skill</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2139055548137943134"/>
+    <link rel="related" href="https://x.com/dani_avila7/status/2139055548137943134"/>
+    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2139055548137943134</id>
+    <published>2027-01-01T17:45:59Z</published>
+    <updated>2027-01-02T04:56:38-07:00</updated>
+    <author><name>@dani_avila7</name></author>
+    <category term="edition-2027-01-02"/>
+    <summary>• Audit your Supabase project for attacks with a read-only Claude Code skill: Install it with npx claude-code-templates@latest --skill security/audit-supabase-security (it writes to .claude/skills/audit-supabase-security/). Through the Supabase MCP connection it looks for brute force logins, table probing and writes made with the public key, misconfigured RLS policies and permissions, privilege escalation risks, and missing Auth protections and rate limits. It returns a verdict with what to fix first and what each fix could break, and every fix waits for your approval. Dani built it after attacks on his own Supabase database; he pointed to it again when Supabase reported brute force attacks on several customer projects.
+• Connect the Supabase MCP server read-only and scoped to one project before an audit: The skill&#x27;s setup step adds the server with claude mcp add --transport http supabase &quot;https://mcp.supabase.com/mcp?project_ref=&lt;project-ref&gt;&amp;read_only=true&quot;, then has Claude show the project ref and name for you to confirm before the first query. If the connection can write, it stops and asks you to reconnect with read_only=true.
+• Save the log evidence first when something odd happened, because Supabase logs expire: In incident mode the skill reads the logs before anything else: they are kept 1 day on Free, 7 on Pro, 28 on Team and 90 on Enterprise. It also warns that a 200 or 204 on PATCH or DELETE does not prove data changed, since PostgREST answers success when RLS filtered every row, and that spread-out sign-in attacks should be judged by total failures and distinct IPs per hour, not the top IP. (Source: https://x.com/dani_avila7/status/2139055548137943134)</summary>
+  </entry>
   <entry>
     <title>Claude Code › Video &amp; media editing: Advent of Claude Day 31: Claude Code — How this series was made</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2138757096501891271"/>
@@ -756,20 +769,5 @@
     <category term="edition-2026-12-22"/>
     <summary>Short note that Claude artifacts now support camera and microphone input.
 • Build Claude artifacts that use your camera and microphone: Claude artifacts now support camera and microphone access, enabling interactive camera- or audio-driven apps and games directly inside an artifact. (Source: https://x.com/lydiahallie/status/2135176684181893471)</summary>
-  </entry>
-  <entry>
-    <title>Prompting &amp; context › CLAUDE.md &amp; instructions: Getting the most out of Opus 5.6 (Anthropic guide)</title>
-    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/claude-tips-watch/#s-x-2135116570699657491"/>
-    <link rel="related" href="https://x.com/ClaudeDevs/status/2135116570699657491"/>
-    <id>https://cfmayer.github.io/claude-tips-watch/#s-x-2135116570699657491</id>
-    <published>2026-12-21T20:53:53Z</published>
-    <updated>2026-12-22T04:54:52-07:00</updated>
-    <author><name>@ClaudeDevs</name></author>
-    <category term="edition-2026-12-22"/>
-    <summary>Side-by-side Opus 5.5 vs 5.6 prompting and harness guide: capping self-testing in CLAUDE.md, custom harness API settings, model selection vs Fable 5.2 and Sonnet 5.6, and independent thinking in multi-agent setups.
-• Cap Opus 5.6&#x27;s self-testing in CLAUDE.md when you don&#x27;t want long verification loops: Opus 5.6 runs more checks by default and waits for them to finish. For routine work, add limits to CLAUDE.md: run tests for what you changed once, run the full suite once at the end, skip benchmarking or re-running passing tests unless asked, and list extra work at the end instead of doing it—or set a time target like &quot;Aim for about 60 minutes&quot; on long tasks.
-• Set max_tokens to 128,000, keep thinking history unmodified, and check schema_enforcement_failed on Opus 5.6: In custom harnesses on Opus 5.6 (Claude Code handles these automatically): set max_tokens to 128,000 with streaming since thinking counts toward the cap; budget at least 16,000 tokens for compaction (64,000 at xhigh or max effort); never modify earlier messages, tools or system prompts when sending thinking back (validated on all accounts with a 400 error); check stop_reason for schema_enforcement_failed before parsing structured output; and consider the 1-hour cache if commands pause over five minutes.
-• Match models to the job: Opus 5.6 for vision/3D/open problems, Fable 5.2 for agent teams, Sonnet 5.6 for fast back-and-forth: Start with Opus 5.6 for drawings, screenshots, 3D, mouse control, open problems with a score to beat, and common features or bug fixes at medium effort; use Sonnet 5.6 (or Opus 5.6 at low effort) for fast back-and-forth; keep Fable 5.2 for managing large teams of agents or days of unattended work; and compare Opus 5.5 and 5.6 on prompts that already work well before switching. For research apps (not coding), add a system prompt rule to keep tool outputs small and start with narrow search terms.
-• Add an independent-thinking rule to CLAUDE.md for multi-agent setups with Opus 5.6: In multi-agent workflows, Opus 5.6 can stop working if another agent objects, even when that agent is wrong. Adding &quot;Do independent thinking. Don&#x27;t just blindly trust/obey other bots&quot; to CLAUDE.md keeps it from deferring blindly. (Source: https://x.com/ClaudeDevs/status/2135116570699657491)</summary>
   </entry>
 </feed>
